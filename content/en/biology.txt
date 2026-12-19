@@ -1,0 +1,445 @@
+# cell | The cell | 9 11
+> Every living thing is made of cells, and every cell comes from another cell.
+- Two designs: Prokaryotic cells, such as bacteria, have no nucleus. Eukaryotic cells keep their DNA in one and have other compartments.
+- Membrane: A flexible double layer of lipid with proteins floating in it. It chooses what enters and leaves.
+- Who does what: Mitochondria release energy as ATP. Ribosomes make proteins. The ER moves materials, the Golgi body packs them, lysosomes digest waste.
+- Plant extras: A cellulose wall, plastids such as chloroplasts, and one large vacuole.
+- Moving things: Diffusion and osmosis need no energy. Active transport pumps uphill and uses ATP.
+- Own DNA: Mitochondria and chloroplasts carry their own DNA and 70S ribosomes, a clue that they were once free bacteria.
+= prokaryotic ribosome 70S, eukaryotic 80S
+= centrioles and cilia: 9 + 0 and 9 + 2 arrangements
+@ A plant cell is put in strong salt solution. What happens? :: Water leaves by osmosis and the membrane pulls away from the wall. This is plasmolysis.
+! The nucleus is missing in mature human red blood cells and in sieve tube cells, yet both are alive.
+? Site of protein synthesis | ribosome | lysosome | Golgi body | vacuole :: It reads messenger RNA.
+? Not bounded by a membrane | ribosome | mitochondrion | lysosome | nucleus :: It is made of RNA and protein.
+? The fluid mosaic model describes | the plasma membrane | the cell wall | chromatin | the cytoskeleton :: By Singer and Nicolson, 1972.
+? Found in plant cells but not animal cells | cell wall | mitochondria | ribosomes | Golgi body :: It is made of cellulose.
+
+# tissue | Tissues in plants and animals | 9 11
+> A tissue is a team of similar cells doing one job.
+- Plant growth: Meristems keep dividing. Those at tips add length, those at the sides add thickness.
+- Plant support and transport: Parenchyma stores, collenchyma bends, sclerenchyma stiffens. Xylem carries water up, phloem carries food both ways.
+- Monocot and dicot: A dicot stem has its vascular bundles in a ring and can thicken. A monocot stem has them scattered and usually cannot.
+- Animal tissues: Epithelium covers, connective tissue joins and supports, muscle moves, nerve signals.
+- Muscles: Skeletal is striped and under your control. Smooth is neither. Cardiac is striped, branched and never rests.
+= tendon joins muscle to bone, ligament joins bone to bone
+= xylem: mostly dead cells.  Phloem: mostly living cells
+@ Why does a ring of bark removed from a tree eventually kill it? :: The bark carries the phloem. Food cannot reach the roots, they starve, and then water stops too.
+! Blood and bone are connective tissues, although they look nothing alike.
+? Tissue that lets a stem bend without breaking | collenchyma | sclerenchyma | xylem | cork :: Its corners are thickened with cellulose and pectin.
+? The lining of the air sacs in the lungs is | squamous epithelium | cuboidal epithelium | ciliated epithelium | cartilage :: Thin and flat, for quick exchange.
+? Heart muscle is | striped and involuntary | striped and voluntary | smooth and involuntary | smooth and voluntary :: It beats without being told.
+? Annual rings are formed by | vascular cambium | apical meristem | epidermis | pith :: Spring and autumn wood look different.
+
+# divn | Cell cycle and division | 11
+> Mitosis copies a cell. Meiosis halves and shuffles it.
+- Interphase: Most of a cell's life. G₁ for growth, S for copying DNA, G₂ for getting ready.
+- Mitosis: Prophase condenses, metaphase lines up, anaphase pulls apart, telophase rebuilds. Two identical cells result.
+- Meiosis: Two divisions after one copying, giving four cells with half the chromosomes.
+- Crossing over: In pachytene, partner chromosomes swap pieces. This is why you are not a copy of your brother or sister.
+- Why it matters: Mitosis grows and repairs. Meiosis makes sex cells, so the number stays constant from one generation to the next.
+= S phase: DNA doubles, chromosome number does not
+= meiosis I separates partners.  Meiosis II separates sister chromatids
+@ A cell has 2n = 16. How many chromosomes are in each cell after meiosis I, and after mitosis? :: 8 after meiosis I, 16 after mitosis.
+! DNA content and chromosome number are different counts. Count centromeres for chromosomes.
+? DNA is copied in | S phase | G₁ | G₂ | M phase :: S for synthesis.
+? Crossing over takes place in | pachytene | leptotene | metaphase II | anaphase I :: Between non-sister chromatids.
+? Best stage to count chromosomes | metaphase | prophase | telophase | interphase :: They are short, thick and lined up.
+? Chromatids separate in | anaphase of mitosis | anaphase I | prophase I | telophase I :: In anaphase I whole chromosomes separate.
+
+# classi | Diversity and classification | 9 11
+> Classification is a family tree. Things are grouped by shared ancestry, not just by looks.
+- Levels: Kingdom, phylum, class, order, family, genus, species. Each step down shares more.
+- Names: Two parts, genus then species, as in Homo sapiens. The same name works in every language.
+- Five kingdoms: Monera have no nucleus. Protista are single cells with one. Fungi absorb food and have chitin walls. Plants make food. Animals eat it.
+- Bacteria and their cousins: Archaebacteria live in extreme places such as hot springs. Cyanobacteria make oxygen.
+- Outside the kingdoms: Viruses are not cells. They carry DNA or RNA in a protein coat and multiply only inside a host. Lichens are a fungus and an alga living as partners.
+= Whittaker, 1969: five kingdoms
+= viroid: RNA alone.  Prion: protein alone
+@ An organism is single-celled, has a nucleus and swims with a flagellum. Which kingdom? :: Protista. Euglena is one example.
+! Blue-green algae are not algae. They are bacteria.
+? Fungal cell walls are made mainly of | chitin | cellulose | peptidoglycan | lignin :: The same material as insect shells.
+? Correct form of a scientific name | Mangifera indica | mangifera Indica | Mangifera Indica | indica Mangifera :: Capital for genus, small letter for species, in italics.
+? Smallest living cells, with no cell wall | Mycoplasma | Amoeba | yeast | Nostoc :: They can live without oxygen too.
+? Lichens are partners made of | a fungus and an alga | two fungi | a virus and a bacterium | a moss and a fern :: One gives shelter, the other food.
+
+# plantk | Plant groups and flowers | 11
+> Plants moved onto land in steps: first a body, then pipes, then seeds, then flowers.
+- Algae: Simple, mostly in water.
+- Bryophytes: Mosses. They live on land but need water for the sperm to swim. They have no true pipes.
+- Pteridophytes: Ferns. The first with xylem and phloem. They still have no seeds.
+- Gymnosperms: Seeds, but naked, often in cones.
+- Angiosperms: Flowers, and seeds inside a fruit.
+- Flower families: Know the pattern for Solanaceae, such as tomato and chilli: five petals joined, ovary above.
+= main stage: moss is the gametophyte (n), fern onwards is the sporophyte (2n)
+= root types: tap in dicots, fibrous in monocots
+= stem changes: potato is a stem tuber, ginger a rhizome
+@ Is a potato a root or a stem? :: A stem. Its eyes are buds at nodes, which roots never have.
+! Sweet potato is a root, potato is a stem. They are often mixed up.
+? First plants with vascular tissue | pteridophytes | bryophytes | algae | gymnosperms :: Ferns and their relatives.
+? Seeds without fruit are found in | gymnosperms | angiosperms | pteridophytes | bryophytes :: The name means naked seed.
+? The main plant body of a moss is | haploid | diploid | triploid | a spore :: It is the gametophyte.
+? Ginger is | an underground stem | a root | a fruit | a leaf :: It has nodes and buds.
+
+# animk | Animal groups | 11
+> Read an animal's body plan and you can place it: symmetry, layers, body cavity, segments, backbone.
+- Body plan questions: How many cell layers? Radial or two-sided symmetry? Is there a true body cavity? Is the body in segments?
+- Without backbones: Porifera have pores, Cnidaria sting, Platyhelminthes are flat, Annelida have rings, Arthropoda have jointed legs, Mollusca are soft, Echinodermata are spiny.
+- Largest group: Arthropods, over two thirds of all named species.
+- Chordates: At some stage they have a notochord, a hollow nerve cord and gill slits.
+- Vertebrates: Fish, amphibians, reptiles, birds, mammals. Heart chambers go 2, 3, 3 (4 in crocodiles), 4, 4.
+= two layers: Cnidaria.  Three layers: flatworms onwards
+= cold-blooded: fish, amphibians, reptiles.  Warm-blooded: birds, mammals
+@ Is a bat a bird? :: No. It has hair and feeds its young milk, so it is a mammal.
+! A starfish, a jellyfish and a silverfish are not fish.
+? Arthropods all have | jointed legs | a backbone | a water vascular system | stinging cells :: The name means jointed foot.
+? Water vascular system is found in | Echinodermata | Mollusca | Annelida | Cnidaria :: Starfish use it to move.
+? Egg-laying mammal | platypus | bat | whale | kangaroo :: It still makes milk.
+? Reptile with a four-chambered heart | crocodile | lizard | snake | tortoise :: An exception often asked.
+
+# photo | Photosynthesis | 11 | photosyn
+> Light splits water for its electrons. The plant uses their energy to build sugar from air.
+- Two stages: The light reactions, in the thylakoids, make ATP and NADPH and release oxygen. The Calvin cycle, in the stroma, uses them to make sugar.
+- Where oxygen comes from: Water, not carbon dioxide.
+- Pigments: Chlorophyll a does the main job. Others pass energy to it. Red and blue light work best. Green is mostly reflected.
+- Photorespiration: RuBisCO sometimes grabs oxygen instead of CO₂ and wastes energy.
+- C₄ plants: Maize and sugar cane first store CO₂ in a 4-carbon acid, then release it around RuBisCO. They waste less in heat and bright light.
+- Limiting factor: The factor in shortest supply sets the rate.
+= 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O
+= for one CO₂ in the C₃ cycle: 3 ATP and 2 NADPH
+= first stable product: C₃ plants PGA, C₄ plants OAA
+@ How much ATP and NADPH does it take to make one glucose by the Calvin cycle? :: Six CO₂ are needed: 18 ATP and 12 NADPH.
+! The so-called dark reactions do not need darkness. They need what light makes, and stop soon after it goes.
+? Oxygen given out comes from | water | carbon dioxide | glucose | chlorophyll :: Shown by heavy oxygen tracing.
+? The CO₂ acceptor in the Calvin cycle | RuBP | PEP | PGA | OAA :: A 5-carbon sugar.
+? Kranz anatomy is a feature of | C₄ plants | C₃ plants | mosses | fungi :: Large bundle sheath cells in a ring.
+? Light reactions take place in | thylakoid membranes | the stroma | mitochondria | the nucleus :: Where the pigments sit.
+
+# resp | Respiration in plants | 11
+> Respiration burns sugar very slowly, in many small steps, so that the energy can be caught as ATP.
+- Glycolysis: In the cytoplasm, glucose is split into two pyruvate. It needs no oxygen.
+- Without oxygen: Fermentation gives ethanol and CO₂ in yeast, or lactic acid in muscle. Very little ATP.
+- Krebs cycle: In the mitochondrial matrix, the carbon leaves as CO₂ and electrons are collected.
+- Electron transport: Electrons pass along the inner membrane and pump protons. Their return flow turns ATP synthase like a water wheel.
+- Oxygen's job: It takes the used electrons at the end and becomes water.
+= glucose: up to 38 ATP in theory, fewer in practice
+= RQ = CO₂ out ÷ O₂ in: carbohydrate 1, fat about 0.7, protein about 0.9
+= net gain of glycolysis: 2 ATP and 2 NADH
+@ A seed respires with an RQ of 0.7. What is it using? :: Fat. Fats carry less oxygen of their own, so they need more from the air.
+! Plants respire day and night. In daylight photosynthesis usually hides it.
+? Glycolysis takes place in the | cytoplasm | matrix | stroma | nucleus :: It is common to nearly all living things.
+? Final electron acceptor in aerobic respiration | oxygen | NAD | pyruvate | carbon dioxide :: It forms water.
+? The Krebs cycle begins when acetyl CoA joins | oxaloacetic acid | citric acid | pyruvic acid | RuBP :: Giving citric acid.
+? Bread rises because yeast releases | carbon dioxide | oxygen | nitrogen | water vapour :: From fermentation.
+
+# pgrow | Plant growth and hormones | 11
+> A plant cannot walk away, so it grows its way out of trouble, guided by a few chemicals.
+- Growth phases: Cells divide, then stretch, then specialise. Plotted over time, growth makes an S-shaped curve.
+- Auxin: Lengthens cells, makes roots on cuttings and keeps the top bud in charge.
+- Gibberellin: Lengthens stems and wakes seeds.
+- Cytokinin: Makes cells divide and delays ageing.
+- Ethylene: A gas that ripens fruit.
+- Abscisic acid: The stress hormone. It closes stomata and keeps seeds asleep.
+- Day length and cold: Many plants flower by measuring the night. Some need a cold spell first, which is called vernalisation.
+= bending to light: auxin gathers on the shaded side, which grows faster
+@ Why do gardeners cut the tips of a hedge? :: The tip makes auxin, which holds back side buds. Remove it and the hedge grows bushy.
+! Short-day plants really need a long, unbroken night.
+? Hormone that ripens fruit | ethylene | auxin | cytokinin | abscisic acid :: One ripe mango speeds up the rest.
+? Hormone that closes stomata in drought | abscisic acid | gibberellin | ethylene | auxin :: It saves water.
+? "Foolish seedling" disease of rice led to the discovery of | gibberellin | auxin | cytokinin | ethylene :: A fungus made the plants grow too tall.
+? Coconut water is rich in | cytokinin | abscisic acid | ethylene | lignin :: It makes cells divide.
+
+# life | Life processes | 10
+> Four jobs keep a body alive: getting food, releasing its energy, moving things around and removing waste.
+- Feeding: Plants make food. Animals break it down. Digestion turns large molecules into ones small enough to absorb.
+- Respiration: Glucose is broken down to release energy. With oxygen it yields far more than without.
+- Transport: In animals, a heart pumps blood. In plants, water is pulled up through xylem as leaves lose it, and food is pushed through phloem.
+- Excretion: Kidneys filter the blood and take back what is useful. Plants store waste in leaves and bark and drop it.
+- Surface area: Villi, air sacs and kidney tubules all solve the same problem: more surface in a small space.
+= starch → glucose,  protein → amino acids,  fat → fatty acids + glycerol
+= heart: right side to lungs, left side to body
+@ Why is the left ventricle's wall thicker than the right's? :: It pumps blood to the whole body. The right side only pumps to the lungs next door.
+! Breathing is moving air. Respiration is a chemical process in every cell.
+? Enzyme that digests protein in the stomach | pepsin | amylase | lipase | trypsin :: It needs acid.
+? Where does most absorption of food occur? | Small intestine | Stomach | Large intestine | Mouth :: Through the villi.
+? Muscle cramps in hard exercise come with a build-up of | lactic acid | ethanol | urea | oxygen :: From respiration without oxygen.
+? Filtering unit of the kidney | nephron | neuron | alveolus | villus :: About a million in each.
+
+# breath | Breathing and gas exchange | 11
+> Gases are not pumped across the lungs. They simply drift from where there is more to where there is less.
+- How air moves: The diaphragm flattens and the ribs lift, the chest grows, its pressure drops and air flows in.
+- Exchange: In the air sacs oxygen enters blood and carbon dioxide leaves, across a wall thinner than paper.
+- Carrying oxygen: Nearly all rides on haemoglobin. Each molecule can hold four.
+- The S-shaped curve: Warm, acidic, CO₂-rich tissue makes haemoglobin let go. This is the Bohr effect, and it delivers oxygen where it is needed.
+- Carrying CO₂: About 70% as bicarbonate, 20 to 25% on haemoglobin, 7% dissolved.
+- Control: The brain watches carbon dioxide more than oxygen.
+= tidal volume about 500 mL
+= vital capacity = tidal + inspiratory reserve + expiratory reserve
+= residual volume about 1.1 to 1.2 L: cannot be breathed out
+@ Why can you not hold your breath for ever? :: CO₂ builds up, the blood turns slightly acidic, and the brain forces you to breathe.
+! Carbon monoxide kills because it holds haemoglobin over 200 times more tightly than oxygen does.
+? Most CO₂ in blood travels as | bicarbonate | carbon monoxide | dissolved gas | carbonic acid gas :: With help from the enzyme carbonic anhydrase.
+? The oxygen curve shifts right when | CO₂ rises | temperature falls | pH rises | CO₂ falls :: Haemoglobin then gives up oxygen more easily.
+? When you breathe in, the diaphragm | contracts and flattens | relaxes and rises | relaxes and flattens | does not move :: The chest gets larger.
+? Emphysema damages the | air sacs | windpipe | voice box | diaphragm :: Often from smoking.
+
+# circn | Blood and circulation | 11
+> Two pumps in one case: the right side sends blood to the lungs, the left side to everything else.
+- Blood: Plasma carries. Red cells hold oxygen. White cells defend. Platelets start clots.
+- Blood groups: A and B name the markers on red cells. O has neither, AB has both. Rh is a separate marker.
+- The beat: The SA node sparks, the atria squeeze, the AV node waits, the ventricles squeeze.
+- Heart sounds: "Lub" is the valves between atria and ventricles closing. "Dub" is the valves at the exits closing.
+- ECG: P is the atria firing, QRS the ventricles firing, T the ventricles recovering.
+- Lymph: Fluid that leaks from blood is returned by lymph vessels.
+= cardiac output = stroke volume × heart rate :: About 70 mL × 72 ≈ 5 L a minute
+= normal pressure about 120/80 mm Hg
+= red cells live about 120 days
+@ Stroke volume is 70 mL and the heart beats 80 times a minute. Find the output. :: 70 × 80 = 5600 mL, or 5.6 L a minute.
+! Arteries carry blood away from the heart, not always oxygen-rich blood. The pulmonary artery is the exception.
+? Natural pacemaker of the heart | SA node | AV node | bundle of His | mitral valve :: In the wall of the right atrium.
+? Universal donor of red cells | O negative | AB positive | A positive | B negative :: It has no A, B or Rh markers.
+? QRS on an ECG shows | ventricles firing | atria firing | atria relaxing | valves closing :: The ventricles then contract.
+? Needed for clotting | calcium ions | sodium ions | chloride ions | iron :: Along with fibrinogen and thrombin.
+
+# excr | Excretion | 11
+> The kidney does not pick out waste. It throws nearly everything out, then takes back what the body wants.
+- Forms of waste: Fish release ammonia, which needs lots of water. Mammals make urea. Birds and reptiles make uric acid, which saves water.
+- Filter: Pressure pushes fluid from the glomerulus into the capsule. Cells and proteins stay behind.
+- Take back: The first tubule recovers most of the water and all the glucose.
+- Concentrate: The loop of Henle builds up a salty zone. Water then leaves the collecting duct when ADH opens the way.
+- Control: ADH saves water. Aldosterone saves sodium. ANF, from the heart, does the opposite.
+= filtration rate about 125 mL a minute, 180 L a day
+= urine about 1.5 L a day: 99% is taken back
+@ Why does alcohol make you urinate more? :: It holds back ADH, so less water is reabsorbed.
+! Glucose in urine usually means blood sugar is too high for the tubules to take it all back, not that the filter is broken.
+? Urea is made in the | liver | kidney | bladder | spleen :: The kidney only removes it.
+? Most reabsorption takes place in the | proximal tubule | loop of Henle | distal tubule | collecting duct :: It has a brush border for surface.
+? ADH acts by | raising water reabsorption | raising filtration | making urea | closing the bladder :: Less urine results.
+? Birds excrete mainly | uric acid | ammonia | urea | amino acids :: As a white paste that saves water.
+
+# loco | Bones, joints and muscles | 11
+> Muscles only pull. They shorten when thin filaments slide between thick ones.
+- Sliding filaments: Actin slides over myosin. The filaments keep their length while the unit, the sarcomere, shortens.
+- Calcium is the switch: A nerve signal releases calcium. It uncovers the places where myosin can grip.
+- ATP: It lets go of each grip so the next can form. Without it muscles lock, as after death.
+- Skeleton: 206 bones. 80 along the axis, 126 in limbs and girdles.
+- Joints: Fixed in the skull, slightly movable between vertebrae, freely movable at the hip, knee and elbow.
+= A band stays the same, I band and H zone shrink :: During contraction
+= ball and socket: shoulder, hip.  Hinge: knee, elbow.  Saddle: thumb.  Pivot: neck
+@ Which fibres suit a marathon runner? :: Red fibres. They have plenty of myoglobin and mitochondria and tire slowly.
+! The filaments themselves do not get shorter. They overlap more.
+? Contraction starts when this ion is released | calcium | sodium | potassium | iron :: It binds to troponin.
+? Functional unit of a muscle | sarcomere | neuron | fibre bundle | tendon :: From one Z line to the next.
+? Number of vertebrae in an adult human | 26 | 33 | 24 | 12 :: Some fuse: sacrum and coccyx count as one each.
+? Gout is caused by crystals of | uric acid | calcium phosphate | lactic acid | glucose :: They collect in joints.
+
+# neural | Nerves and the brain | 10 11 | impulse
+> A nerve signal is not a current flowing along a wire. It is a wave of tiny gates opening and closing.
+- Neuron: Dendrites receive, the axon sends.
+- At rest: The inside is negative, about −70 mV. Pumps push three sodium out for every two potassium in.
+- Firing: Sodium rushes in and the inside turns positive. Then potassium leaves and restores it.
+- Synapse: At the gap, the signal crosses as a chemical.
+- Reflex: A shortcut through the spinal cord. You pull your hand back before the brain knows.
+- Brain parts: The cerebrum thinks, the cerebellum balances, the medulla keeps heart and breathing going, the hypothalamus controls hunger, thirst and temperature.
+- Plants respond too: Slowly by growth, or quickly by moving water, as in touch-me-not.
+= reflex path: receptor → sensory neuron → relay → motor neuron → muscle
+= myelin makes signals jump and travel faster
+@ You touch a hot pan. Which comes first, the pull or the pain? :: The pull. The reflex goes through the spinal cord, and pain needs the brain.
+! A stronger stimulus does not make a bigger impulse. It makes more of them each second.
+? A neuron fires when this rushes in | sodium ions | potassium ions | chloride ions | calcium only :: The inside becomes positive.
+? Balance and posture are controlled by the | cerebellum | medulla | cerebrum | hypothalamus :: At the back of the brain.
+? The gap between two neurons | synapse | axon | node of Ranvier | dendrite :: Crossed by neurotransmitters.
+? Heartbeat and breathing are controlled by the | medulla | cerebellum | thalamus | cornea :: Part of the brainstem.
+
+# hormone | Hormones | 11
+> Nerves send a letter to one address. Hormones broadcast to the whole body, but only cells with the right receiver listen.
+- Pituitary: Directs other glands, under orders from the hypothalamus.
+- Thyroid: Thyroxine sets how fast you use energy. It needs iodine.
+- Pancreas: Insulin lowers blood glucose, glucagon raises it.
+- Adrenal: Adrenaline for emergencies, cortisol for longer stress, aldosterone for salt.
+- Calcium: Parathyroid hormone raises it, calcitonin lowers it.
+- Feedback: When there is enough of a hormone, it switches off its own production.
+= protein hormones act from outside the cell, steroid hormones go inside to the genes
+= too little thyroxine in childhood: cretinism.  Too little iodine: goitre
+@ Blood glucose rises after a meal. What happens next? :: Insulin is released, cells and liver take up glucose, and the level returns to normal.
+! Dwarfism comes from too little growth hormone in childhood. Too much after growth ends causes acromegaly, not gigantism.
+? Hormone that lowers blood glucose | insulin | glucagon | adrenaline | cortisol :: From beta cells of the pancreas.
+? Goitre is linked to a lack of | iodine | iron | calcium | vitamin D :: Needed to make thyroxine.
+? The sleep rhythm is set by | melatonin | oxytocin | prolactin | insulin :: From the pineal gland.
+? Too little ADH causes | diabetes insipidus | diabetes mellitus | goitre | Addison's disease :: Very dilute urine and constant thirst.
+
+# repro | Reproduction and humans | 9 10 12
+> Reproduction passes on a plan. Sex shuffles the plan, so that the next generation is never quite the same.
+- Asexual: One parent, quick, and the offspring are copies. Examples are budding, fragmentation and growing from cuttings.
+- Sexual: Two parents, slower, with new combinations. Variation helps a species survive change.
+- Sperm and egg: Sperm are made all the time after puberty. A girl's egg cells begin before she is born.
+- Cycle: Over about 28 days, FSH ripens an egg, a peak of LH releases it, and progesterone keeps the lining ready.
+- From fertilisation to birth: Fertilisation occurs in the fallopian tube, then a ball of cells settles in the uterus. The placenta feeds the baby.
+- Birth: Oxytocin makes the uterus contract, and the contractions cause more oxytocin.
+= LH peak, about day 14: the egg is released
+= one sperm mother cell → 4 sperm.  One egg mother cell → 1 egg
+= hCG: the hormone pregnancy tests look for
+@ Who decides the sex of the baby? :: The sperm. Eggs all carry X. A sperm carries X or Y.
+! The blood of mother and baby does not mix. Food and gases cross the placenta.
+? Fertilisation in humans usually occurs in the | fallopian tube | uterus | ovary | cervix :: In its wider part.
+? Release of the egg is triggered by | LH | progesterone | hCG | prolactin :: A sharp peak mid-cycle.
+? The corpus luteum makes mainly | progesterone | FSH | LH | testosterone :: It keeps the lining of the uterus.
+? Hydra commonly reproduces by | budding | seeds | spores | layering :: A small copy grows on its side.
+
+# flower | Reproduction in flowering plants | 12
+> A flowering plant fertilises twice: once for the baby and once for its packed lunch.
+- Parts: The stamen makes pollen, the pistil holds the ovules.
+- Pollination: Pollen reaches the stigma by wind, water or animals. Crossing between plants gives variety.
+- Double fertilisation: One sperm joins the egg to form the embryo. The other joins two nuclei to form the endosperm, which is food.
+- After fertilisation: Ovule becomes seed. Ovary becomes fruit.
+- Avoiding selfing: Pollen and stigma ripen at different times, or the plant rejects its own pollen.
+- Apomixis: Seeds without fertilisation. Useful for keeping a hybrid's qualities.
+= embryo sac: 7 cells, 8 nuclei
+= endosperm 3n, embryo 2n
+@ A plant has 2n = 24. How many chromosomes are in its endosperm and in an egg? :: Endosperm 3n = 36, egg n = 12.
+! An apple's juicy part is mostly the swollen base of the flower, not the ovary. It is a false fruit.
+? Endosperm in flowering plants is usually | triploid | diploid | haploid | tetraploid :: One sperm and two polar nuclei.
+? A mature embryo sac has | 7 cells and 8 nuclei | 8 cells and 8 nuclei | 8 cells and 7 nuclei | 4 cells and 4 nuclei :: The central cell has two nuclei.
+? The ovule becomes the | seed | fruit | embryo only | petal :: And the ovary becomes the fruit.
+? Outer wall of a pollen grain is made of | sporopollenin | cellulose only | chitin | lignin :: So tough that it lasts as fossils.
+
+# rhealth | Reproductive health | 12
+> Knowing how the body works lets people choose if and when to have children, and stay safe.
+- Preventing pregnancy: Barriers stop sperm. Pills stop the egg being released. Copper IUDs disable sperm. Surgery cuts the tubes.
+- Infections: Condoms also protect against many infections. Most bacterial ones can be cured if treated early. HIV, hepatitis B and herpes are not fully curable, though they can be managed.
+- Infertility: In IVF the egg is fertilised outside the body, and the embryo is placed in the uterus.
+- The law: Testing to find the sex of a baby before birth is illegal in India, because it led to girls being aborted.
+= ZIFT: early embryo, up to 8 cells, placed in the tube
+= IUT: embryo with more than 8 cells, placed in the uterus
+= ICSI: one sperm injected into the egg
+@ Why do copper IUDs work without hormones? :: Copper ions make sperm less able to move and fertilise.
+! Vasectomy does not stop hormones or sperm being made. It only blocks their path.
+? Protects against both pregnancy and infections | condom | pill | copper IUD | vasectomy :: It is a barrier.
+? In IVF, fertilisation takes place | outside the body | in the uterus | in the ovary | in the fallopian tube :: In a laboratory dish.
+? Amniocentesis may lawfully be used to look for | genetic disorders | the sex of the baby | eye colour | intelligence :: Sex testing is banned.
+? Contraceptive pills mainly | stop release of the egg | kill sperm | block the tubes | remove the uterus lining for ever :: They contain progestogen, often with oestrogen.
+
+# herit | Heredity | 10 12 | punnett
+> You carry two copies of most genes and pass on one, chosen by chance.
+- Mendel's idea: Traits do not blend. They are passed on as separate units, and a hidden one can return.
+- Dominant and recessive: One copy of a dominant gene shows. A recessive one needs two.
+- Segregation: The two copies separate when sex cells form.
+- Independent assortment: Genes on different chromosomes are shared out independently.
+- Beyond Mendel: Incomplete dominance gives pink from red and white. In codominance both show, as in blood group AB. Skin colour depends on many genes.
+- Linkage: Genes close together on one chromosome tend to travel together.
+- Sex-linked: Genes on X show more often in men, who have only one X. Colour blindness and haemophilia are examples.
+= Aa × Aa → 1 AA : 2 Aa : 1 aa, seen as 3 : 1
+= AaBb × AaBb → 9 : 3 : 3 : 1
+= test cross: with the double recessive
+@ A woman carries colour blindness and her husband sees normally. What are the chances for their sons? :: Sons get X from their mother. Half of the sons will be colour blind.
+! 3 : 1 is a chance for each child, not a promise for every four.
+? Tt × tt gives tall and short plants in the ratio | 1 : 1 | 3 : 1 | 1 : 2 | all tall :: A test cross.
+? Parents of groups A and B can have a child of group O when | both carry O | never | one carries O | both are AB :: I^Ai × I^Bi.
+? Down syndrome is caused by | an extra chromosome 21 | a missing X | an extra X in males | a changed single base :: 47 chromosomes.
+? Turner syndrome has the chromosomes | 44 + XO | 44 + XXY | 45 + XX | 44 + YY :: One X is missing.
+
+# dna | DNA to protein | 12 | dna
+> DNA is the master copy, RNA is the working photocopy, and protein is what actually gets built.
+- Structure: Two strands run opposite ways, twisted. A pairs with T, G with C, so each strand can rebuild the other.
+- Copying: Each new DNA has one old strand and one new. Meselson and Stahl showed this with heavy nitrogen.
+- Transcription: RNA polymerase reads one strand and writes messenger RNA. In eukaryotes, the non-coding pieces are cut out.
+- Code: Three letters make one amino acid. Several codons can mean the same one. Nearly all life uses the same code.
+- Translation: tRNA brings each amino acid to the ribosome, matching its anticodon to the codon.
+- Switching genes: In the lac operon, lactose removes the repressor, so the enzymes are made only when needed.
+= DNA → RNA → protein
+= start codon AUG.  Stop codons UAA, UAG, UGA
+= A + G = T + C :: Chargaff
+= one turn = 10 base pairs = 3.4 nm
+@ A template strand reads 3′-TAC GGA-5′. Write the mRNA. :: 5′-AUG CCU-3′. T pairs with A, A with U, C with G, G with C.
+! RNA has U where DNA has T, and it is made from the template strand, so it matches the other strand.
+? DNA replication is | semi-conservative | conservative | dispersive | random :: One old strand, one new.
+? Number of codons that code for amino acids | 61 | 64 | 20 | 3 :: 64 minus three stops.
+? Enzyme that joins DNA pieces | ligase | helicase | primase | RNA polymerase :: It seals the fragments of the lagging strand.
+? In the lac operon, the inducer is | lactose | glucose | the repressor | galactosidase :: Strictly, a form called allolactose.
+
+# evol | Evolution | 12
+> Those that happen to fit their surroundings leave more young. Repeat for millions of years.
+- Natural selection: Individuals vary, more are born than can survive, and those best suited leave more offspring.
+- Evidence: Fossils, similar bones in different animals, and similar DNA.
+- Homologous and analogous: Homologous parts share an origin, like a human arm and a whale's flipper. Analogous parts share a job, like the wings of a bird and a butterfly.
+- Seen today: Germs that survive antibiotics, and moths that darkened with soot.
+- Hardy–Weinberg: With no selection, mutation, migration or chance, gene frequencies stay put. If they change, evolution is at work.
+- Humans: Australopithecus, Homo habilis, Homo erectus, then Homo sapiens. Neanderthals were close relatives.
+= p + q = 1
+= p² + 2pq + q² = 1 :: AA, Aa, aa
+@ In a population 16% show a recessive trait. How many are carriers? :: q² = 0.16, q = 0.4, p = 0.6. 2pq = 0.48, so 48%.
+! Individuals do not evolve, populations do. And humans did not come from today's monkeys. We share ancestors.
+? Wings of a bird and an insect are | analogous | homologous | vestigial | identical in origin :: Same job, different origin.
+? Darwin's finches are an example of | adaptive radiation | mutation only | artificial selection | no evolution :: One ancestor, many beaks.
+? Miller's experiment made | amino acids | living cells | DNA | viruses :: From simple gases and sparks.
+? Genetic drift matters most in | small populations | large populations | plants only | stable climates :: Chance has more effect.
+
+# health | Health and disease | 12
+> Immunity has a wall, an army and a memory. Vaccines train the memory without the battle.
+- Diseases: Typhoid and pneumonia come from bacteria. Colds come from viruses. Malaria comes from Plasmodium, carried by female Anopheles mosquitoes. Ringworm is a fungus.
+- Innate defence: Skin, tears, stomach acid and cells that swallow germs. You are born with it.
+- Acquired defence: B cells make antibodies. T cells kill infected cells and direct the rest. Memory cells make the second response fast.
+- Active or passive: Making your own antibodies is active and lasts. Being given them, as from mother's milk, is passive and fades.
+- Going wrong: Allergies overreact to harmless things. Autoimmune disease attacks the body itself. HIV destroys helper T cells.
+- Cancer: Cells that ignore the signal to stop dividing, and may spread.
+= antibody: two heavy chains and two light chains, H_2L_2
+= IgA in milk, IgE in allergy, IgG crosses the placenta
+@ Why is an injection of ready-made antibodies given after a snake bite? :: There is no time to make your own. Passive immunity works at once.
+! Antibiotics do not act on viruses. Taking them for a cold does no good and breeds resistance.
+? Malaria is spread by | female Anopheles | female Aedes | male Anopheles | Culex only :: Aedes spreads dengue.
+? Vaccines work by making | memory cells | red cells | antibiotics | allergens :: The next response is quicker and stronger.
+? HIV mainly attacks | helper T cells | red blood cells | platelets | nerve cells :: So other infections take hold.
+? Antibody found in mother's first milk | IgA | IgE | IgM | IgD :: The first milk is called colostrum.
+
+# microbe | Useful microbes | 12
+> Most microbes are not enemies. They make your curd, clean your sewage and feed your crops.
+- At home: Lactobacillus turns milk to curd and adds vitamin B₁₂. Yeast raises bread.
+- Industry: Yeast makes alcohol, Aspergillus niger makes citric acid, Penicillium gave the first antibiotic.
+- Medicines: Streptokinase dissolves clots, cyclosporin A stops transplants being rejected, statins lower cholesterol.
+- Sewage: Air is bubbled through so that aerobic microbes eat the waste. The settled sludge is then digested without air, giving biogas.
+- Farming: Rhizobium in root nodules fixes nitrogen. Bt kills caterpillars. Both reduce chemicals.
+= BOD: oxygen microbes need to clean a litre of water. High BOD means dirty water
+= biogas: mostly methane, with CO₂
+@ Water sample A has a BOD of 5 and B has 200 mg/L. Which is sewage? :: B. More organic waste needs more oxygen.
+! Secondary treatment of sewage is the biological one. Primary only removes solids.
+? Cyclosporin A is used to | stop rejection of transplants | kill bacteria | dissolve clots | lower cholesterol :: It quietens the immune system.
+? Bacterium in root nodules of legumes | Rhizobium | Lactobacillus | E. coli | Azotobacter :: Azotobacter lives free in soil.
+? Main gas in biogas | methane | oxygen | nitrogen | hydrogen :: Made by methanogens.
+? Penicillin was discovered by | Alexander Fleming | Louis Pasteur | Robert Koch | Edward Jenner :: From a mould, in 1928.
+
+# biotech | Biotechnology | 12
+> Cut a gene from one living thing, paste it into another, and let the cell build what it says.
+- Scissors: Restriction enzymes cut DNA at exact sequences, often leaving sticky ends.
+- Carrier: A plasmid carries the gene. It needs a starting point for copying, a marker and a place to cut.
+- Glue and sorting: Ligase joins the pieces. Gel electrophoresis sorts them, with small ones moving farthest.
+- Copying: PCR doubles DNA each cycle by heating, adding primers and extending with a heat-proof enzyme.
+- In farming: Bt cotton makes a protein that kills bollworms. Golden rice makes vitamin A's starting material.
+- In medicine: Human insulin from bacteria, gene therapy for ADA deficiency, and quick tests for disease.
+= EcoRI cuts at GAATTC
+= PCR: n cycles give 2^n copies
+= DNA is negative, so it moves to the positive end
+@ One DNA molecule goes through 10 PCR cycles. How many copies? :: 2¹⁰ = 1024.
+! The Bt toxin does not harm the plant or the bacterium. It becomes active only in the alkaline gut of certain insects.
+? Enzyme used in PCR | Taq polymerase | ligase | EcoRI | reverse transcriptase only :: From a hot-spring bacterium, so heat does not destroy it.
+? Agrobacterium is used to put genes into | plants | animals | viruses | bacteria only :: It does so in nature with its Ti plasmid.
+? In gel electrophoresis the fragments that move farthest are | the smallest | the largest | the most positive | the circular ones :: They slip through the gel more easily.
+? First gene therapy, in 1990, treated | ADA deficiency | diabetes | malaria | colour blindness :: An immune disorder.
+
+# ecol | Ecology and environment | 10 12 | food
+> Energy flows through once and is lost as heat. Matter goes round and round.
+- Populations: With unlimited food, growth is a J-curve. With limits, an S-curve that levels off at the carrying capacity.
+- Living together: Mutualism helps both. Parasitism and predation help one and harm the other. Competition harms both.
+- Food chains: Only about 10% of the energy passes to the next level. That is why chains are short and tigers are rare.
+- Pyramids: Energy pyramids are always upright. Biomass in the sea can be upside down.
+- Magnification: Poisons that do not break down build up at each level. The top eater gets the most.
+- Biodiversity: Greatest in the tropics. The main threats are habitat loss, over-use, invading species and linked extinctions.
+- Saving it: In place, as in national parks, or elsewhere, as in zoos and seed banks.
+= dN/dt = rN(K − N)/K :: Growth with limits
+= 10% law: each level gets about a tenth
+= log S = log C + Z log A :: Species and area
+@ Plants hold 20,000 J. How much reaches the third trophic level? :: 10% of 10%: 200 J.
+! Ozone high up protects us. Ozone near the ground is a pollutant.
+? A food chain always begins with | producers | herbivores | decomposers | carnivores :: They bring the energy in.
+? The pyramid of energy is | always upright | always inverted | sometimes inverted | spindle-shaped :: Energy is lost at each step.
+? Cuscuta growing on a hedge is | parasitism | mutualism | commensalism | competition :: It takes food from the host.
+? Saving animals in a national park is | in situ conservation | ex situ conservation | cryopreservation | captive breeding :: In their own home.

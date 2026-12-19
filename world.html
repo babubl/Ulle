@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ulle 3D explorer</title>
+<meta name="claude:search" content="An interactive 3D explorer on a black background with several models: a beating heart, the solar system, the inside of the Earth, a living cell and a running car engine. Pick one part or system to see it alone, turn it a full 360 degrees, zoom in and tap any part to read what it is and what it does.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#fff;--soft:#b4b4b4;--line:#333;--c:#fff}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#000;color:var(--ink);font:16px/1.45 Archivo,system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+button:focus-visible,input:focus-visible,canvas:focus-visible{outline:2px solid #fff;outline-offset:2px}
+h1,h2,p{margin:0}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#view{position:fixed;inset:0}
+#view canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+#lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#lines path{fill:none;stroke:#fff;stroke-opacity:.42;stroke-width:1}
+#lines circle{fill:#fff}
+#tags button{position:absolute;left:0;top:0;font-size:13px;line-height:1.15;max-width:104px;padding:5px 2px;text-shadow:0 0 4px #000,0 0 4px #000,0 0 8px #000;text-wrap:balance}
+#tags .r{text-align:left}#tags .l{text-align:right}
+#tags button:hover,#tags .on{color:var(--c);text-decoration:underline;text-underline-offset:3px}
+.lr{position:absolute;left:0;top:0;font-size:13px;color:#8a8a8a;pointer-events:none}
+
+header{position:fixed;inset:0 0 auto;padding:10px 16px 18px;pointer-events:none;background:linear-gradient(#000 82%,transparent)}
+header nav{display:flex;gap:20px;pointer-events:auto;width:max-content}
+header nav a{color:#fff;text-decoration:none;font-size:15px;font-weight:600;padding:8px 0 5px;border-bottom:2px solid #fff}
+h1{font-size:clamp(26px,7vw,46px);line-height:1.05;font-weight:650;font-stretch:112%;margin-top:10px;color:var(--c)}
+#about{font-size:14px;color:#d0d0d0;max-width:44ch;margin-top:5px}
+#sex{display:flex;gap:8px;margin-top:8px;pointer-events:auto}
+.pill{min-height:44px;padding:0 16px;border:1px solid #555;border-radius:22px;font-size:15px}
+.pill[aria-pressed=true]{background:var(--c);color:#000;border-color:var(--c)}
+
+footer{position:fixed;inset:auto 0 0;padding:20px 0 calc(8px + env(safe-area-inset-bottom));background:linear-gradient(transparent,#000 22px)}
+#peel{display:flex;align-items:center;gap:12px;padding:0 16px 2px;font-size:14px}
+#peel input{flex:1;max-width:340px;height:44px;accent-color:#e8705f}
+#tools{display:flex;padding:0 10px}
+#tools button{flex:1;min-height:44px;font-size:14px;color:var(--soft)}
+#tools button[aria-pressed=true]{color:#fff;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:var(--c)}
+#systems{display:flex;gap:8px;overflow-x:auto;padding:4px 16px 8px;scrollbar-width:none}
+#systems::-webkit-scrollbar{display:none}
+#systems button{flex:none;min-height:46px;padding:0 16px;border-radius:23px;background:#1b1b1b;font-size:16px;font-weight:550;display:flex;align-items:center;gap:9px}
+#systems i{width:10px;height:10px;border-radius:50%;background:var(--s)}
+#systems button[aria-pressed=true]{background:var(--s);color:#000}
+#systems button[aria-pressed=true] i{background:#000}
+
+#card{position:fixed;left:10px;right:10px;bottom:calc(142px + env(safe-area-inset-bottom));background:#161616;border-radius:18px;padding:14px 16px 8px}
+#card h2{font-size:22px;line-height:1.1;font-weight:650;font-stretch:108%;color:var(--c);padding-right:44px}
+#card p{font-size:15px;margin-top:7px}#card b{font-weight:650}
+#hit{color:var(--soft)}
+#shut{position:absolute;top:4px;right:6px;width:44px;height:44px;font-size:26px;line-height:1}
+#step{display:flex;justify-content:space-between;gap:10px;margin-top:4px}
+#step button{min-height:44px;font-weight:600;font-size:15px}
+#only{color:var(--c)}
+#load{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);font-size:15px;text-align:center;padding:10px 16px;background:#000c;border-radius:12px;max-width:300px;pointer-events:none}
+#credit{position:fixed;right:14px;top:8px;font-size:13px}
+#credit summary{min-height:44px;display:flex;align-items:center;justify-content:flex-end;cursor:pointer;color:var(--soft);list-style:none}
+#credit summary::-webkit-details-marker{display:none}
+#credit div{position:absolute;right:0;top:44px;width:min(320px,86vw);background:#161616;border-radius:14px;padding:14px;z-index:9;line-height:1.45}
+#credit a{color:#fff}#credit p+p{margin-top:8px}
+@media(min-width:900px){
+ header{width:380px;padding:22px 28px;background:none;text-shadow:0 0 10px #000,0 0 4px #000}h1{margin-top:22px}#about{font-size:16px}
+ footer{display:contents}
+ #systems{position:fixed;left:20px;bottom:20px;flex-direction:column;gap:2px;padding:0;max-height:calc(100vh - 290px);overflow:auto}
+ #systems button{background:none;min-height:40px}#systems button:hover{background:#1b1b1b}#systems button[aria-pressed=true]:hover{background:var(--s)}
+ #tools{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);width:520px;background:#000b;border-radius:22px}
+ #peel{position:fixed;bottom:62px;left:50%;transform:translateX(-50%);width:420px;background:#000b;border-radius:22px}
+ #card{left:auto;right:28px;bottom:28px;width:330px;padding:20px}
+ #tags button{font-size:15px;max-width:170px}#credit{right:28px;top:20px}
+}
+@media(max-height:560px) and (max-width:899px){#about{display:none}}
+html.in header nav{display:none}html.in header{padding-top:8px}html.in h1{margin-top:2px}@media(min-width:900px){html.in header{padding-top:16px}}
+
+#card{bottom:calc(142px + env(safe-area-inset-bottom))}#facts{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:8px;font-size:15px;color:#d0d0d0}#facts b{color:#fff}
+</style>
+</head>
+<body><script>if(self!==top)document.documentElement.classList.add('in')</script>
+<main id="view" aria-label="3D model. Drag to turn, pinch or scroll to zoom."><svg id="lines" aria-hidden="true"></svg><div id="tags"></div></main>
+<header>
+ <nav aria-label="Site"><a href="#" id="wn" aria-current="page"></a></nav>
+ <h1 id="title"></h1>
+ <p id="about"></p>
+ </header>
+<details id="credit"><summary>Sources</summary><div id="src"></div></details>
+<section id="card" aria-live="polite" hidden>
+ <button id="shut" aria-label="Close">×</button>
+ <h2 id="cname"></h2><p id="hit"></p><p id="cwhat"></p><div id="facts"></div>
+ <div id="step"><button id="prev">Previous</button><button id="next">Next</button></div>
+</section>
+<footer>
+ <div id="tools" role="group" aria-label="View">
+  <button data-v="0">Front</button><button data-v="180">Back</button><button data-v="90">Left</button><button data-v="-90">Right</button>
+  <button id="spin" aria-pressed="false">Spin</button><button id="names" aria-pressed="true">Names</button><button id="pause" aria-pressed="false">Pause</button>
+ </div>
+ <div id="systems" role="group" aria-label="Parts"></div>
+</footer>
+<div id="load" role="status">Loading</div>
+
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="js/world.js"></script>
+</body>
+</html>

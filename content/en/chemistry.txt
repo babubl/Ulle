@@ -1,0 +1,409 @@
+# mix | Mixtures and separation | 9
+> To separate a mixture, find one property in which its parts differ, and use it.
+- Pure or mixed: An element or a compound is pure and has fixed properties. A mixture keeps the properties of its parts.
+- Solutions, colloids, suspensions: Particles in a solution are too small to see or to scatter light. In a colloid they scatter it, which is the Tyndall effect. In a suspension they settle.
+- Choosing a method: Different boiling points, distil. One dissolves and one does not, filter. Different densities, use a separating funnel or a centrifuge. Different travel speeds on paper, chromatography.
+- Physical and chemical change: A physical change makes nothing new. A chemical change makes new substances.
+= mass % = mass of solute ÷ mass of solution × 100
+@ 20 g of salt is dissolved in 180 g of water. Find the mass percentage. :: 20 ÷ 200 × 100 = 10%.
+! Divide by the mass of the solution, not the mass of the water.
+? Milk is | a colloid | a true solution | a suspension | a compound :: Fat droplets stay spread in water and scatter light.
+? Two liquids mix fully and boil at 56 °C and 100 °C. Separate them by | distillation | filtration | a separating funnel | a magnet :: They differ in boiling point.
+? Colours in black ink are separated by | chromatography | evaporation | centrifuging | sublimation :: Each dye travels a different distance.
+? Which is a chemical change? | Rusting of iron | Melting of ice | Dissolving sugar | Breaking glass :: A new substance forms.
+
+# mole | Atoms, molecules and the mole | 9 11
+> Atoms are too small to count, so chemists weigh them. The mole turns grams into numbers of atoms.
+- Laws of combination: Mass is conserved, and a compound always has the same proportions by mass. Atoms explain both.
+- The mole: 6.022 × 10²³ particles. One mole of anything weighs its formula mass in grams.
+- Balancing: The numbers in a balanced equation are mole ratios, not mass ratios.
+- Limiting reagent: The reactant that runs out first decides how much product you get.
+- Empirical formula: The simplest whole-number ratio. The molecular formula is a multiple of it.
+= moles = mass ÷ molar mass = particles ÷ 6.022 × 10²³
+= moles of gas = volume ÷ 22.4 L :: At 0 °C and 1 atm
+= molarity = moles of solute ÷ litres of solution
+= molality = moles of solute ÷ kg of solvent
+@ How much water forms from 4 g of hydrogen and 16 g of oxygen? :: 2 mol H₂ and 0.5 mol O₂. 2H₂ + O₂ → 2H₂O, so oxygen limits and gives 1 mol, 18 g of water.
+! The limiting reagent is not simply the one with less mass. Convert to moles first.
+? Number of molecules in 9 g of water | 3.01 × 10²³ | 6.02 × 10²³ | 1.2 × 10²⁴ | 9 :: Half a mole.
+? 4 g of NaOH (40 g/mol) is dissolved to make 500 mL. Molarity | 0.2 M | 0.1 M | 0.8 M | 2 M :: 0.1 mol ÷ 0.5 L.
+? A compound is 40% C, 6.7% H, 53.3% O. Its empirical formula is | CH₂O | CHO | C₂H₄O | CH₄O :: 3.33 : 6.7 : 3.33.
+? Which changes with temperature? | Molarity | Molality | Mole fraction | Mass percent :: It depends on volume.
+
+# atom | Structure of the atom | 9 11
+> An electron is not a little planet. It is a cloud, and an orbital is the shape of that cloud.
+- Three discoveries: Thomson found the electron, Rutherford the nucleus, Chadwick the neutron.
+- Bohr's model: Electrons sit on fixed energy levels. It works for hydrogen and fails for atoms with more electrons.
+- Uncertainty: You cannot know exactly both where an electron is and how fast it is moving.
+- Quantum numbers: n gives size and energy, l the shape, m the direction, s the spin. No two electrons in an atom share all four.
+- Filling order: Lowest energy first. Orbitals of equal energy each get one electron before any gets two.
+- Special cases: Half-filled and full d subshells are extra stable, so chromium is 3d⁵4s¹ and copper 3d¹⁰4s¹.
+= A = protons + neutrons,  Z = protons
+= greatest number in shell n = 2n²
+= E_n = −13.6 Z²/n² eV :: One-electron atoms and ions
+= Δx × Δp ≥ h/4π
+= radial nodes = n − l − 1
+@ How many unpaired electrons does Fe³⁺ have? (Z = 26) :: Fe is 3d⁶4s². Remove the 4s electrons first, then one 3d: 3d⁵, so 5 unpaired.
+! When an atom such as iron forms an ion, the 4s electrons leave before the 3d.
+? Which set of quantum numbers is not allowed? | n = 2, l = 2, m = 0 | n = 3, l = 2, m = −1 | n = 1, l = 0, m = 0 | n = 4, l = 3, m = 3 :: l can only go up to n − 1.
+? Shape of a p orbital | dumb-bell | sphere | ring | cube :: Two lobes with a node at the nucleus.
+? Electrons that fit in the d subshell | 10 | 6 | 14 | 2 :: 5 orbitals with 2 each.
+? Isotopes differ in the number of | neutrons | protons | electrons | shells :: Same Z, different A.
+
+# peri | The periodic table | 11
+> The table is sorted by proton number. Its patterns come from two things: how many shells, and how strongly the nucleus pulls.
+- Why columns behave alike: They have the same number of outer electrons.
+- Across a period: More protons pull on the same shell, so atoms get smaller and hold electrons tighter.
+- Down a group: More shells, so atoms get larger and lose outer electrons more easily.
+- Ionisation enthalpy: Energy to remove an electron. It dips at group 13 and group 16, because of the new p subshell and the first paired electron.
+- Ions: Losing electrons makes an atom smaller, gaining makes it larger.
+= size: falls across, grows down
+= ionisation enthalpy: rises across, falls down
+= electronegativity: rises across, falls down. Fluorine is highest
+= same number of electrons: more protons means a smaller ion
+@ Arrange Na⁺, Mg²⁺, F⁻, O²⁻ by size. :: All have 10 electrons. More protons pull tighter: Mg²⁺ < Na⁺ < F⁻ < O²⁻.
+! Nitrogen has a higher first ionisation enthalpy than oxygen. Its half-filled p subshell is extra stable.
+? Largest atom | K | Na | Li | Cl :: It has the most shells.
+? Highest first ionisation enthalpy | N | O | C | B :: Half-filled 2p³.
+? Chlorine, not fluorine, has the most negative electron gain enthalpy because | fluorine is so small that its electrons repel the new one | chlorine has more protons | fluorine is a gas | chlorine is a metal :: Crowding in a tiny shell.
+? An element has the outer configuration 3s²3p⁴. It is in group | 16 | 14 | 4 | 6 of the d block :: 2 + 4 outer electrons, plus 10.
+
+# bond | Chemical bonding | 11 | bonds
+> Atoms bond because the pair together has less energy than the two apart.
+- Ionic: One atom gives electrons, another takes them. Opposite charges then hold a whole crystal together.
+- Covalent: Atoms share a pair. If one pulls harder, the bond is polar.
+- Shape (VSEPR): Electron pairs get as far apart as they can. Lone pairs push harder than bonding pairs, so they squeeze the angles.
+- Hybridisation: Count the sigma bonds and lone pairs on the atom. 2 is sp, 3 is sp², 4 is sp³, 5 is sp³d, 6 is sp³d².
+- Molecular orbitals: Atomic orbitals combine into bonding and antibonding ones. This explains why oxygen is magnetic.
+- Hydrogen bond: H joined to N, O or F is attracted to another such atom. It is why water is a liquid and ice floats.
+= bond order = (bonding − antibonding electrons)/2
+= sp 180°, sp² 120°, sp³ 109.5°
+= higher bond order: shorter, stronger bond
+= CH₄ 109.5°, NH₃ 107°, H₂O 104.5°
+@ Find the shape and hybridisation of XeF₄. :: Xe has 4 bonds and 2 lone pairs: 6 regions, sp³d². The lone pairs sit opposite each other, leaving a square planar shape.
+! Polar bonds do not always make a polar molecule. In CO₂ the two pulls cancel.
+? Shape of NH₃ | trigonal pyramidal | tetrahedral | trigonal planar | T-shaped :: Three bonds and one lone pair.
+? Which has zero dipole moment? | BF₃ | NH₃ | H₂O | CHCl₃ :: Flat and symmetric, the pulls cancel.
+? Bond order of O₂ | 2 | 1 | 3 | 1.5 :: (10 − 6)/2.
+? Hybridisation of carbon in ethyne, C₂H₂ | sp | sp² | sp³ | sp³d :: Two sigma bonds, no lone pair.
+
+# cthermo | Chemical thermodynamics | 11
+> A reaction runs by itself if it lowers the total free energy. Giving out heat helps, and so does spreading things out.
+- Enthalpy: Heat exchanged at constant pressure. Negative means heat is given out.
+- Hess's law: The enthalpy change depends only on start and finish, not the route. So you can add equations like sums.
+- Bond energies: Breaking bonds costs energy, making bonds returns it.
+- Entropy: A measure of how spread out energy and particles are. Gases have far more than solids.
+- Gibbs energy: It weighs enthalpy against entropy. Negative means the change can happen by itself.
+= ΔH = ΔU + Δn_gRT :: Δn counts moles of gas only
+= ΔH = Σ bonds broken − Σ bonds formed
+= ΔG = ΔH − TΔS
+= ΔG° = −RT ln K
+@ ΔH = +30 kJ and ΔS = +100 J/K. Above what temperature is the change spontaneous? :: T = ΔH/ΔS = 30000/100 = 300 K.
+! Spontaneous does not mean fast. Diamond turning into graphite is spontaneous and takes longer than you can imagine.
+? For a spontaneous change at constant temperature and pressure | ΔG < 0 | ΔH < 0 always | ΔS < 0 | ΔG > 0 :: Only ΔG decides.
+? Entropy rises most when | a solid becomes a gas | a gas becomes a liquid | a liquid freezes | a gas is compressed :: The particles spread out most.
+? Standard enthalpy of formation of O₂ gas | 0 | −393 kJ/mol | 249 kJ/mol | 498 kJ/mol :: It is an element in its usual form.
+? ΔH negative and ΔS positive. The reaction is | spontaneous at all temperatures | never spontaneous | spontaneous only when hot | spontaneous only when cold :: Both terms make ΔG negative.
+
+# equi | Equilibrium | 11
+> At equilibrium nothing seems to happen, because the forward and backward reactions run at the same speed.
+- Dynamic balance: Both reactions continue. Amounts stay constant, though they are rarely equal.
+- The constant K: Products over reactants, each raised to its number in the equation. It changes only with temperature.
+- Q against K: If Q is less than K, the reaction moves forward. If more, it moves back.
+- Le Chatelier: Disturb a balance and it shifts to oppose you. More pressure favours the side with fewer gas molecules.
+- pH: A scale for hydrogen ions. One step is a factor of ten.
+- Buffer: A weak acid with its salt mops up small additions of acid or alkali. Your blood is one.
+= K_p = K_c(RT)^{Δn}
+= pH = −log[H⁺],  pH + pOH = 14 :: At 25 °C
+= [H⁺] = √(K_aC) :: Weak acid
+= pH = pK_a + log([salt]/[acid]) :: Buffer
+= K_{sp} = [A⁺][B⁻] :: A salt AB that barely dissolves
+@ Find the pH of 0.001 M HCl. :: [H⁺] = 10⁻³, so pH = 3.
+! A catalyst does not move the equilibrium. It only gets you there sooner.
+? N₂ + 3H₂ ⇌ 2NH₃. Raising the pressure | makes more ammonia | makes less ammonia | changes K | has no effect :: 4 gas molecules become 2.
+? pH falls from 5 to 3. [H⁺] becomes | 100 times larger | 2 times larger | 20 times larger | 100 times smaller :: Two steps of ten.
+? Conjugate base of HSO₄⁻ | SO₄²⁻ | H₂SO₄ | OH⁻ | HSO₃⁻ :: Remove one H⁺.
+? An exothermic reaction at equilibrium is heated. K | falls | rises | stays the same | becomes zero :: The balance shifts to absorb heat, backwards.
+
+# acid | Acids, bases and salts | 10 | ph
+> Acids give out hydrogen ions in water. Bases take them in. Mix them and you get salt and water.
+- Indicators: Litmus turns red in acid and blue in base. Universal indicator shows how strong.
+- Strong or weak: A strong acid splits up completely in water, a weak one only a little. That is different from concentrated or dilute.
+- Reactions of acids: With a metal they give hydrogen. With a carbonate they give carbon dioxide. With a base they give salt and water.
+- Salts you use: Baking soda is NaHCO₃, washing soda Na₂CO₃·10H₂O, bleaching powder CaOCl₂, plaster of Paris CaSO₄·½H₂O.
+- In daily life: Tooth enamel starts to dissolve below about pH 5.5. An antacid is a mild base.
+= acid + base → salt + water
+= acid + metal → salt + hydrogen
+= acid + carbonate → salt + water + CO₂
+@ Why does dry HCl gas not turn dry blue litmus red? :: It needs water to form H⁺ ions. No water, no acid behaviour.
+! Always add acid to water, slowly. Water added to strong acid can boil and spit.
+? A solution has pH 9. It is | basic | acidic | neutral | a strong acid :: Above 7.
+? Gas that turns lime water milky | CO₂ | H₂ | O₂ | N₂ :: It forms white calcium carbonate.
+? Chemical name of baking soda | sodium hydrogencarbonate | sodium carbonate | calcium carbonate | sodium hydroxide :: NaHCO₃.
+? A bee sting is soothed by a mild | base | acid | salt solution | alcohol :: The sting contains acid.
+
+# react | Chemical reactions | 10
+> A reaction rearranges atoms. None appear, none vanish, so both sides must balance.
+- Balancing: Change only the numbers in front, never the small numbers inside a formula.
+- Combination and decomposition: Two become one, or one becomes many.
+- Displacement: A more reactive element pushes a less reactive one out of its compound.
+- Double displacement: Two compounds swap partners, often leaving a solid that settles.
+- Oxidation and reduction: Gaining oxygen or losing hydrogen is oxidation. The reverse is reduction. They always happen together.
+- Everyday cases: Rusting is iron oxidising in air and water. Rancid food is fat oxidising, so crisps are packed in nitrogen.
+= Fe + CuSO₄ → FeSO₄ + Cu :: Displacement
+= CaCO₃ → CaO + CO₂ :: Decomposition by heat
+= Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl :: A white solid forms
+@ Balance Fe + H₂O → Fe₃O₄ + H₂. :: 3Fe + 4H₂O → Fe₃O₄ + 4H₂.
+! Never balance by altering a formula. H₂O₂ is not water.
+? An iron nail is placed in copper sulphate solution. The blue colour | fades | deepens | turns red | does not change :: Iron replaces copper, giving pale green iron sulphate.
+? In CuO + H₂ → Cu + H₂O, the substance oxidised is | H₂ | CuO | Cu | H₂O :: It gains oxygen.
+? Respiration is | exothermic | endothermic | a decomposition that absorbs heat | a physical change :: It releases energy.
+? Which prevents rusting? | Galvanising | Salt water | Warm moist air | Scratching the paint :: A zinc coat protects the iron.
+
+# redox | Redox reactions | 11
+> Oxidation is losing electrons, reduction is gaining them. One cannot happen without the other.
+- Oxidation number: A bookkeeping charge. Follow it and you see where the electrons went.
+- Agents: The oxidising agent takes electrons, so it is itself reduced.
+- Balancing: Make the electrons lost equal the electrons gained. Then balance oxygen with water and hydrogen with H⁺ or OH⁻.
+- Disproportionation: One element is both oxidised and reduced, as when H₂O₂ splits into water and oxygen.
+= free element: 0.  O usually −2, −1 in peroxides.  H usually +1, −1 with metals
+= sum of oxidation numbers = overall charge
+= MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O :: In acid
+@ Find the oxidation number of Cr in K₂Cr₂O₇. :: 2(+1) + 2x + 7(−2) = 0, so x = +6.
+! The oxidising agent is the one that gets reduced. The names feel backwards.
+? Oxidation number of S in H₂SO₄ | +6 | +4 | −2 | +2 :: 2 + x − 8 = 0.
+? In Zn + Cu²⁺ → Zn²⁺ + Cu, the oxidising agent is | Cu²⁺ | Zn | Zn²⁺ | Cu :: It takes the electrons.
+? Electrons gained by MnO₄⁻ when it becomes Mn²⁺ | 5 | 2 | 7 | 3 :: +7 to +2.
+? Oxidation number of O in H₂O₂ | −1 | −2 | 0 | +1 :: It is a peroxide.
+
+# metal | Metals and non-metals | 10
+> Metals lose electrons easily. How easily decides how they react, and how hard they are to win from their ores.
+- Properties: Metals shine, bend and conduct. Non-metals are usually dull, brittle and poor conductors. Mercury and bromine are liquid.
+- Reactivity series: K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Hg, Ag, Au. Those above hydrogen push it out of dilute acids.
+- Ionic compounds: High melting points, and they conduct when melted or dissolved because the ions can move.
+- Extraction: The least reactive are found free or need only heat. Middle ones are reduced with carbon. The most reactive need electricity.
+- Corrosion and alloys: Iron rusts, silver blackens, copper turns green. Mixing metals makes an alloy, often harder than either.
+= 2Al + Fe₂O₃ → 2Fe + Al₂O₃ + heat :: Thermite, used to join rails
+= roasting: sulphide ore heated in air.  Calcination: carbonate ore heated with little air
+@ Why is aluminium extracted by electrolysis, not with carbon? :: Aluminium holds oxygen more strongly than carbon does, so carbon cannot take it at practical temperatures.
+! Aluminium is reactive but lasts well. A thin oxide layer seals its surface.
+? Which metal does not react with dilute HCl? | Copper | Zinc | Iron | Magnesium :: It lies below hydrogen.
+? Which oxide is amphoteric? | Al₂O₃ | Na₂O | CO₂ | MgO :: It reacts with both acids and bases.
+? Solid NaCl does not conduct because | its ions cannot move | it has no ions | it is covalent | it has free electrons :: Melt it and it conducts.
+? Brass is an alloy of | copper and zinc | copper and tin | iron and carbon | lead and tin :: Copper with tin is bronze.
+
+# orgb | Carbon and organic basics | 10 11
+> Carbon makes four strong bonds and links to itself. That is enough to build millions of compounds.
+- Why carbon: Four bonds, long chains, branches, rings, and double or triple bonds.
+- Homologous series: Same functional group, each member one CH₂ longer. Chemistry stays alike while boiling points climb.
+- Isomers: Same formula, different structure.
+- How electrons shift: The inductive effect pulls along single bonds and fades quickly. Resonance spreads charge over several atoms and makes a species more stable.
+- Who attacks whom: Nucleophiles are rich in electrons and seek positive centres. Electrophiles are short of them.
+- Intermediates: Carbocations and free radicals are more stable with more carbon groups attached.
+- Soap: One end loves water and the other loves grease. In clusters called micelles it lifts dirt away.
+= alkane C_nH_{2n+2},  alkene C_nH_{2n},  alkyne C_nH_{2n−2}
+= degree of unsaturation = (2C + 2 + N − H − X)/2
+= carbocation stability: 3° > 2° > 1° > methyl
+@ How many rings or double bonds are in C₆H₆? :: (14 − 6)/2 = 4. Benzene has one ring and three double bonds.
+! Resonance structures are not flipping between forms. The real molecule is one fixed blend of them all.
+? Number of structural isomers of C₄H₁₀ | 2 | 1 | 3 | 4 :: Butane and 2-methylpropane.
+? Which is a nucleophile? | NH₃ | BF₃ | H⁺ | AlCl₃ :: It has a lone pair to give.
+? Most stable carbocation | (CH₃)₃C⁺ | CH₃⁺ | CH₃CH₂⁺ | (CH₃)₂CH⁺ :: Three carbon groups share the charge.
+? IUPAC name of CH₃CH(CH₃)CH₂CH₃ | 2-methylbutane | 3-methylbutane | pentane | 2-ethylpropane :: Number from the end nearer the branch.
+
+# hydro | Hydrocarbons | 11
+> Single bonds swap atoms. Double bonds open up and add them. Benzene refuses to add, because its ring is too stable to break.
+- Alkanes: Unreactive. In sunlight they swap hydrogen for chlorine by a free-radical chain.
+- Alkenes: The pi bond is exposed, so electrophiles add across it.
+- Markovnikov's rule: When HX adds to an alkene, H goes to the carbon that already has more hydrogens. That route passes through the more stable carbocation.
+- Peroxide effect: With HBr and a peroxide the order reverses. It works only for HBr.
+- Alkynes: A hydrogen on a triple-bonded end carbon is weakly acidic.
+- Aromatic: A flat ring with 4n + 2 pi electrons is extra stable, so benzene substitutes instead of adding.
+= alkene + Br₂: brown colour disappears :: Test for a double bond
+= Hückel: 4n + 2 π electrons
+= ozonolysis: cut the C=C and cap each end with O
+@ What forms when HBr adds to propene? :: H joins the CH₂ end, Br the middle carbon: 2-bromopropane. With peroxide, 1-bromopropane.
+! Benzene does not decolourise bromine water even though it is drawn with double bonds.
+? Ozonolysis of but-2-ene followed by Zn and water gives | ethanal only | methanal and propanal | propanone | ethanoic acid only :: Both halves are CH₃CHO.
+? Which has an acidic hydrogen? | Ethyne | Ethene | Ethane | Benzene :: An sp carbon holds electrons closely.
+? A –NO₂ group on benzene directs the next group to | meta | ortho | para | ortho and para :: It pulls electrons away.
+? The most stable conformation of ethane | staggered | eclipsed | chair | boat :: The bonds are farthest apart.
+
+# sol | Solutions | 12
+> Dissolve something and the solvent finds it harder to leave. Boiling point goes up, freezing point goes down.
+- Raoult's law: Each liquid's vapour pressure falls in proportion to its share of the mixture.
+- Ideal or not: If unlike molecules attract more than like ones, vapour pressure is lower than expected, and heat is released on mixing. If less, it is higher.
+- Colligative properties: They depend only on how many particles are dissolved, not what they are.
+- Osmosis: Solvent moves through a membrane towards the more concentrated side. Enough pressure reverses it and makes fresh water from the sea.
+- van 't Hoff factor: Salts split into ions, so they count more than once.
+= p = x_1p_1° + x_2p_2°
+= ΔT_b = iK_bm,  ΔT_f = iK_fm
+= Π = iCRT
+= p = K_Hx :: Henry's law for gases
+@ Which freezes lowest: 0.1 m glucose, NaCl or CaCl₂? :: i = 1, 2 and 3. CaCl₂ has the most particles, so it freezes lowest.
+! A higher Henry's constant means the gas is less soluble, not more.
+? Red blood cells placed in pure water | swell and burst | shrink | stay the same | dissolve instantly :: Water moves in by osmosis.
+? Vapour pressure falls when salt is added because | fewer solvent molecules are at the surface | salt evaporates | the temperature falls | water becomes heavier :: Salt takes up part of the surface.
+? A mixture shows positive deviation from Raoult's law when | unlike molecules attract less than like ones | heat is released | volume shrinks | the parts react :: Molecules escape more easily.
+? Divers get "the bends" because | nitrogen comes out of the blood as pressure falls | oxygen is used up | blood freezes | salt enters the lungs :: Henry's law in reverse.
+
+# echem | Electrochemistry | 12
+> Put the two halves of a redox reaction in separate beakers and the electrons must travel through your wire.
+- Galvanic cell: A spontaneous reaction makes electricity. Oxidation is at the anode, reduction at the cathode.
+- Electrode potential: How strongly something pulls in electrons compared with hydrogen. Higher means a better oxidising agent.
+- Nernst equation: Cell voltage depends on concentration and falls to zero at equilibrium.
+- Conductivity: Molar conductivity rises on dilution. At infinite dilution each ion contributes independently.
+- Electrolysis: Electricity drives a reaction the other way. The amount deposited depends on the charge passed.
+= E°_{cell} = E°_{cathode} − E°_{anode}
+= E = E° − (0.059/n) log Q :: At 25 °C
+= ΔG° = −nFE°
+= moles of electrons = It/F,  F = 96500 C
+@ How much copper is deposited by 9650 C from Cu²⁺? (Cu = 63.5) :: 0.1 mol of electrons gives 0.05 mol of Cu, about 3.2 g.
+! Oxidation is always at the anode. In a galvanic cell the anode is negative, in electrolysis it is positive.
+? E° of Zn²⁺/Zn is −0.76 V and of Cu²⁺/Cu is +0.34 V. Cell voltage | 1.10 V | 0.42 V | −1.10 V | −0.42 V :: 0.34 − (−0.76).
+? The salt bridge | keeps both sides electrically neutral | supplies electrons | raises the voltage | dissolves the electrodes :: Its ions balance the charge.
+? Strongest oxidising agent among these | F₂ | Cl₂ | Ag⁺ | Cu²⁺ :: It has the highest electrode potential.
+? On dilution, the conductivity of an electrolyte solution | falls, while molar conductivity rises | rises, while molar conductivity falls | and molar conductivity both rise | and molar conductivity both fall :: Fewer ions in each cm³, but each is freer.
+
+# kinet | Chemical kinetics | 12 | halflife
+> Molecules must collide hard enough and the right way round. Rate counts the successful collisions.
+- Rate law: How rate depends on concentration. The powers come from experiment, not from the balanced equation.
+- Order: The sum of those powers. It can be zero or a fraction.
+- First order: The half-life is constant, however much you start with. Radioactive decay is first order.
+- Activation energy: The hill the reactants must climb. Warming by 10 degrees often about doubles the rate, because many more molecules can clear it.
+- Catalyst: Offers a lower hill. It does not change ΔH or the equilibrium.
+= rate = k[A]^x[B]^y
+= first order: k = (2.303/t) log([A]_0/[A]),  t_{½} = 0.693/k
+= zero order: [A] = [A]_0 − kt,  t_{½} = [A]_0/2k
+= k = Ae^{−E_a/RT} :: Arrhenius
+@ A first-order reaction is 75% complete in 60 minutes. Find its half-life. :: 25% left is two half-lives, so 30 minutes.
+! Order and molecularity are different. Order is measured. Molecularity counts the molecules in one step and is never zero.
+? Doubling [A] makes the rate 4 times larger. The order in A is | 2 | 1 | 4 | 0 :: 2² = 4.
+? Unit of k for a first-order reaction | s⁻¹ | mol L⁻¹ s⁻¹ | L mol⁻¹ s⁻¹ | none :: Rate divided by concentration.
+? A plot of ln k against 1/T is a straight line with slope | −E_a/R | E_a/R | −R/E_a | ln A :: From the Arrhenius equation.
+? A catalyst increases the rate because it | lowers the activation energy | raises the temperature | increases ΔH | shifts the equilibrium :: More collisions succeed.
+
+# dblock | d and f block elements | 12
+> Inner d electrons are close in energy to the outer ones. That gives many oxidation states, colours and catalysts.
+- Variable states: The ns and (n − 1)d electrons can both take part. Manganese runs from +2 to +7.
+- Colour: Light lifts an electron between split d levels. Empty or full d levels give colourless ions.
+- Magnetism: Each unpaired electron adds to it.
+- Catalysts: Variable states and good surfaces make them useful: iron in the Haber process, V₂O₅ for sulphuric acid.
+- Lanthanoid contraction: 4f electrons shield poorly, so atoms shrink steadily. Zirconium and hafnium end up almost the same size.
+- Two to know: KMnO₄ and K₂Cr₂O₇ are strong oxidising agents in acid.
+= magnetic moment = √(n(n + 2)) BM :: n unpaired electrons
+= 2CrO₄²⁻ (yellow) + 2H⁺ ⇌ Cr₂O₇²⁻ (orange) + H₂O
+@ Find the magnetic moment of Mn²⁺. (Z = 25) :: 3d⁵, five unpaired. √35 = 5.92 BM.
+! Zinc is in the d block but is not a transition element. Its d shell is full in the atom and in Zn²⁺.
+? Which ion is colourless? | Sc³⁺ | Ti³⁺ | Cu²⁺ | Ni²⁺ :: Its d shell is empty.
+? Highest oxidation state of manganese | +7 | +2 | +4 | +6 :: As in KMnO₄.
+? Most common oxidation state of lanthanoids | +3 | +2 | +4 | +1 :: A few also show +2 or +4.
+? Zr and Hf have similar radii because of | the lanthanoid contraction | equal nuclear charge | hydrogen bonding | resonance :: Poor shielding by 4f electrons.
+
+# cplx2 | Coordination compounds | 12
+> A metal ion sits at the centre, and ligands lend it pairs of electrons. The ligands decide its colour and shape.
+- Ligand and coordination number: A ligand donates a pair. The coordination number counts the donor atoms attached.
+- Naming: Ligands in alphabetical order, then the metal with its oxidation state. Negative complexes end in -ate.
+- Isomers: Cis and trans place the same ligands differently. Optical isomers are mirror images that do not match.
+- Crystal field: Ligands split the d orbitals into two sets. A large gap pairs the electrons, a small gap leaves them spread.
+- Strong and weak ligands: CN⁻ and CO split widely. F⁻ and Cl⁻ split a little.
+- In life: Haemoglobin holds iron, chlorophyll holds magnesium, vitamin B₁₂ holds cobalt. Cisplatin treats cancer.
+= I⁻ < Br⁻ < Cl⁻ < F⁻ < H₂O < NH₃ < en < CN⁻ < CO :: Part of the spectrochemical series
+= effective atomic number = Z − oxidation state + 2 × coordination number
+@ Is [Fe(CN)₆]⁴⁻ magnetic? :: Fe²⁺ is d⁶. CN⁻ is a strong ligand, so all six pair up. No unpaired electrons: it is diamagnetic.
+! In K₄[Fe(CN)₆] the iron is +2, not +4. Balance the charges: 4 − 6 + x = 0.
+? Oxidation state of Co in [Co(NH₃)₆]Cl₃ | +3 | +6 | 0 | +2 :: NH₃ is neutral and there are three Cl⁻.
+? Coordination number in [Co(en)₃]³⁺ | 6 | 3 | 4 | 9 :: Each en holds on at two points.
+? Moles of AgCl from one mole of [Co(NH₃)₅Cl]Cl₂ with excess AgNO₃ | 2 | 3 | 1 | 0 :: Only the chloride outside the bracket reacts.
+? Metal in chlorophyll | magnesium | iron | cobalt | copper :: Iron is in haemoglobin.
+
+# halo | Haloalkanes and haloarenes | 12
+> The halogen pulls electrons away and leaves the carbon slightly positive. Nucleophiles come for that carbon.
+- SN2: The nucleophile comes in from behind as the halide leaves, in one step. Crowding slows it, and the arrangement flips.
+- SN1: The halide leaves first and a carbocation forms. It favours tertiary carbon, and gives both arrangements.
+- Elimination: A strong base takes a hydrogen from the neighbour and a double bond forms. The more substituted alkene usually wins.
+- Haloarenes: The halogen's lone pair blends with the ring, so the bond is short and strong, and substitution is hard.
+- Grignard reagent: RMgX makes carbon behave as a negative centre. Keep it dry: water destroys it.
+= SN2: methyl > 1° > 2° > 3°
+= SN1: 3° > 2° > 1° > methyl
+= leaving ease: I > Br > Cl > F
+= aqueous KOH substitutes, alcoholic KOH eliminates
+@ What does 2-bromobutane give with alcoholic KOH? :: Mostly but-2-ene, the more substituted alkene. A little but-1-ene.
+! Aqueous and alcoholic KOH give different products. Exams rely on you missing that one word.
+? Which reacts fastest by SN2? | CH₃Br | (CH₃)₃CBr | (CH₃)₂CHBr | C₆H₅Br :: The least crowded.
+? SN1 at a chiral carbon gives mainly | a mixture of both mirror forms | only inversion | only retention | no reaction :: The flat carbocation is open on both sides.
+? CH₃MgBr with water gives | methane | methanol | ethane | bromomethane :: It takes a proton.
+? Which has the highest boiling point? | CH₃I | CH₃Br | CH₃Cl | CH₃F :: More electrons, stronger attraction.
+
+# alc | Alcohols, phenols and ethers | 12
+> It is the O–H bond that matters. How willingly it lets go of hydrogen sets phenol apart from alcohol.
+- Boiling points: Alcohols hydrogen-bond with each other, so they boil far higher than ethers of the same mass.
+- Acidity: Phenol is a stronger acid than alcohol, because the ring spreads the negative charge. Groups that pull electrons make it stronger still.
+- Oxidation: Primary alcohols give aldehydes, then acids. Secondary give ketones. Tertiary resist.
+- Lucas test: With HCl and ZnCl₂, tertiary turns cloudy at once, secondary in minutes, primary not at room temperature.
+- Phenol's ring: The –OH group feeds electrons into it, so it reacts quickly at ortho and para.
+- Ethers: Made by Williamson synthesis, from an alkoxide and a primary halide.
+= 1° alcohol → aldehyde → acid,  2° → ketone
+= R–O⁻ + R′–X → R–O–R′ :: Williamson, best with primary R′X
+= phenol + Br₂ water → 2,4,6-tribromophenol, white
+@ How would you tell phenol from ethanol? :: Add neutral ferric chloride. Phenol gives a violet colour, ethanol does not.
+! In Williamson synthesis the halide must not be tertiary, or you get an alkene.
+? Strongest acid | p-nitrophenol | phenol | ethanol | p-cresol :: The nitro group spreads the charge further.
+? Propan-2-ol on oxidation gives | propanone | propanal | propanoic acid | propene :: A secondary alcohol.
+? Turns cloudy at once with Lucas reagent | 2-methylpropan-2-ol | butan-1-ol | butan-2-ol | ethanol :: Tertiary.
+? Ethanol boils higher than methoxymethane because of | hydrogen bonding | greater mass | a double bond | ionic bonds :: They have the same formula, C₂H₆O.
+
+# ald | Aldehydes, ketones and acids | 12
+> The carbon of C=O is short of electrons, so nucleophiles add to it. The hydrogens next door become slightly acidic.
+- Nucleophilic addition: Aldehydes react faster than ketones. They are less crowded and their carbon is more positive.
+- Telling them apart: Aldehydes reduce Tollens' reagent to a silver mirror. Ketones do not.
+- Aldol: With a hydrogen on the next carbon, dilute base joins two molecules.
+- Cannizzaro: With no such hydrogen, strong base turns one molecule into acid and another into alcohol.
+- Iodoform test: CH₃CO– or CH₃CH(OH)– gives a yellow solid.
+- Acids: Their ion shares its charge over two oxygens, so they are stronger than phenol. Chlorine nearby makes them stronger.
+= reactivity: HCHO > CH₃CHO > CH₃COCH₃
+= Clemmensen or Wolff–Kishner: C=O → CH₂
+= RCOOH + R′OH ⇌ RCOOR′ + H₂O :: Ester, with acid
+= acid strength: CCl₃COOH > CHCl₂COOH > CH₂ClCOOH > CH₃COOH
+@ Which undergo the Cannizzaro reaction: HCHO, CH₃CHO, C₆H₅CHO? :: HCHO and C₆H₅CHO. Neither has an alpha hydrogen.
+! The iodoform test is not for all ketones. There must be a CH₃ next to the C=O.
+? Gives a silver mirror | ethanal | propanone | ethanoic acid | ethanol :: Only the aldehyde is easily oxidised.
+? Gives a yellow solid with I₂ and NaOH | ethanol | methanol | propan-1-ol | methanal :: It is oxidised to CH₃CHO first.
+? Reagent that turns an acid into an alcohol | LiAlH₄ | NaBH₄ | Tollens' reagent | PCC :: NaBH₄ is too mild.
+? Which releases CO₂ from NaHCO₃? | Ethanoic acid | Phenol | Ethanol | Propanone :: Phenol is too weak.
+
+# amine | Amines | 12
+> Nitrogen's lone pair does everything. The more available it is, the stronger the base.
+- Basic strength: Alkyl groups push electrons towards nitrogen. In aniline the ring draws the lone pair in, so it is a much weaker base.
+- In water: Crowding and hydrogen bonding also count, so secondary methylamine is the strongest of the methylamines.
+- Making them: Reduce a nitro compound, a nitrile or an amide. Hoffmann bromamide gives an amine with one carbon fewer.
+- Hinsberg test: Separates primary, secondary and tertiary amines by how their products behave with alkali.
+- Diazonium salts: Made from aniline below 5 °C. They can be swapped for Cl, Br, CN, OH and more, and couple to make bright dyes.
+= water, methyl: 2° > 1° > 3° > NH₃
+= RCONH₂ + Br₂ + 4NaOH → RNH₂ + Na₂CO₃ + 2NaBr + 2H₂O
+= ArNH₂ + NaNO₂ + 2HX → ArN₂⁺X⁻ :: 0 to 5 °C
+@ How do you turn aniline into chlorobenzene? :: Diazotise it at 0 to 5 °C, then treat with Cu₂Cl₂ in HCl: the Sandmeyer reaction.
+! Aniline does not undergo Friedel–Crafts. Its lone pair binds to the AlCl₃ catalyst.
+? Strongest base in water | (CH₃)₂NH | NH₃ | C₆H₅NH₂ | (CH₃)₃N :: Two methyl groups, not too crowded.
+? Foul-smelling product in the carbylamine test comes from | primary amines | secondary amines | tertiary amines | amides :: It forms an isocyanide.
+? Hoffmann bromamide reaction on ethanamide gives | methanamine | ethanamine | propanamine | ethanol :: One carbon is lost.
+? Diazonium salts are kept cold because they | decompose when warm | freeze | are coloured | are acids :: They lose nitrogen gas.
+
+# biom | Biomolecules | 11 12
+> Life builds huge molecules from a small kit: sugars, amino acids and nucleotides, joined with the loss of water.
+- Carbohydrates: Glucose is the basic unit. Starch and cellulose are both made of it. A different link makes one food and the other wood.
+- Proteins: Chains of amino acids. The sequence decides the fold, and the fold decides the job.
+- Denaturing: Heat or acid unfolds a protein without breaking the chain. A boiled egg cannot be unboiled.
+- Enzymes: Proteins that speed up reactions by fitting their target. Each has a best temperature and pH.
+- Nucleic acids: DNA stores instructions, RNA carries them. A pairs with T, or U in RNA, and G with C.
+- Vitamins: B and C dissolve in water. A, D, E and K dissolve in fat.
+= sucrose = glucose + fructose
+= lactose = glucose + galactose,  maltose = glucose + glucose
+= amino acids join by a peptide bond, –CO–NH–
+= A = T, two hydrogen bonds.  G ≡ C, three
+@ One strand of DNA reads ATGC. Write its partner. :: TACG, running the opposite way.
+! Sucrose is not a reducing sugar. Both its reducing ends are used in the link.
+? Bond that joins amino acids | peptide | glycosidic | ester | hydrogen :: It forms with the loss of water.
+? Not a reducing sugar | sucrose | glucose | maltose | lactose :: Both reducing ends are locked.
+? Lack of vitamin C causes | scurvy | rickets | night blindness | beriberi :: Vitamin D is for rickets, A for night blindness, B₁ for beriberi.
+? DNA with 30% A has how much G? | 20% | 30% | 40% | 70% :: A = T = 30%, leaving 40% for G and C.

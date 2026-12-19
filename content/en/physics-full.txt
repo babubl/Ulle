@@ -1,0 +1,648 @@
+# units
++ How to find the dimensions of anything
+~ Start from a formula you trust and replace each quantity by M, L and T. Speed is distance over time, so LT⁻¹. Acceleration is speed over time, so LT⁻². Force is mass times acceleration, so MLT⁻². You never need to memorise a table: rebuild it from definitions.
+~ For constants, turn the formula around. From F = Gm_1m_2/r², G = Fr²/m², so its dimensions are MLT⁻² × L² ÷ M² = M⁻¹L³T⁻².
++ Deriving a formula from dimensions
+~ Suppose the period T of a pendulum depends on its mass m, length l and g.
+* Write T = k m^a l^b g^c, where k is a plain number.
+* Match dimensions: T¹ = M^a L^{b+c} T^{−2c}.
+* So a = 0, −2c = 1 and b + c = 0. This gives c = −½ and b = ½.
+* T = k√(l/g). Mass drops out by itself. Experiment, or a full derivation, gives k = 2π.
+~ The method cannot find k, and it fails when the formula contains a sum, a sine or an exponential. Whatever sits inside sin, log or e must have no dimensions at all.
++ Significant figures and rounding
+~ Count from the first digit that is not zero. 0.0520 has three: 5, 2 and the final 0. Multiplying 2.5 by 3.42 gives 8.55 on a calculator, but 2.5 has only two figures, so write 8.6. In addition, look at decimal places instead: 12.1 + 0.035 = 12.1.
++ Errors that combine
+~ Accuracy is closeness to the true value. Precision is how finely and repeatably you measure. A wrong zero mark makes you precisely wrong.
+~ For Z = A + B or A − B, the absolute errors add. For products and quotients, the fractional errors add. They never cancel, because you plan for the worst case. Subtracting two nearly equal numbers is risky: the error stays while the answer shrinks.
+@ The period of a pendulum is measured as 2.00 ± 0.02 s and its length as 100.0 ± 0.1 cm. Find g and its percentage error. :: g = 4π²l/T² = 39.48 × 1.000/4.00 = 9.87 m/s². Error = 0.1% + 2 × 1% = 2.1%.
+@ The force on a sphere in a thick fluid is F = 6πηrv. Find the dimensions of η. :: η = F/(rv) = MLT⁻² ÷ (L × LT⁻¹) = ML⁻¹T⁻¹.
+?? If force, velocity and time are chosen as base quantities, the dimensions of mass are | F V⁻¹ T | F V T⁻¹ | F V⁻¹ T⁻¹ | F V T :: m = F/a = F/(V/T) = FV⁻¹T.
+? Which pair has the same dimensions? | Work and torque | Force and pressure | Power and energy | Momentum and force :: Both are force × distance, though they mean different things.
+?? In y = a sin(bt + cx), the dimensions of b/c are those of | velocity | length | time | acceleration :: b is T⁻¹ and c is L⁻¹, so b/c is LT⁻¹.
+? A vernier has 10 divisions equal to 9 main divisions of 1 mm. Its least count is | 0.1 mm | 1 mm | 0.01 mm | 0.9 mm :: 1 mm − 0.9 mm.
+?? Two resistors, (100 ± 3) Ω and (200 ± 4) Ω, are joined in series. The total is | (300 ± 7) Ω | (300 ± 1) Ω | (300 ± 5) Ω | (300 ± 12) Ω :: Absolute errors add.
+? A screw gauge has pitch 0.5 mm and 50 divisions. Its least count is | 0.01 mm | 0.1 mm | 0.05 mm | 0.001 mm :: 0.5/50.
+$ Dimensions test an equation but never prove it. Percentage errors add in products, and a power multiplies its share.
+
+# mot
++ Where the equations of motion come from
+~ They are not three facts to memorise. They are one graph.
+* Draw velocity against time for constant acceleration. It is a straight line starting at u, with slope a. So v = u + at.
+* Displacement is the area under it: a rectangle ut plus a triangle ½ × t × at. So s = ut + ½at².
+* Remove t by putting t = (v − u)/a into s = ½(u + v)t. You get v² = u² + 2as.
+~ If acceleration changes, none of them hold. Go back to the graph, or to calculus: v = dx/dt and a = dv/dt = v dv/dx.
++ Reading the three graphs
+~ On a position graph, slope is velocity: a steep line is fast, a flat one is at rest, and a curve bending upwards is speeding up. On a velocity graph, slope is acceleration and area is displacement. On an acceleration graph, area is change in velocity. Area below the axis counts as negative, so total distance needs the sizes added.
++ Choosing signs
+~ Pick one direction as positive, write it down, and keep it. If up is positive, then a = −g for the whole flight, going up and coming down. Speeding up does not mean positive acceleration. It means velocity and acceleration have the same sign.
++ Free fall patterns
+~ From rest, distances fallen after 1, 2, 3 seconds are in the ratio 1 : 4 : 9. The distances covered in each separate second go 1 : 3 : 5. Galileo found this. A ball thrown up takes as long to rise as to fall back, and returns with the same speed.
++ Relative motion in a line
+~ Seen from B, A moves at v_A − v_B. Two trains approaching at 60 and 40 km/h close at 100 km/h. If both have the same acceleration, their relative acceleration is zero, so one sees the other move steadily.
+@ A ball is thrown up at 20 m/s from the top of a 25 m tower. When does it hit the ground? (g = 10) :: Up positive: −25 = 20t − 5t². So t² − 4t − 5 = 0, (t − 5)(t + 1) = 0 and t = 5 s. No need to split the journey.
+@ A train of length 150 m moving at 20 m/s overtakes another of length 100 m moving at 15 m/s the same way. How long does it take? :: Relative speed 5 m/s, distance to clear 150 + 100 = 250 m. Time 50 s.
+@ x = t³ − 6t² + 9t. When is the particle at rest, and what is its acceleration then? :: v = 3t² − 12t + 9 = 3(t − 1)(t − 3), so t = 1 s and 3 s. a = 6t − 12 gives −6 and +6 m/s².
+?? A stone dropped from a tower covers 35 m in its last second (g = 10). The height of the tower is | 80 m | 45 m | 125 m | 60 m :: g(2n − 1)/2 = 35 gives n = 4, and 5 × 16 = 80.
+?? A body starts from rest with constant acceleration. The ratio of distances in the 3rd and 5th seconds is | 5 : 9 | 3 : 5 | 9 : 25 | 7 : 11 :: (2n − 1): 5 and 9.
+? A position-time graph is a straight line sloping down. The body is | moving backwards at constant velocity | slowing down | at rest | accelerating :: Constant negative slope.
+?? A bullet loses half its speed going 3 cm into a block. How much farther will it go, with the same resistance? | 1 cm | 3 cm | 1.5 cm | 2 cm :: Three quarters of v² went in 3 cm. The last quarter needs 1 cm.
+? A ball thrown up returns in 6 s (g = 10). Its greatest height is | 45 m | 90 m | 60 m | 30 m :: 3 s falling: ½ × 10 × 9.
+?? Velocity is v = 4 + 2t. The displacement between t = 1 s and t = 3 s is | 16 m | 12 m | 21 m | 8 m :: Average velocity (6 + 10)/2 = 8, for 2 s.
+$ One velocity graph holds everything: slope is acceleration, area is displacement. Fix a sign, keep it, and treat the whole flight as one motion.
+
+# plane
++ Adding and splitting vectors
+~ Place arrows tip to tail. For two vectors at angle θ, the size of the sum is √(A² + B² + 2AB cos θ). It is largest when they line up and smallest when they oppose. To split a vector along an axis, multiply by the cosine of the angle between them.
++ Why the path is a parabola
+* Sideways: x = u cos θ × t, since nothing pushes sideways.
+* Upwards: y = u sin θ × t − ½gt².
+* Put t = x/(u cos θ) into the second: y = x tan θ − gx²/(2u² cos²θ).
+~ That has the form y = ax − bx², a parabola. The time in the air comes from the vertical part alone: T = 2u sin θ/g. Range is horizontal speed times that time: u cos θ × 2u sin θ/g = u² sin 2θ/g.
++ Projectiles thrown from a height
+~ Do not use the range formula, because it assumes landing at the launch level. Work out the fall time from the height, then multiply by the horizontal speed. A ball thrown level from height h lands after √(2h/g), whatever its speed.
++ Why circular motion needs a force
+~ In a small time Δt the velocity keeps its size but turns through a small angle Δθ. The change in velocity is v Δθ, pointing towards the centre. Divide by time: a = v × ω = v²/r. Without a force to supply this, the body moves off along the tangent, not outwards.
++ River and rain
+~ To cross a river in the least time, point straight across: time = width ÷ your speed, and you drift downstream. To land directly opposite, point upstream so that the stream is cancelled: sin θ = stream speed ÷ your speed. You can do this only if you swim faster than the river flows. For rain, subtract your own velocity from the rain's and tilt the umbrella along the result.
+@ A ball is kicked at 20 m/s at 30°. Find the range, height and time in the air (g = 10). :: T = 2 × 20 × 0.5/10 = 2 s. H = 10²/20 = 5 m. R = 17.3 × 2 = 34.6 m.
+@ A plane flying level at 100 m/s, 500 m up, drops a packet. How far ahead does it land? (g = 10) :: Fall time √(2 × 500/10) = 10 s. It keeps 100 m/s sideways, so 1000 m ahead.
+@ A river 120 m wide flows at 3 m/s. You row at 5 m/s in still water. How long to reach the point directly opposite? :: Across speed = √(25 − 9) = 4 m/s. Time = 30 s.
+?? The range of a projectile equals its greatest height when tan θ is | 4 | 1 | 2 | 1/4 :: R/H = 4/tan θ.
+?? At the top of its path, a projectile launched at 60° with kinetic energy E has kinetic energy | E/4 | 0 | E/2 | 3E/4 :: Only u cos 60° = u/2 is left.
+? A particle moves in a circle at constant speed. What stays constant? | Its kinetic energy | Its velocity | Its acceleration | Its momentum :: The others keep changing direction.
+?? Two bodies are thrown at 30° and 60° with equal speed. Their greatest heights are in the ratio | 1 : 3 | 1 : 1 | 1 : 2 | 1 : √3 :: sin²30 : sin²60 = ¼ : ¾.
+? Two vectors of size 5 each have a sum of size 5. The angle between them is | 120° | 60° | 90° | 0° :: 25 = 50 + 50 cos θ.
+?? A stone is thrown level at 15 m/s from 20 m up (g = 10). Its speed on landing is | 25 m/s | 20 m/s | 35 m/s | 15 m/s :: Vertical 20 m/s after the fall. √(225 + 400).
+$ Split, solve each direction, and join with the shared time. Range formula only for level ground.
+
+# laws
++ A method that solves nearly every problem
+* Choose one body and draw it alone.
+* Draw every force acting on it, and name what exerts each one: weight, normal, tension, friction. If nothing exerts it, it is not a force.
+* Choose axes along and across the motion.
+* Write F = ma along each axis. Across a surface the acceleration is usually zero.
+* For connected bodies, add the equations so the tension cancels.
++ The slope
+~ On a slope at angle θ, weight splits into mg sin θ down the slope and mg cos θ into it. So N = mg cos θ, not mg. Without friction a = g sin θ, whatever the mass. With friction, a body starts to slide when tan θ = μ, which is an easy way to measure μ.
++ Two masses over a pulley
+* For the heavier: Mg − T = Ma. For the lighter: T − mg = ma.
+* Add them: (M − m)g = (M + m)a, so a = (M − m)g/(M + m).
+* Put it back: T = 2Mmg/(M + m). It always lies between the two weights.
++ Friction, carefully
+~ Static friction is not always μN. It is whatever is needed to prevent slipping, up to μ_sN. Push a heavy box with 10 N and it does not move: friction is 10 N. First find the largest possible friction, compare with your push, and only then decide whether the body moves.
+~ Friction can drive you forwards. When you walk, your foot pushes the ground back and friction pushes you on.
++ Bends and banking
+~ On a flat bend friction alone supplies mv²/r, so v² ≤ μrg. Tilting the road lets part of the normal force help. With no friction at all, the right speed satisfies tan θ = v²/(rg).
++ Accelerating frames
+~ Inside a lift or a turning car, F = ma fails unless you add a pretend force −ma. In a lift accelerating up at a, you feel m(g + a). In free fall you feel nothing. The outward push in a turning car is this pretend force: your body is only trying to go straight.
++ Momentum and impulse
+~ The area under a force-time graph is the change in momentum. A gun recoils because the total was zero before firing and must be zero after: MV = mv. A rocket gets thrust v × dm/dt from the gas it throws back.
+@ A 10 kg block rests on a floor with μ_s = 0.5 and μ_k = 0.4 (g = 10). It is pushed with 40 N, then with 60 N. Find the friction and acceleration each time. :: Limit = 50 N. At 40 N it stays still and friction is 40 N. At 60 N it slides, friction is 40 N, and a = 20/10 = 2 m/s².
+@ Masses of 3 kg and 2 kg hang over a smooth pulley (g = 10). Find a and T. :: a = 10/5 = 2 m/s². T = 2 × 3 × 2 × 10/5 = 24 N.
+@ A block slides down a 37° slope with μ = 0.25. Find its acceleration (sin 37° = 0.6, cos 37° = 0.8, g = 10). :: a = g(sin θ − μ cos θ) = 10(0.6 − 0.2) = 4 m/s².
+?? A 2 kg block is held against a wall by a horizontal push, μ = 0.4 (g = 10). The least push is | 50 N | 20 N | 8 N | 80 N :: μN = mg, so N = 20/0.4.
+?? Blocks of 2 kg and 3 kg touch on a smooth floor. 10 N pushes the 2 kg block. The force between them is | 6 N | 4 N | 10 N | 5 N :: a = 2, and only this force moves the 3 kg block.
+? A man of 60 kg stands in a lift moving down with a = 2 m/s² (g = 10). The scale reads | 480 N | 600 N | 720 N | 120 N :: 60 × (10 − 2).
+?? A 5 kg gun fires a 20 g bullet at 500 m/s. Its recoil speed is | 2 m/s | 1 m/s | 5 m/s | 20 m/s :: 0.02 × 500/5.
+?? A car rounds a flat bend of radius 40 m with μ = 0.4 (g = 10). Its greatest safe speed is about | 12.6 m/s | 16 m/s | 4 m/s | 20 m/s :: √(0.4 × 40 × 10) = √160.
+? A horse pulls a cart and the cart pulls the horse equally. The cart moves because | the two forces act on different bodies | the horse pulls harder | friction is zero | the third law fails :: Consider only the forces on the cart.
+$ One body, every force, then F = ma. Friction is as much as needed up to a limit. Third-law pairs never act on the same body.
+
+# work
++ Work done by a changing force
+~ If force changes along the way, split the path into tiny steps, find F dx for each, and add. That total is the area under the force-position graph. For a spring F = kx, the area is a triangle: ½ × x × kx = ½kx².
++ Proving the work-energy theorem
+* F = ma = m v dv/dx, so F dx = m v dv.
+* Add both sides from start to finish: W = ½mv² − ½mu².
+~ W here means work by every force, friction and normal included. The theorem is often the fastest route when you are given distance rather than time.
++ Conservative forces
+~ Gravity and springs give back all the work you put in, and the work depends only on start and finish. Friction does not: a longer path wastes more. Potential energy exists only for the first kind, with F = −dU/dx. A body is in stable balance where U is lowest.
+~ With friction present, use: energy at start = energy at finish + heat made by friction.
++ A vertical circle
+~ At the top of a loop on a string, gravity alone can supply the turning force if the string is just slack: mg = mv²/r, so v² = gr. Energy conservation back to the bottom gives v² = gr + 4gr = 5gr. The tension at the bottom is then 6mg. With a rigid rod the top speed may fall to zero, so the bottom needs only √(4gr).
++ Collisions
+~ Always start with momentum. For elastic ones add this: relative speed of separation equals relative speed of approach. Their ratio e is 1 for elastic and 0 when the bodies stick.
+~ Striking a body at rest: v_1 = (m_1 − m_2)u/(m_1 + m_2), v_2 = 2m_1u/(m_1 + m_2). Equal masses swap. A light ball bounces back from a heavy one. A heavy ball hardly notices a light one, which flies off at 2u.
+~ A ball dropped from h rebounds to e²h.
++ Power
+~ Power is the rate of doing work, Fv. At full power, a car going faster has less force left over. That is why it climbs hills in low gear. Top speed comes when driving force equals drag.
+@ A 2 kg block slides at 4 m/s into a spring of k = 800 N/m on a smooth floor. How far does it press in? :: ½ × 2 × 16 = ½ × 800 × x², so x² = 0.04 and x = 0.2 m.
+@ A 10 g bullet at 400 m/s lodges in a 1.99 kg block hung by a string. How high does the block swing? (g = 10) :: Momentum: 0.01 × 400 = 2v, so v = 2 m/s. Energy after impact: h = 4/20 = 0.2 m. Never use energy through the impact itself.
+@ A 1 kg body falls 10 m through air and lands at 12 m/s (g = 10). Find the work done by air. :: Net work = 72 J, gravity does 100 J, so air does −28 J.
+?? A force F = 3x² N acts along x. The work from x = 0 to 2 m is | 8 J | 12 J | 24 J | 6 J :: x³ from 0 to 2.
+?? A 3 kg ball at 4 m/s sticks to a 1 kg ball at rest. The kinetic energy lost is | 6 J | 18 J | 24 J | 0 :: v = 3. 24 J becomes 18 J.
+?? A ball falls from 20 m and rises to 5 m. The coefficient of restitution is | 0.5 | 0.25 | 0.75 | 4 :: e² = 5/20.
+? Momentum of a body rises by 50%. Its kinetic energy rises by | 125% | 50% | 100% | 225% :: 1.5² = 2.25.
+?? A stone on a 0.8 m string just completes a vertical circle (g = 10). Speed at the lowest point | 6.3 m/s | 2.8 m/s | 4 m/s | 8 m/s :: √(5 × 10 × 0.8) = √40.
+? A pump lifts 300 kg of water 10 m each minute (g = 10). Its useful power is | 500 W | 30,000 W | 3000 W | 50 W :: 30,000 J in 60 s.
+$ Ask what you know. Given distance, use energy. Given time, use force or momentum. In a collision, momentum first.
+
+# rot
++ Finding the centre of mass
+~ For separate bodies, x = Σmx/Σm. For a solid with symmetry it lies on every line of symmetry. If a piece is cut out, treat the hole as negative mass. When a shell bursts in mid-air its pieces scatter, but their centre of mass carries on along the old parabola, because the burst is an inside force.
++ The translation dictionary
+~ x becomes θ, v becomes ω, a becomes α, m becomes I, F becomes τ, p becomes L. So ω = ω_0 + αt, θ = ω_0t + ½αt², τ = Iα and KE = ½Iω². If you know one set you know both. For a point at radius r on a spinning body, v = rω.
++ Moment of inertia and two shortcuts
+~ I = Σmr². The same mass farther out counts more. The radius of gyration k is where all the mass could sit to give the same I = Mk².
+~ Parallel axes: I = I_{cm} + Md². It must start from the centre of mass. Perpendicular axes: for a flat body, I_z = I_x + I_y. So a disc about a diameter is half of ½MR², which is ¼MR².
++ Balance
+~ A body is in equilibrium when net force is zero and net torque is zero about any point. Choose the point where an unknown force acts. Its torque vanishes and the sum becomes short.
++ Rolling down a slope
+* Energy: mgh = ½mv² + ½Iω², with ω = v/R and I = mk².
+* So v² = 2gh/(1 + k²/R²), and a = g sin θ/(1 + k²/R²).
+* k²/R² is 0.4 for a solid sphere, 0.5 for a disc, 1 for a ring.
+~ Mass and radius have cancelled. Only the shape matters. Friction acts in pure rolling but does no work, because the point touching the ground is at rest at that instant.
++ Angular momentum
+~ For a moving particle, L = mvr sin θ, even on a straight path. If no torque acts, Iω stays the same. A diver tucks to spin fast and stretches to slow down before the water. The same law gives Kepler's equal areas.
+@ A disc of mass 2 kg and radius 0.5 m is pulled by a 4 N force along a string round its rim. Find its angular acceleration. :: I = ½ × 2 × 0.25 = 0.25. τ = 4 × 0.5 = 2. α = 8 rad/s².
+@ A uniform 4 m plank of 20 kg rests on supports at its ends. A 60 kg person stands 1 m from the left end. Find the force on the right support (g = 10). :: Torque about the left end: R × 4 = 200 × 2 + 600 × 1 = 1000. R = 250 N.
+@ A solid sphere rolls from rest down a height of 7 m (g = 10). Find its speed. :: v² = 2 × 10 × 7/1.4 = 100, so 10 m/s. Sliding without friction it would reach 11.8 m/s.
+?? A disc rolls without slipping. The fraction of its kinetic energy that is rotational is | 1/3 | 1/2 | 2/3 | 1/4 :: ½ : 1 of the translational, so ½ ÷ 1½.
+?? A child stands at the edge of a freely spinning platform and walks to the centre. The platform | spins faster | spins slower | is unchanged | stops :: I falls, so ω rises.
+?? Moment of inertia of a rod about its centre is ML²/12. About one end it is | ML²/3 | ML²/6 | ML²/4 | ML²/2 :: Add M(L/2)².
+? Masses of 1 kg and 3 kg lie 8 m apart. The centre of mass is, from the 3 kg mass, | 2 m | 6 m | 4 m | 1 m :: Nearer the heavier: 8 × 1/4.
+?? A wheel at 60 rad/s stops in 10 s with steady slowing. The angle turned is | 300 rad | 600 rad | 60 rad | 150 rad :: Average 30 rad/s for 10 s.
+? A spanner with a longer handle is easier to use because | the torque is larger for the same force | the force is larger | the nut gets smaller | friction falls :: τ = rF.
+$ Learn the dictionary from straight-line to rotation. Choose the pivot that removes an unknown. In rolling, only k²/R² matters.
+
+# grav
++ Why g changes
+~ At height h, g falls to g R²/(R + h)². When h is small this is about g(1 − 2h/R). At depth d, only the sphere beneath you pulls, so g falls to g(1 − d/R), reaching zero at the centre. A climb of h reduces g twice as much as a dig of the same distance. The Earth's spin also takes a little off, most at the equator.
++ Potential energy far from the Earth
+~ mgh works only near the surface, where g hardly changes. Over large distances, add up the force from r to infinity: U = −GMm/r. The minus sign says you are trapped: you must add energy to reach zero, which is freedom.
++ Deriving escape speed
+* At launch: energy = ½mv² − GMm/R.
+* To just escape, the total must be zero.
+* So v² = 2GM/R = 2gR, and v = √(2 × 9.8 × 6.4 × 10⁶) ≈ 11.2 km/s.
+~ The projectile's mass cancels. The Moon's escape speed is only 2.4 km/s, less than many gas molecules reach now and then, so the Moon has lost its air.
++ Orbits
+* Gravity is the turning force: GMm/r² = mv²/r, so v = √(GM/r).
+* Time for one circle: T = 2πr/v, so T² = 4π²r³/(GM). That is Kepler's third law, derived.
+* Energy: K = GMm/2r, U = −GMm/r, total E = −GMm/2r.
+~ So K = −E and U = 2E. Drag makes a satellite sink lower and, oddly, go faster. A geostationary satellite circles above the equator in 24 hours, west to east, about 36,000 km up.
++ Field and potential
+~ The field is force on each kilogram. Potential is energy of each kilogram. Inside a hollow shell the field is zero, and the potential is the same everywhere. Outside, the shell acts as if all its mass were at the centre.
+@ At what height is g one quarter of its surface value? :: (R + h)² = 4R², so h = R, about 6400 km.
+@ How deep must you go for g to fall by 1%? And how high? :: Depth: d/R = 0.01, so 64 km. Height: 2h/R = 0.01, so 32 km.
+@ A satellite of mass m moves from an orbit of radius 2R to 3R. Find the energy needed. :: E = −GMm/2r. Change = −GMm/6R + GMm/4R = GMm/12R.
+?? A body is thrown up from the Earth with speed √(gR). It rises to a height of | R | R/2 | 2R | it escapes :: Half of escape energy: GMm/2R = GMm(1/R − 1/r) gives r = 2R.
+?? A satellite's total energy is −E. Its kinetic energy is | E | −2E | E/2 | 2E :: K equals minus the total.
+? A planet has the same density as the Earth and twice its radius. Its surface g is | 2g | g | 4g | g/2 :: g ∝ ρR.
+?? Two planets orbit at distances in the ratio 1 : 4. Their speeds are in the ratio | 2 : 1 | 1 : 2 | 4 : 1 | 1 : 4 :: v ∝ 1/√r.
+? A planet moves fastest when it is | nearest the Sun | farthest from the Sun | midway | at any point equally :: Equal areas in equal times.
+?? If the Earth shrank to half its radius with the same mass, the escape speed would be | √2 times as large | 2 times as large | half | the same :: √(2GM/R).
+$ Near the surface use mg and mgh. Far away use GMm/r² and −GMm/r. In orbit, total energy is half the potential energy.
+
+# solids
++ Three ways to deform
+~ Stretching or squeezing along a length gives Young's modulus Y. Squeezing from all sides gives the bulk modulus B. Pushing the top sideways while the base is fixed gives the shear modulus G, with strain equal to the small angle of tilt. Fluids have no shear modulus, which is why they flow.
++ Walking along the stress-strain curve
+~ At first stress and strain rise together in a straight line: Hooke's law. A little farther the wire still returns to its length, up to the elastic limit or yield point. Beyond it the wire stretches a lot for little extra load and stays longer. Then comes the greatest stress it can bear, and at last it breaks.
+~ If there is a long gap between yield and breaking, the material is ductile, such as copper. If it breaks soon after yielding, it is brittle, such as glass.
++ Energy in a stretched wire
+~ The force grows from 0 to F, so the average is F/2 and the work is ½F ΔL. Divide by the volume AL and you get ½ × stress × strain.
++ Using it
+~ A beam sags less if it is deep rather than wide: the sag falls as the cube of the depth. Cutting away the middle saves metal and keeps the depth, which gives the I shape of railway lines. Ropes for cranes are made thick enough to keep the stress far below yield, with a safety factor of about ten.
+@ A steel wire 2 m long and 1 mm² in cross-section carries 100 N. Find the stretch. (Y = 2 × 10¹¹ Pa) :: ΔL = FL/(AY) = 100 × 2/(10⁻⁶ × 2 × 10¹¹) = 10⁻³ m = 1 mm.
+@ Find the energy stored in that wire. :: ½ × 100 × 10⁻³ = 0.05 J.
+@ The pressure on water rises by 10⁷ Pa. Find the fractional fall in volume. (B = 2 × 10⁹ Pa) :: 10⁷/(2 × 10⁹) = 0.005, or 0.5%.
+?? Wires of the same material have lengths 1 : 2 and radii 2 : 1. Under equal loads their extensions are in the ratio | 1 : 8 | 1 : 4 | 8 : 1 | 1 : 2 :: L/r²: 1/4 against 2/1.
+? A material that breaks soon after its elastic limit is | brittle | ductile | elastic | plastic :: Like glass.
+?? A wire stretches 2 mm under a load. It is cut in half and one half carries the same load. It stretches | 1 mm | 2 mm | 4 mm | 0.5 mm :: ΔL ∝ L.
+? The slope of the straight part of a stress-strain graph gives | Young's modulus | bulk modulus | energy | the breaking stress :: Stress ÷ strain.
+?? A wire of breaking stress S is made twice as thick in radius. The greatest load it can hold becomes | 4 times | 2 times | 8 times | the same :: Load = S × area.
+? Which modulus does a liquid have? | Bulk modulus | Young's modulus | Shear modulus | None :: It resists only change of volume.
+$ Y belongs to the material, stretch depends on the piece. ΔL = FL/AY answers most questions.
+
+# fluids
++ Why pressure depends only on depth
+* Take a column of fluid of area A and height h. Its weight is ρAhg.
+* The base must support it, and also the air above: PA = P_0A + ρAhg.
+* Divide by A: P = P_0 + ρgh. The area has gone.
+~ Gauge pressure is the part above atmospheric. A barometer uses this: the air holds up 76 cm of mercury, or about 10 m of water. That is why no suction pump can lift water higher than about 10 m.
++ Floating, with one equation
+~ Weight of body = weight of fluid displaced. So fraction under water = density of body ÷ density of fluid. Ice at 917 in sea water at about 1025 floats with roughly 90% hidden. A submerged body weighs less by exactly ρ_{fluid}Vg, which tells you its volume and so its density.
++ Where Bernoulli comes from
+~ It is energy conservation for a flowing fluid. Pressure does work pushing the fluid along. That work goes into speed and height. So where the pipe narrows, fluid must speed up (continuity), and the energy for that comes from a drop in pressure.
+~ Water leaving a hole at depth h has v = √(2gh), the same as if it had fallen that far. This is Torricelli's law. The lift of a wing, a spinning cricket ball and a roof torn off in a storm all involve pressure differences between fast and slow air.
++ Viscosity and terminal speed
+* A sphere falling slowly in oil feels drag 6πηrv.
+* Speed grows until weight = upthrust + drag: (4/3)πr³(ρ − σ)g = 6πηrv.
+* So v = 2r²(ρ − σ)g/9η. Bigger drops fall faster.
+~ Oil gets runnier when warm. Gases do the opposite and get more viscous.
++ Surface tension
+~ A molecule at the surface is pulled inwards by its neighbours, so the surface behaves like a stretched skin and shrinks as far as it can. Surface tension is force per length, or energy per area. A drop has one surface, a soap bubble has two, so its extra pressure is doubled. In a thin tube water climbs to h = 2S cos θ/(rρg). Mercury, which does not wet glass, sinks. Soap lowers surface tension so water can reach into cloth.
+@ A hydraulic lift has pistons of 10 cm² and 1000 cm². What force lifts a 2000 kg car? (g = 10) :: 20,000 × 10/1000 = 200 N. You must push 100 times as far.
+@ A body weighs 50 N in air and 40 N in water. Find its relative density. :: Upthrust 10 N. 50/10 = 5.
+@ Water flows at 2 m/s in a level pipe, then into a part with half the area. Find the pressure drop. :: Speed becomes 4 m/s. ½ × 1000 × (16 − 4) = 6000 Pa.
+?? Eight equal drops falling at terminal speed v join into one. Its terminal speed is | 4v | 2v | 8v | v :: Radius doubles, and v ∝ r².
+?? Water rises 6 cm in a tube. In a tube of half the radius it rises | 12 cm | 3 cm | 24 cm | 6 cm :: h ∝ 1/r.
+?? Two soap bubbles, one small and one large, are joined by a tube. Air flows | from the small to the large | from the large to the small | neither way | back and forth :: Pressure is greater in the smaller.
+? A hole is 5 m below the surface of a tank (g = 10). Water leaves at | 10 m/s | 5 m/s | 50 m/s | 7 m/s :: √(2 × 10 × 5).
+?? Work to blow a soap bubble of radius R (surface tension S) is | 8πR²S | 4πR²S | 2πR²S | 16πR²S :: Two surfaces of 4πR².
+? A boat floats from a river into the sea. It | rises a little | sinks a little | stays at the same level | tips over :: Salt water is denser, so less is displaced.
+$ Pressure from depth, floating from density, flow from energy. A soap bubble has two skins.
+
+# heat
++ Temperature scales
+~ Only differences matter for Celsius and kelvin: a rise of 1 °C is a rise of 1 K. In Fahrenheit it is 1.8 degrees. To convert, F = 1.8C + 32. In gas laws, radiation and engines use kelvin, always.
++ Expansion and stress
+~ A rod heated freely just gets longer. Clamp its ends and it cannot, so it pushes back with stress YαΔT. That is why bridges have gaps. The area coefficient is 2α because a square grows along both sides: (1 + αΔT)² ≈ 1 + 2αΔT.
+~ Water is odd. From 4 °C down to 0 °C it expands. The densest water sinks, so a lake freezes from the top, and fish live on below.
++ Heating curve
+~ Heat ice steadily. Its temperature climbs, stops at 0 °C while it melts, climbs again as water, stops at 100 °C while it boils, then climbs as steam. Sloping parts use Q = mcΔT, flat parts use Q = mL. Boiling takes about seven times as much energy as melting: 2260 against 334 kJ/kg.
++ Mixing problems
+* Guess the final state. Work out the heat the warm body can give in cooling to 0 °C.
+* Work out the heat the ice needs to reach 0 °C, then to melt.
+* Compare. If there is not enough, some ice is left and the answer is exactly 0 °C.
++ Conduction in layers
+~ Heat flow = temperature difference ÷ thermal resistance, where resistance = L/(KA). Layers in a row add their resistances, just as in a circuit. Two slabs of equal thickness in series have K = 2K_1K_2/(K_1 + K_2).
++ Radiation and cooling
+~ A good absorber is a good emitter. Net loss from a body is eσA(T⁴ − T_0⁴). For a small excess temperature this becomes Newton's law of cooling: the rate is proportional to the excess. Tea goes from 80 to 70 faster than from 60 to 50.
+@ 100 g of ice at 0 °C is put into 100 g of water at 60 °C. Find the final temperature. (L = 336 J/g, c = 4.2 J/g K) :: Water can give 100 × 4.2 × 60 = 25,200 J. Melting needs 33,600 J. Not enough: final temperature 0 °C, with 75 g melted.
+@ A body cools from 60 to 50 °C in 10 min in a room at 25 °C. How long from 50 to 40 °C? :: Average excess 30, then 20. Rates are in the ratio 3 : 2, so 15 min.
+@ A 10 m steel rail warms by 30 °C. Find the gap needed. (α = 1.2 × 10⁻⁵) :: 10 × 1.2 × 10⁻⁵ × 30 = 3.6 mm.
+?? Two rods of equal size, K and 3K, are joined end to end between 100 °C and 0 °C, the K rod at the hot end. The joint is at | 25 °C | 75 °C | 50 °C | 33 °C :: K(100 − T) = 3K(T).
+?? A star's peak wavelength is half that of the Sun. Its surface temperature is | 2 times the Sun's | half the Sun's | 4 times the Sun's | 16 times the Sun's :: λT is constant.
+? A pendulum clock with a metal rod in summer | runs slow | runs fast | keeps time | stops :: The rod is longer, so the period is longer.
+?? A black body at 227 °C radiates E each second. At 727 °C it radiates | 16E | 4E | 8E | 3.2E :: 500 K to 1000 K.
+? Temperature at which Celsius and Fahrenheit read the same | −40 | 0 | 32 | 100 :: C = 1.8C + 32.
+?? Equal masses of two liquids at 20 °C and 50 °C mix to give 30 °C. Their specific heats, cooler to warmer, are in the ratio | 2 : 1 | 1 : 2 | 3 : 5 | 1 : 1 :: c_1 × 10 = c_2 × 20.
+$ Flat parts of the heating curve use L, sloping parts use c. Check whether all the ice can melt before you find a temperature.
+
+# thermo
++ Heat, work and internal energy
+~ Internal energy is a property of the state, like height on a hill. Heat and work are like the routes taken. Going from A to B by different paths, Q and W change but Q − W does not.
+~ Work by a gas is the area under its P-V curve. Expanding is positive. Round a closed loop the net work is the area enclosed: positive if clockwise.
++ The four processes compared
+~ Isochoric: W = 0, so Q = ΔU = nC_vΔT. Isobaric: W = PΔV = nRΔT and Q = nC_pΔT. Isothermal: ΔU = 0, so Q = W = nRT ln(V_2/V_1). Adiabatic: Q = 0, so W = −ΔU = nR(T_1 − T_2)/(γ − 1).
+~ In every process of an ideal gas ΔU = nC_vΔT, even when volume is not constant, because U depends only on temperature.
++ Why C_p is larger than C_v
+~ At constant pressure the gas expands as it warms, so part of your heat goes into pushing the piston. For one mole and one kelvin that extra work is PΔV = R. Hence C_p = C_v + R.
++ Why an adiabatic curve is steeper
+~ Compress a gas slowly in contact with a room and only its volume changes the pressure. Compress it suddenly and it also gets hotter, so pressure rises more. The slope is γ times that of the isothermal. A bicycle pump warms this way, and a diesel engine lights its fuel with no spark.
++ Engines and fridges
+~ An engine takes Q_1 from the hot body, does work W and throws Q_2 into the cold one. Efficiency = W/Q_1 = 1 − Q_2/Q_1. Carnot proved that nothing can beat 1 − T_2/T_1. A fridge runs the cycle backwards: its score is Q_2/W = T_2/(T_1 − T_2) at best, and that can be more than 1.
++ Reversible and irreversible
+~ A reversible change goes so gently that it could be run backwards and leave no trace. Real changes have friction and sudden jumps, so they are irreversible. This gives time its direction.
+@ Two moles of a monatomic gas are heated at constant pressure by 100 K. Find Q, ΔU and W. (R = 8.3) :: Q = 2 × 2.5 × 8.3 × 100 = 4150 J. ΔU = 2 × 1.5 × 8.3 × 100 = 2490 J. W = 1660 J.
+@ A monatomic gas at 300 K is suddenly squeezed to 1/8 of its volume. Find the new temperature. :: TV^{γ−1} is constant, γ − 1 = 2/3. 8^{2/3} = 4, so 1200 K.
+@ An engine takes 1000 J at 500 K and gives 700 J at 300 K. Is it possible? :: Efficiency 30%. Carnot limit 40%. Yes, but it is not the best.
+?? For a monatomic gas heated at constant pressure, the fraction of heat that becomes work is | 2/5 | 3/5 | 2/3 | 1/5 :: R ÷ (5/2)R.
+?? A gas goes round a cycle and returns to its start. Then | ΔU = 0 | Q = 0 | W = 0 | Q and W are both 0 :: U depends only on the state.
+?? A Carnot engine has efficiency 40% with its sink at 300 K. To reach 50% at the same sink, the source must rise by | 100 K | 50 K | 300 K | 200 K :: 500 K to 600 K.
+? A gas is compressed at constant temperature. It | gives out heat | takes in heat | gains internal energy | does positive work :: Work done on it must leave as heat.
+?? A fridge works between 270 K and 300 K. Its best performance is | 9 | 10 | 0.1 | 0.9 :: 270/30.
+? A gas expands into a vacuum in an insulated box. For an ideal gas the temperature | stays the same | falls | rises | doubles :: No work, no heat, no change in U.
+$ Write Q = ΔU + W, then ask which of the three is zero. ΔU = nC_vΔT always.
+
+# kin
++ Where pressure comes from
+* One molecule of mass m hits a wall at speed v_x and bounces back. Momentum change: 2mv_x.
+* It returns after 2L/v_x seconds. So its average force is mv_x²/L.
+* Add N molecules and divide by area L²: P = Nm⟨v_x²⟩/V.
+* Motion is the same in all three directions, so ⟨v_x²⟩ is one third of ⟨v²⟩.
+* P = (1/3)ρv²_{rms}. Compare with PV = nRT and you find ½m⟨v²⟩ = (3/2)kT.
+~ That last line is the heart of it. Temperature is average kinetic energy in disguise.
++ Three speeds
+~ In any gas speeds are spread out. The most probable is √(2RT/M), the average √(8RT/πM), and the rms √(3RT/M). They are always in the order most probable, average, rms, close to 1 : 1.13 : 1.22. Heating moves the whole spread to the right and flattens it.
++ Sharing energy equally
+~ Each way of moving holds ½kT on average. A single atom can move in 3 directions. A rigid pair can also spin about 2 axes, making 5. So C_v is (3/2)R and (5/2)R, and γ is 1.67 and 1.40. At high temperature molecules also vibrate and C_v rises.
+~ For a mixture, average C_v by moles, then C_p = C_v + R. Do not average γ.
++ Mean free path
+~ A molecule moves straight until it hits another. The average distance is 1/(√2 πd²n), where n is the number in each cubic metre. In air it is about 10⁻⁷ m. This is why a smell takes time to cross a room although molecules move faster than sound.
++ When gases are not ideal
+~ At high pressure the molecules' own size matters. At low temperature their attractions matter, and the gas turns to liquid. Ideal behaviour needs the opposite: low pressure, high temperature.
+@ Find the rms speed of oxygen at 300 K. (M = 0.032 kg, R = 8.3) :: √(3 × 8.3 × 300/0.032) = √233,000 ≈ 483 m/s.
+@ One mole of helium and one mole of oxygen are mixed. Find C_v and γ of the mixture. :: C_v = (1.5R + 2.5R)/2 = 2R. C_p = 3R. γ = 1.5.
+@ A tyre is at 27 °C and 2 atm. After a drive it reaches 2.2 atm. Find its temperature, volume fixed. :: 300 × 2.2/2 = 330 K = 57 °C.
+?? At what temperature is the rms speed of hydrogen equal to that of oxygen at 320 K? | 20 K | 80 K | 5120 K | 320 K :: T/M must match: 320 × 2/32.
+? Two gases are at the same temperature. Their molecules have the same average | kinetic energy | speed | momentum | mass :: Only temperature decides it.
+?? A vessel's gas loses half its molecules while its kelvin temperature doubles. The pressure | is unchanged | doubles | halves | becomes 4 times :: P ∝ nT.
+?? Internal energy of 2 moles of a rigid diatomic gas at T is | 5RT | 3RT | 2.5RT | 7RT :: (5/2) × 2RT.
+? Mean free path becomes longer when | pressure falls | pressure rises | molecules are larger | density rises :: Fewer to hit.
+?? C_p/C_v for a gas is 1.4. Its degrees of freedom are | 5 | 3 | 6 | 7 :: 1 + 2/f.
+$ PV = nRT counts molecules. (3/2)kT measures their energy. Heavier molecules are slower at the same temperature.
+
+# shm
++ From a spring to a sine wave
+* Force: F = −kx, so a = −(k/m)x.
+* We need a function whose second derivative is itself times a negative number. Sine and cosine are.
+* Try x = A sin(ωt + φ). Then a = −ω²x, so ω² = k/m and T = 2π√(m/k).
+~ To test any motion, show that a is proportional to −x. The constant is ω².
++ A circle seen from the side
+~ A point going round a circle at steady speed, seen edge on, moves in simple harmonic motion. The radius is the amplitude and the angle is the phase. Use this to find times. From the centre to half the amplitude takes T/12, because sin 30° = ½. From there to the end takes T/6.
++ Speed and energy
+~ Total ½kA² = ½kx² + ½mv². So v = ω√(A² − x²). Energies are equal at x = A/√2. Both kinetic and potential energy rise and fall twice in each cycle.
++ Combining springs
+~ In series the same force stretches both, so the pair is softer: 1/k = 1/k_1 + 1/k_2. Side by side they share the load, so k = k_1 + k_2. Cut a spring in half and each half is twice as stiff.
++ The pendulum, derived
+* Restoring force along the arc is mg sin θ.
+* For small angles sin θ ≈ θ = x/L, so F = −(mg/L)x.
+* This is a spring with k = mg/L, so T = 2π√(m/k) = 2π√(L/g).
+~ In a lift accelerating up, replace g by g + a. In free fall it does not swing at all.
++ Damping and resonance
+~ Friction makes the amplitude shrink steadily, as e^{−bt/2m}. Push at the natural frequency and it builds. Bridges, wine glasses and radio tuners all show it. Less damping gives a sharper and taller peak.
+@ A 1 kg mass on a spring of 100 N/m has amplitude 0.1 m. Find its greatest speed and the speed at x = 0.06 m. :: ω = 10. v_max = 1 m/s. At 0.06: 10 × √(0.01 − 0.0036) = 0.8 m/s.
+@ x = 5 sin(2πt + π/6) cm. Find the period and the position and velocity at t = 0. :: T = 1 s. x = 2.5 cm. v = 5 × 2π × cos 30° = 27 cm/s.
+@ A 0.5 kg body hung on a spring stretches it 10 cm. Find its period of oscillation (g = 10). :: k = 5/0.1 = 50. T = 2π√(0.5/50) = 0.63 s. Equally, T = 2π√(stretch/g).
+?? At displacement A/2, the fraction of energy that is kinetic is | 3/4 | 1/4 | 1/2 | 2/3 :: Potential is (½)² = ¼.
+?? The least time from the centre to x = A/√2 is | T/8 | T/4 | T/12 | T/6 :: sin 45°.
+?? A spring of constant k is cut into 3 equal parts, and all three are joined side by side. The result is | 9k | 3k | k | k/3 :: Each is 3k, and three add.
+? A pendulum in a lift going up at constant velocity has a period that is | unchanged | longer | shorter | zero :: No acceleration.
+?? Two SHMs along one line, 3 sin ωt and 4 cos ωt, combine to an amplitude of | 5 | 7 | 1 | 12 :: A quarter cycle apart.
+? The acceleration of a body in SHM is zero | at the centre | at the ends | at A/2 | never :: a = −ω²x.
+$ Show a = −ω²x and you have the period. Use the circle for times and energy for speeds.
+
+# wave
++ Writing a wave
+~ y = A sin(kx − ωt) moves to the right, and kx + ωt moves to the left. k = 2π/λ and ω = 2πf, so the speed is v = ω/k. Do not confuse it with the speed of a particle, which is Aω at most and has nothing to do with how fast the wave travels.
++ What sets the speed
+~ A stretched string: √(T/μ). Stiffer and lighter means faster. Sound in a solid: √(Y/ρ). In a gas: √(γP/ρ) = √(γRT/M). Newton forgot the γ, and got 280 m/s. Laplace saw that the squeezing is too quick for heat to escape. Pressure by itself does not change the speed in air, because density changes with it. Temperature does: about 0.6 m/s more for each degree.
++ Standing waves
+* Add two equal waves going opposite ways: y = 2A sin kx cos ωt.
+* Points where sin kx = 0 never move. These nodes are λ/2 apart.
+* A string fixed at both ends needs a node at each, so L = nλ/2 and f = nv/2L.
+* A pipe closed at one end needs a node there and an antinode at the mouth, so L = λ/4, 3λ/4 and so on. Only odd harmonics.
+~ An open pipe of the same length sounds one octave higher, and richer.
++ Beats
+~ Two notes close together drift in and out of step. You hear |f_1 − f_2| swells a second. To find which way a fork is out, load it with wax, which lowers its frequency. If the beats slow down, it was the higher one.
++ Doppler effect
+~ f′ = f (v ± v_{observer})/(v ∓ v_{source}). Use the upper signs when they approach. Do not memorise signs: approaching must give a higher note, so choose the sign that does.
+@ A wire 1 m long and 1 g in mass is under 100 N. Find its lowest frequency. :: μ = 0.001 kg/m. v = √(100/0.001) = 316 m/s. f = 316/2 = 158 Hz.
+@ A closed pipe 17 cm long is blown (v = 340 m/s). Find its first two notes. :: 340/(4 × 0.17) = 500 Hz, then 1500 Hz.
+@ A train at 34 m/s sounds 900 Hz while coming towards you (v = 340). What do you hear? :: 900 × 340/(340 − 34) = 1000 Hz.
+?? y = 0.02 sin(4πx − 200πt), in metres and seconds. The wave speed is | 50 m/s | 800 m/s | 0.02 m/s | 100 m/s :: 200π/4π.
+?? A fork A gives 5 beats a second with a 256 Hz fork. With wax on A, it gives 3. A was | 261 Hz | 251 Hz | 259 Hz | 253 Hz :: Wax lowered it and beats fell, so it was above.
+?? An open pipe and a closed pipe have the same lowest note. Their lengths are in the ratio | 2 : 1 | 1 : 2 | 4 : 1 | 1 : 1 :: v/2L against v/4L′.
+? Tension in a string is made 4 times larger. The wave speed becomes | 2 times | 4 times | 16 times | half :: √T.
+?? Distance between a node and the next antinode is | λ/4 | λ/2 | λ | 2λ :: Half of the λ/2 between nodes.
+? The speed of sound in air depends most on | temperature | pressure | loudness | pitch :: √T.
+$ Speed belongs to the medium, frequency to the source. Draw nodes and antinodes before you write a formula.
+
+# elec
++ Adding fields
+~ Find the field of each charge at the point, as an arrow, then add arrows. Use symmetry first: at the centre of a square with equal charges everything cancels. Potential is easier, since it is a plain number: just add kq/r with signs. Where the field is zero, the potential need not be.
++ Dipole
+~ Two equal and opposite charges 2a apart have moment p = q × 2a, pointing from − to +. Far away on its axis E = 2kp/r³, and at right angles kp/r³. It falls faster than for one charge, because the two nearly cancel. In a uniform field the net force is zero, the torque is pE sin θ and the energy is −pE cos θ.
++ Using Gauss's law
+* Choose a surface on which the field has one value and points straight out.
+* Flux = E × area. Set it equal to q_{inside}/ε_0.
+~ Long wire: a cylinder, E × 2πrL = λL/ε_0, so E = λ/2πε_0r. Flat sheet: E = σ/2ε_0, the same at any distance. Between two opposite plates: σ/ε_0. A charged shell: zero inside, kQ/r² outside. A solid ball of charge: E grows as r inside, then falls as 1/r².
++ Field and potential together
+~ E = −dV/dr. The field points down the potential slope. Surfaces of equal potential are at right angles to field lines, and moving along one takes no work. Where they crowd together, the field is strong.
++ Conductors at rest
+~ Field inside is zero, all extra charge is on the surface, the whole body is at one potential, and the field outside meets it at 90° with size σ/ε_0. Charge crowds at sharp points, which is how a lightning rod works. A metal box shields what is inside.
++ Capacitors with a slab
+~ Battery still connected: V is fixed. A slab raises C, Q and energy by K. Battery removed first: Q is fixed. C rises by K, while V, E and energy fall by K. Decide which case you have before writing anything. Two charged capacitors joined together share charge and always lose some energy as heat.
+@ Charges of +4 μC and +1 μC are 30 cm apart. Where is the field zero? :: Between them, at x from the 4: 4/x² = 1/(30 − x)², so x = 2(30 − x) and x = 20 cm.
+@ A 2 μF capacitor at 100 V is joined to an uncharged 3 μF one. Find the common voltage and energy lost. :: V = 200/5 = 40 V. Energy 10 mJ becomes 4 mJ, so 6 mJ is lost.
+@ Four charges of +q sit at the corners of a square of side a. Find the potential at the centre. :: Each is a/√2 away: V = 4kq√2/a. The field there is zero.
+?? A charge q sits at the centre of a cube. The flux through one face is | q/6ε_0 | q/ε_0 | q/4ε_0 | 0 :: Six equal faces.
+?? Eight equal drops, each at potential V, join into one. Its potential is | 4V | 8V | 2V | V :: Charge 8q, radius 2r.
+?? A battery stays connected while a slab of K = 3 fills a capacitor. Its energy becomes | 3 times | 1/3 | 9 times | the same :: ½CV² with V fixed.
+? Work done in moving a charge along an equipotential surface is | zero | qV | infinite | negative :: No change in potential.
+?? A dipole in a uniform field has greatest torque when the angle is | 90° | 0° | 180° | 45° :: pE sin θ.
+? Field just outside a charged conductor is | at right angles to its surface | along its surface | zero | random :: Otherwise charge would move.
+$ Fields add as arrows, potentials as numbers. For capacitors, first ask: is V fixed, or Q?
+
+# cur
++ What is moving
+* Electrons dash about at random, then drift slowly under the field with v_d = eEτ/m.
+* In a time t, those within v_dt pass through: charge = n × A v_dt × e.
+* So I = neAv_d. A typical drift is less than a millimetre a second.
+~ Put the first line into the last and you get Ohm's law, with ρ = m/(ne²τ). Heating a metal shortens τ, the time between collisions, so resistance rises. Heating a semiconductor frees more electrons, so it falls.
++ Reducing a circuit
+~ Redraw it. Points joined by plain wire are one point. Resistors in a single line carry the same current: series. Resistors between the same two points have the same voltage: parallel. Two in parallel give product over sum, and n equal ones give R/n. The answer in parallel is always below the smallest.
++ Kirchhoff, step by step
+* Mark a current in each branch. Any direction will do.
+* At each junction: in = out.
+* Go round a loop. Through a resistor along the current, −IR. From − to + through a cell, +E.
+* Solve. A negative current just flows the other way.
++ Cells and greatest power
+~ The terminal voltage is E − Ir when giving current, and E + Ir when being charged. On open circuit it equals E. The power in the outside resistor is greatest when R = r, and then half the energy is wasted inside.
++ Balancing
+~ In a Wheatstone bridge, if P/Q = R/S the middle points are at the same voltage, no current crosses, and you can remove the meter from the picture. A metre bridge does this with a wire: X/R = l/(100 − l). A balance reading does not depend on the battery.
++ Meters and household power
+~ An ammeter goes in series and must have very low resistance. A voltmeter goes in parallel and needs very high. In parallel, as at home, the bulb with less resistance is brighter. In series the one with more resistance is brighter.
+@ Two cells, 10 V and 4 V, oppose each other in a loop with 2 Ω and 1 Ω. Find the current. :: Net 6 V over 3 Ω = 2 A.
+@ A cell gives 2 A through 2 Ω and 1 A through 5 Ω. Find E and r. :: 2(2 + r) = 1(5 + r), so r = 1 Ω and E = 6 V.
+@ A 60 W and a 100 W bulb, both 220 V, are joined in series. Which is brighter? :: R = V²/P, so the 60 W bulb has more resistance. In series P = I²R, so it is the brighter.
+?? A wire of 12 Ω is bent into a circle. Resistance between two opposite points is | 3 Ω | 6 Ω | 12 Ω | 24 Ω :: 6 and 6 in parallel.
+?? In a metre bridge the balance is at 40 cm with X on the left and 15 Ω on the right. X is | 10 Ω | 22.5 Ω | 6 Ω | 25 Ω :: 15 × 40/60.
+?? Twelve equal resistors R form a cube. Between opposite corners the resistance is | 5R/6 | R | 12R | R/12 :: By symmetry: R/3 + R/6 + R/3.
+? Current in a wire is doubled. Heat made each second becomes | 4 times | 2 times | the same | half :: I²R.
+?? A wire's length is stretched by 10%. Its resistance rises by about | 21% | 10% | 20% | 11% :: 1.1².
+? Temperature of a metal rises. Its resistivity rises because | electrons collide more often | there are fewer electrons | it gets longer | charge is lost :: τ falls.
+$ Redraw, reduce, then use Ohm's law. Cells lose Ir inside. At balance, ignore the bridge.
+
+# mag
++ Finding the field
+~ Each short piece of current gives dB = (μ_0/4π) I dl sin θ/r². Adding the pieces gives these: long straight wire μ_0I/2πr, centre of a loop μ_0I/2R, an arc of angle θ gives the fraction θ/2π of a loop. Straight parts pointing at the centre give nothing.
+~ When there is symmetry, Ampère's law is quicker: B added up round a closed path = μ_0 × current through it. For a solenoid this gives μ_0nI inside.
++ Moving charges
+* Force qvB is always at right angles to v, so it bends but never speeds up.
+* It supplies the turning force: qvB = mv²/r, so r = mv/qB.
+* T = 2πm/qB. Speed has cancelled.
+~ If v has a part along B, that part is untouched and the path is a helix. Crossed electric and magnetic fields let only v = E/B go straight through: a velocity selector. The cyclotron uses the constant T to kick particles at the right moments.
++ Turning a coil
+~ A flat coil has magnetic moment m = NIA. In a field the torque is mB sin θ, trying to line it up. A moving-coil meter balances this against a spring, so the turn is proportional to current. Add a small resistance in parallel and it becomes an ammeter. Add a large one in series and it becomes a voltmeter.
++ Forces between wires
+~ Each wire sits in the other's field. Same direction attract, opposite repel. The force on each metre is μ_0I_1I_2/2πd.
++ Earth and materials
+~ The Earth is like a tilted magnet. Dip is the angle of its field below the horizontal: 0 at the magnetic equator, 90° at the poles. tan(dip) = vertical ÷ horizontal.
+~ Diamagnetic: no net atomic magnets, slightly repelled. Paramagnetic: weak magnets lining up partly, less when hot (Curie's law). Ferromagnetic: whole regions, called domains, line up together. Above the Curie temperature that order is lost. Soft iron has a thin hysteresis loop and suits transformers. Steel has a wide one and suits permanent magnets.
+@ A wire carries 10 A. Find the field 5 cm away. (μ_0 = 4π × 10⁻⁷) :: 2 × 10⁻⁷ × 10/0.05 = 4 × 10⁻⁵ T, about the Earth's own.
+@ A proton and an alpha particle enter a field with equal kinetic energy. Compare radii. :: r = √(2mK)/qB. √4/2 = 1, so they are equal.
+@ A galvanometer of 50 Ω reads full scale at 1 mA. Make it read 10 V. :: Total needed 10/0.001 = 10,000 Ω, so add 9950 Ω in series.
+?? An electron moves in a circle of radius r. Its speed and the field are both doubled. The radius is | r | 2r | 4r | r/2 :: mv/qB.
+?? A wire is bent into a semicircle of radius R and carries I. The field at the centre is | μ_0I/4R | μ_0I/2R | μ_0I/πR | μ_0I/R :: Half a loop.
+?? E = 3 × 10⁵ V/m and B = 0.1 T are crossed. Undeflected speed | 3 × 10⁶ m/s | 3 × 10⁴ m/s | 3 × 10⁷ m/s | 3.3 × 10⁻⁷ m/s :: E/B.
+? A current loop behaves like | a bar magnet | an electric charge | a capacitor | a single pole :: With moment NIA.
+?? Horizontal and vertical parts of the Earth's field are equal. The dip is | 45° | 0° | 90° | 30° :: tan δ = 1.
+? Which materials become weaker magnets smoothly on heating, by Curie's law? | Paramagnetic | Diamagnetic | Non-magnetic | Superconducting :: χ ∝ 1/T.
+$ Magnetic force turns, it never speeds up. Right hand for the field, left hand for the force on a current.
+
+# emi
++ Three ways to change flux
+~ Φ = BA cos θ. Change the field, change the area, or turn the coil. Only the rate matters. A large steady flux gives nothing. The total charge that flows is ΔΦ/R, however fast or slowly you do it.
++ The sliding rod, derived
+* A rod of length L moves at v across field B. Each electron feels evB along the rod.
+* Charge gathers at the ends until eE = evB, so E = vB and the voltage is BLv.
+* With a circuit closed, current I = BLv/R flows, and the field pushes back on the rod with BIL.
+* Your pulling power, BIL × v, equals the heat I²R. Energy balances exactly. That is Lenz's law at work.
+~ Swirling currents in solid metal, called eddy currents, brake trains and heat pans. Transformer cores are made of thin sheets to stop them.
++ Inductance
+~ A coil's own flux is LI, so it gives back-voltage −L dI/dt. For a long solenoid L = μ_0n²Al. The energy stored is ½LI², the twin of ½mv². In an L-R circuit the current does not jump. It climbs with time constant L/R.
++ AC in each part
+~ Resistor: current in step with voltage. Inductor: current a quarter cycle behind, X_L = ωL. Capacitor: current a quarter cycle ahead, X_C = 1/ωC. Voltages across them must be added as arrows, not numbers. So V = √(V_R² + (V_L − V_C)²).
++ Power factor and resonance
+~ Average power is V_{rms}I_{rms} cos φ, with cos φ = R/Z. A pure coil or capacitor takes no power on average. It borrows energy and returns it. At resonance X_L = X_C, Z = R, cos φ = 1. The sharpness Q = ω_0L/R tells how well a radio picks one station.
++ Generator and transformer
+~ A coil turning at ω gives NBAω sin ωt. A transformer keeps V_sI_s = V_pI_p at best. Step the voltage up 10 times and the line current falls 10 times, so loss in the wire falls 100 times.
+@ A 100-turn coil of 0.01 m² turns from facing a 0.5 T field to edge-on in 0.1 s. Find the average emf. :: 100 × 0.5 × 0.01/0.1 = 5 V.
+@ R = 30 Ω, X_L = 80 Ω, X_C = 40 Ω, on 200 V rms. Find the current and power. :: Z = √(900 + 1600) = 50 Ω. I = 4 A. P = 16 × 30 = 480 W.
+@ A 10 mH coil and a 1 μF capacitor resonate at what frequency? :: ω = 1/√(10⁻² × 10⁻⁶) = 10⁴ rad/s, so f ≈ 1.6 kHz.
+?? Current in a 2 H coil falls from 5 A to 1 A in 0.1 s. The induced emf is | 80 V | 8 V | 40 V | 100 V :: 2 × 4/0.1.
+?? In a series LCR circuit V_R = 80 V, V_L = 100 V, V_C = 40 V. The supply is | 100 V | 220 V | 140 V | 60 V :: √(80² + 60²).
+?? The number of turns in a solenoid of fixed length is doubled. Its inductance becomes | 4 times | 2 times | half | the same :: n².
+? A lamp and a coil are in series on AC. An iron rod is pushed into the coil. The lamp | dims | brightens | is unchanged | flashes :: L rises, so reactance rises.
+?? A rod 1 m long spins at 10 rad/s about one end in a 0.2 T field. The emf between its ends is | 1 V | 2 V | 0.5 V | 4 V :: ½BωL².
+? Average power used by a pure capacitor on AC is | zero | V²/X | greatest | VI :: cos 90° = 0.
+$ No change, no voltage. Lenz is energy conservation. Add AC voltages as arrows.
+
+# emw
++ The gap Maxwell filled
+~ While a capacitor charges, current flows in the wires but nothing crosses the gap. Yet Ampère's law gives a field there too. Maxwell said the changing electric field counts as a current: I_d = ε_0 dΦ_E/dt. It is exactly equal to the current in the wire. With this term, changing E makes B, changing B makes E, and the pair can travel alone.
+~ He worked out the speed as 1/√(μ_0ε_0) and found 3 × 10⁸ m/s, the known speed of light. So light is an electromagnetic wave.
++ Describing the wave
+~ E and B rise and fall together, in step, at right angles. The direction of travel is that of E × B. Their sizes are tied by E = cB. In a material the speed is c/n, with n = √(μ_rε_r).
++ Energy and push
+~ Half the energy is in each field. Intensity = ½ε_0E_0²c. Light also carries momentum: energy/c. A surface that absorbs it feels pressure I/c, and a mirror feels 2I/c. Comet tails point away from the Sun partly for this reason.
++ The spectrum and where it is made
+~ Radio from currents in aerials. Microwave from special tubes, for radar and ovens. Infrared from warm bodies. Visible, 400 to 700 nm, from electrons changing level. Ultraviolet from very hot bodies, stopped by ozone. X-rays from fast electrons hitting metal. Gamma rays from nuclei. There are no sharp borders: the names tell how it is made.
+@ A wave has E_0 = 60 V/m. Find B_0 and the intensity. (ε_0 = 8.85 × 10⁻¹²) :: B_0 = 2 × 10⁻⁷ T. I = ½ × 8.85 × 10⁻¹² × 3600 × 3 × 10⁸ ≈ 4.8 W/m².
+@ The plates of a capacitor are charged by 2 A. What is the displacement current between them? :: Also 2 A.
+@ Sunlight of 1400 W/m² falls on a perfect absorber. Find the pressure. :: 1400/(3 × 10⁸) ≈ 4.7 × 10⁻⁶ Pa.
+?? A wave travels along +z with E along +x. B is along | +y | −y | +z | −x :: x × y = z.
+?? A medium has μ_r = 1 and ε_r = 4. Light travels in it at | 1.5 × 10⁸ m/s | 3 × 10⁸ m/s | 0.75 × 10⁸ m/s | 6 × 10⁸ m/s :: n = 2.
+? Order of rising frequency | radio, infrared, ultraviolet, gamma | gamma, X-ray, visible, radio | infrared, radio, X-ray, visible | ultraviolet, visible, infrared, radio :: Shorter wavelength, higher frequency.
+? Which does the ozone layer mostly absorb? | Ultraviolet | Radio | Visible | Infrared :: It protects living cells.
+?? Light of energy U falls on a perfect mirror. The momentum given to it is | 2U/c | U/c | U/2c | 0 :: It reverses.
+? The phase difference between E and B in free space is | 0 | 90° | 180° | 45° :: They peak together.
+$ Changing E makes B and changing B makes E. All share c. The band names tell how the wave is made.
+
+# ray
++ Signs that never fail
+~ Measure from the pole or lens centre. Distances in the direction of the incoming light are positive, against it negative. Heights above the axis are positive. So u is negative for real objects, f is negative for a concave mirror and a diverging lens, positive for a convex mirror and a converging lens. Put signs on the numbers, never on the formula.
++ Mirrors, position by position
+~ Concave mirror: beyond C the image is smaller and real, at C it is equal, between C and F it is larger, at F it goes to infinity, inside F it is virtual and enlarged, as in a shaving mirror. Convex: always virtual, upright and small. For a mirror f = R/2.
++ Refraction effects
+~ A coin under water looks raised: apparent depth = real depth ÷ n. A slab shifts light sideways but does not turn it. Total reflection needs a denser starting medium and an angle beyond C. It makes diamonds sparkle (n = 2.42, C = 24°), fibres guide light, and hot roads look wet.
++ Why a lens has its formula
+* At each curved surface: n_2/v − n_1/u = (n_2 − n_1)/R.
+* Apply it at both faces of a thin lens and add.
+* 1/v − 1/u = (n − 1)(1/R_1 − 1/R_2) = 1/f.
+~ In a liquid, replace n by n_{lens}/n_{liquid}. Put a lens in a liquid of the same n and it vanishes. In a denser liquid a convex lens spreads light. Thin lenses touching: powers add.
++ Prism
+~ Deviation is δ = i + e − A. It is least when the ray passes symmetrically, and then n = sin((A + δ_m)/2)/sin(A/2). For a thin prism δ = (n − 1)A. Violet bends most because n is largest for it.
++ Eye and instruments
+~ The near point is about 25 cm and the far point infinity. Short sight: the far point is too close, so use a concave lens with f = −(far point). Long sight: the near point is too far, so use a convex lens.
+~ A simple magnifier gives 1 + D/f. A compound microscope gives (L/f_o)(D/f_e), with both short. A telescope gives f_o/f_e, with a long objective and a tube f_o + f_e. A wide objective gathers more light and separates finer detail.
+@ An object is 10 cm in front of a concave mirror of f = 15 cm. Find the image. :: 1/v = −1/15 + 1/10 = 1/30. v = +30 cm: behind the mirror, virtual. m = −30/(−10) = 3, upright.
+@ A child cannot see clearly beyond 2 m. Find the lens. :: f = −2 m, P = −0.5 D.
+@ A glass lens (n = 1.5) has f = 20 cm in air. Find f in water (n = 4/3). :: In air n − 1 = 0.5. In water 1.5 ÷ 1.333 − 1 = 0.125. Four times weaker: 80 cm.
+?? Lenses of power +5 D and −3 D touch. The focal length is | 50 cm | 12.5 cm | 20 cm | −50 cm :: +2 D.
+?? A prism of angle 60° has least deviation 30°. Its index is | √2 | 1.5 | √3 | 1.33 :: sin 45°/sin 30°.
+?? A fish looks 3 m deep in water (n = 4/3). Its real depth is | 4 m | 2.25 m | 3 m | 6 m :: 3 × 4/3.
+?? A convex lens is cut in half along its axis, top from bottom. Each half has focal length | f | 2f | f/2 | 0 :: The curves are unchanged. Only the brightness falls.
+? Rear-view mirrors in cars are convex because | they show a wider view | they magnify | they give real images | they are cheaper :: Upright, small and wide.
+?? A telescope has f_o = 100 cm and f_e = 5 cm. Its magnification and length are | 20 and 105 cm | 20 and 95 cm | 500 and 105 cm | 0.05 and 100 cm :: f_o/f_e and the sum.
+$ Sketch two rays first, then use the formula to confirm. Signs go on numbers.
+
+# wopt
++ Deriving the fringe width
+* Light from two slits d apart meets at height y on a screen D away.
+* One path is longer by about d sin θ ≈ yd/D.
+* Bright when yd/D = nλ, so y = nλD/d.
+* Neighbouring bright bands are λD/d apart. Dark ones sit midway.
+~ A wider gap between slits crowds the fringes. Red fringes are wider than blue. In white light the centre is white and the rest is coloured.
++ Adding intensities
+~ Amplitudes add, not intensities. For two equal beams I = 4I_0 cos²(φ/2): four times at the bright bands, zero at the dark ones, an average of 2I_0. For unequal beams I_{max}/I_{min} = ((a + b)/(a − b))². The phase is (2π/λ) × path difference.
++ A sheet over one slit
+~ A thin sheet of thickness t and index n adds (n − 1)t to the path. The whole pattern moves towards the covered slit by (n − 1)tD/d, with the same width.
++ One slit
+~ Dark bands come at a sin θ = nλ. The middle bright band has width 2λD/a, twice as wide as the others and much brighter. Narrow the slit and it spreads. Diffraction matters when the gap is about a wavelength, so sound bends round doors and light does not seem to.
++ The limit of seeing
+~ Any round opening blurs a point into a disc. Two points can be told apart only if they are at least 1.22λ/D in angle. So telescopes are wide, and electron microscopes use tiny wavelengths.
++ Polarisation
+~ Ordinary light vibrates in every direction across its path. A polariser passes one, so half the intensity. A second at angle θ passes cos²θ of that. Light reflected at tan i = n is fully polarised, and the reflected and refracted rays are at 90°. That is why polarised glasses cut glare.
+@ Slits 0.5 mm apart, screen 1.5 m away. The fifth bright band is 9 mm from the centre. Find λ. :: β = 1.8 mm. λ = βd/D = 1.8 × 10⁻³ × 0.5 × 10⁻³/1.5 = 600 nm.
+@ Two beams have intensities 9 : 1. Find the ratio of brightest to darkest. :: Amplitudes 3 : 1. (4/2)² = 4 : 1.
+@ Unpolarised light of 80 W/m² passes two polarisers at 60°. What comes out? :: 40 after the first. 40 × ¼ = 10 W/m².
+?? In Young's experiment, at a point where the path difference is λ/4, the intensity compared with the brightest is | 1/2 | 1/4 | 3/4 | 0 :: Phase 90°, cos²45°.
+?? The 4th bright band of one colour falls on the 3rd of 600 nm light. The wavelength is | 450 nm | 800 nm | 400 nm | 600 nm :: 4λ = 3 × 600.
+? One slit in Young's experiment is closed. The screen shows | a single wide diffraction band | nothing | more fringes | the same fringes :: No second source to interfere with.
+?? Slit width is doubled in single-slit diffraction. The middle band becomes | half as wide | twice as wide | the same width | 4 times as wide :: 2λD/a.
+?? Brewster's angle is 60°. The index is | √3 | 1.5 | 2 | 1/√3 :: tan 60°.
+? Colours on a soap film are due to | interference | dispersion | scattering | polarisation :: Light from its two faces combines.
+$ Find the path difference, turn it into phase, then use 4I₀cos²(φ/2).
+
+# dual
++ What waves could not explain
+~ If light were only a wave, a dim beam should need time to build up energy, and bright light of any colour should work. Neither happens. Electrons come out at once or not at all, and their top energy depends only on frequency.
++ Einstein's graph
+* eV_0 = hf − φ. Plot stopping potential against frequency: a straight line.
+* Its slope is h/e, the same for every metal.
+* It meets the frequency axis at f_0 = φ/h, different for each metal.
+~ Plot current against voltage: brighter light raises the flat top but all curves meet the axis at the same stopping potential. Higher frequency moves that point farther left.
++ Counting photons
+~ Each carries hf of energy and h/λ of momentum, with no rest mass. A lamp of power P gives P λ/(hc) a second. That is about 3 × 10¹⁸ for one watt of green. You never notice them one at a time.
++ Waves of matter
+~ λ = h/p = h/√(2mK). For an electron through V volts, λ = 1.227/√V nm, so at 100 V it is 0.12 nm, the size of an atom. That is why crystals diffract electrons. For equal energy a heavier particle has the shorter wave. For equal momentum they match.
+~ Bohr's rule now makes sense: an orbit is allowed only if a whole number of waves fits round it, 2πr = nλ.
+@ The work function of sodium is 2.3 eV. Find its threshold wavelength. :: 1240/2.3 = 539 nm, green. Red light does nothing.
+@ Light of 400 nm falls on it. Find the stopping potential. :: 1240/400 = 3.1 eV. 3.1 − 2.3 = 0.8 V.
+@ A 100 W lamp gives 600 nm light. How many photons a second? :: Energy of each = 3.3 × 10⁻¹⁹ J. 100/3.3 × 10⁻¹⁹ ≈ 3 × 10²⁰.
+?? Light of frequency 2f_0 gives electrons of top speed v. With 5f_0 the top speed is | 2v | 2.5v | 4v | √5 v :: KE goes from hf_0 to 4hf_0.
+?? A proton and an electron have equal kinetic energy. The longer wavelength belongs to | the electron | the proton | neither | it depends on charge :: λ ∝ 1/√m.
+?? An electron's accelerating voltage is raised from 100 V to 400 V. Its wavelength becomes | half | double | one quarter | 4 times :: 1/√V.
+? The slope of stopping potential against frequency gives | h/e | φ | h | e :: The same for all metals.
+?? The distance of a small lamp from a metal is doubled. Stopping potential and photocurrent become | unchanged, one quarter | half, half | one quarter, unchanged | unchanged, half :: Intensity falls as the square.
+? A photon has | energy and momentum but no rest mass | mass but no energy | charge | no momentum :: p = h/λ.
+$ One photon, one electron. Colour sets energy, brightness sets number. λ = h/p for everything.
+
+# nuc
++ Bohr's atom in four steps
+* Electric pull is the turning force: ke²/r² = mv²/r.
+* Angular momentum comes in steps: mvr = nh/2π.
+* Solve: r = 0.529 n²/Z Å, v = 2.2 × 10⁶ Z/n m/s.
+* Energy: E = −ke²/2r = −13.6 Z²/n² eV.
+~ Kinetic energy is +13.6/n², potential is −27.2/n². Higher orbits are slower, larger and less tightly held.
++ Reading the spectrum
+~ Falling to n = 1 gives the Lyman series, ultraviolet. To n = 2, Balmer, visible. To n = 3, Paschen, infrared. From level n a crowd of atoms can give n(n − 1)/2 different lines. Cool gas absorbs the same wavelengths it would give out, which is how we know what stars are made of.
++ Inside the nucleus
+~ R = 1.2 A^{1/3} fm, so every nucleus has about the same density, 2 × 10¹⁷ kg/m³. The strong force holds it together. It is far stronger than electric repulsion but reaches only a few fm, so each nucleon holds only its neighbours. That is why binding energy per nucleon stays near 8 MeV, and why very large nuclei, where repulsion adds up, are unstable.
++ Energy from mass
+~ Binding energy = (mass of separate parts − mass of nucleus) × 931.5 MeV. A reaction releases energy if the products are more tightly bound. Fission of one ²³⁵U gives about 200 MeV. It also gives 2 or 3 neutrons, which can split more. A reactor slows them with a moderator and soaks up extras with control rods.
++ Decay
+* Each nucleus has a fixed chance λ of decaying each second, so dN/dt = −λN.
+* Solve: N = N_0e^{−λt}.
+* Half left gives T = 0.693/λ. Average life is 1/λ = 1.44 T.
+~ Alpha: Z falls by 2, A by 4. Beta minus: a neutron turns into a proton, Z rises by 1. Gamma: no change in either. In beta decay a neutrino carries off part of the energy, so the electrons come out with a range of energies.
+@ Hydrogen falls from n = 4 to n = 2. Find the wavelength. :: E = 13.6(1/4 − 1/16) = 2.55 eV. 1240/2.55 = 486 nm, blue-green.
+@ ²³⁸U gives 8 alpha and 6 beta minus particles. What is left? :: A = 238 − 32 = 206. Z = 92 − 16 + 6 = 82. Lead-206.
+@ Old wood has 25% of the carbon-14 of living wood. Half-life 5730 years. How old is it? :: Two half-lives: 11,460 years.
+?? The ratio of the longest wavelengths of the Lyman and Balmer series is | 5 : 27 | 1 : 4 | 3 : 4 | 27 : 5 :: Energies ¾ and 5/36. Their inverse ratio: (5/36)/(3/4).
+?? Ionisation energy of He⁺ in its ground state is | 54.4 eV | 13.6 eV | 27.2 eV | 24.6 eV :: 13.6 × 2².
+?? Binding energies per nucleon: ²H 1.1 MeV, ⁴He 7.0 MeV. Energy released when two ²H form ⁴He | 23.6 MeV | 5.9 MeV | 28 MeV | 13.9 MeV :: 28 − 4.4.
+? After 3 half-lives the part decayed is | 7/8 | 1/8 | 3/4 | 1/3 :: 1/8 is left.
+?? Atoms are excited to n = 4. How many spectral lines can they give? | 6 | 3 | 4 | 10 :: 4 × 3/2.
+? Control rods in a reactor | absorb neutrons | slow neutrons | cool the core | make neutrons :: Made of cadmium or boron.
+$ E = −13.6 Z²/n². Energy released equals gain in binding energy. Count half-lives before using logs.
+
+# semi
++ From atoms to bands
+~ In a solid, billions of atoms sit close together and their single levels spread into bands. The valence band is full of bonding electrons. The conduction band above it is where electrons can move. The gap is about 5 eV or more in an insulator, 1.1 in silicon, 0.7 in germanium, and none in a metal.
+~ When heat lifts an electron it leaves a hole. Neighbours fill it in turn, so the hole moves like a positive charge. Both carry current.
++ What doping does
+~ One phosphorus atom in a million silicon atoms adds far more free electrons than heat does. Since n_en_h stays equal to n_i², more electrons means fewer holes. The crystal as a whole stays neutral.
++ How the junction forms
+* Electrons from the n side drift across and fill holes on the p side.
+* They leave bare positive ions on the n side and negative ions on the p side.
+* These set up a field that stops more from crossing. This empty strip is the depletion layer.
+~ Forward bias, p to plus, pushes against the barrier until it is thin: current shoots up past about 0.7 V in silicon. Reverse bias widens it: only a tiny current flows, until breakdown.
++ Rectifiers
+~ One diode passes only one half of each cycle. Two with a centre-tapped transformer, or four in a bridge, use both halves. A capacitor across the output fills the dips. In a diode problem, replace a forward diode with a 0.7 V drop, or a plain wire if ideal, and a reverse diode with a break.
++ Special diodes
+~ An LED gives out light with photon energy close to its gap, so gap sets colour. A photodiode runs in reverse bias, where light changes the small current by a large fraction. A solar cell needs no battery: light makes the pairs and the junction field separates them.
+@ Silicon has n_i = 1.5 × 10¹⁶ per m³. It is doped so that n_e = 4.5 × 10²² per m³. Find n_h. :: 2.25 × 10³²/4.5 × 10²² = 5 × 10⁹ per m³.
+@ An LED's gap is 1.9 eV. What colour is it? :: 1240/1.9 = 653 nm: red.
+@ Ideal diodes D_1 (forward) and D_2 (reversed) sit in parallel branches, each with 10 Ω, on a 5 V cell. Find the current. :: D_2 blocks. Only one branch: 0.5 A.
+?? A p-type crystal is | neutral | positively charged | negatively charged | charged only when hot :: Each atom added is neutral.
+?? A photodiode of gap 2.5 eV can detect | 400 nm | 600 nm | 700 nm | 5000 nm :: It needs λ below 1240/2.5 = 496 nm.
+? In an n-type semiconductor the fewer carriers are | holes | electrons | ions | protons :: Electrons are the majority.
+?? Forward voltage changes from 0.6 V to 0.7 V as current goes from 5 mA to 15 mA. The dynamic resistance is | 10 Ω | 1 Ω | 100 Ω | 46 Ω :: 0.1 V/10 mA.
+? The depletion layer contains | fixed ions but no free carriers | free electrons | free holes | nothing at all :: The free ones have cancelled.
+?? Which has the highest conductivity at absolute zero? | Copper | Silicon | Germanium | Diamond :: Pure semiconductors become insulators.
+$ Doping sets which carrier rules. The junction lets current one way. Gap energy sets colour.

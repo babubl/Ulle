@@ -1,0 +1,420 @@
+# num | Numbers | 9 10
+> Every number you meet in school maths sits somewhere on one line. The question is how it can be written.
+- Rational or irrational: A rational number can be written as a fraction p/q. Its decimal either ends or repeats. An irrational number, such as √2 or π, never ends and never repeats.
+- Prime factorisation: Every whole number above 1 breaks into primes in exactly one way, apart from order. That single fact sits behind HCF and LCM.
+- HCF and LCM: For the HCF take the lowest power of each shared prime. For the LCM take the highest power of every prime present.
+- Why √2 is irrational: Suppose √2 = p/q in lowest terms. Then p² = 2q², so p is even, which forces q to be even too. That contradicts lowest terms.
+= HCF × LCM = a × b :: For two numbers a and b
+= a^m × a^n = a^{m+n} :: Same base, add the powers
+= 1/(√a + √b) = (√a − √b)/(a − b) :: Rationalising the denominator
+@ The HCF of two numbers is 6 and their LCM is 72. One number is 18. Find the other. :: Product = 6 × 72 = 432. Other number = 432 ÷ 18 = 24.
+! 22/7 is rational. It is only close to π, not equal to it.
+? Which of these is irrational? | √12 | √16 | 0.333... | 22/7 :: √12 = 2√3, and √3 never ends or repeats.
+? HCF of 2³ × 3 and 2² × 3² | 12 | 6 | 72 | 36 :: Lowest powers: 2² × 3 = 12.
+? Rationalise 1/(√3 − 1). | (√3 + 1)/2 | (√3 − 1)/2 | √3 + 1 | 2/(√3 + 1) :: Multiply top and bottom by √3 + 1. The bottom becomes 3 − 1 = 2.
+? The product of two numbers is 1600 and their HCF is 5. Their LCM is | 320 | 8000 | 1605 | 160 :: LCM = 1600 ÷ 5 = 320.
+
+# alg | Identities and polynomials | 9 10
+> An identity is true for every value. A polynomial equation is true only at its roots.
+- Identities are areas: Draw a square of side a + b. It splits into a², b² and two rectangles of ab. That picture is (a + b)².
+- Degree: The highest power. A polynomial of degree n has at most n real zeros.
+- Zeros: The values of x that make the polynomial 0. On a graph they are where the curve meets the x-axis.
+- Zeros and coefficients: If α and β are the zeros of ax² + bx + c, their sum and product can be read straight from a, b and c.
+- Factor theorem: If p(a) = 0, then (x − a) divides p(x) exactly.
+= (a + b)² = a² + 2ab + b² :: Square of a sum
+= a² − b² = (a + b)(a − b) :: Difference of squares
+= a³ + b³ = (a + b)(a² − ab + b²) :: Sum of cubes
+= α + β = −b/a,  αβ = c/a :: Zeros of a quadratic
+@ Find 103 × 97 without multiplying directly. :: (100 + 3)(100 − 3) = 10000 − 9 = 9991.
+! (a + b)² is not a² + b². The middle term 2ab is the one people drop.
+? If x + 1/x = 5, then x² + 1/x² is | 23 | 25 | 27 | 10 :: Square both sides: x² + 2 + 1/x² = 25.
+? The sum of the zeros of 2x² − 8x + 6 is | 4 | −4 | 3 | 8 :: −b/a = 8/2 = 4.
+? The remainder when x³ − 2x + 1 is divided by x − 2 is | 5 | 1 | 13 | 0 :: p(2) = 8 − 4 + 1 = 5.
+? A quadratic whose zeros are 3 and −2 is | x² − x − 6 | x² + x − 6 | x² − x + 6 | x² − 5x − 6 :: Sum 1, product −6, so x² − x − 6.
+
+# lin | Coordinates and straight lines | 9 10 11 | line
+> A straight line is a steady rate of change. Its slope is that rate.
+- Coordinates: Two numbers fix a point: how far across, then how far up.
+- Slope: Rise divided by run. Positive climbs, negative falls, zero is flat. A vertical line has no slope.
+- Two equations, two lines: Solving a pair of equations means finding where the lines cross. Parallel lines give no solution. The same line twice gives infinitely many.
+- Parallel and perpendicular: Parallel lines share a slope. For perpendicular lines the slopes multiply to −1.
+= m = (y_2 − y_1)/(x_2 − x_1) :: Slope
+= y = mx + c :: c is where it cuts the y-axis
+= d = √((x_2 − x_1)² + (y_2 − y_1)²) :: Distance between two points
+= (ax_1 + by_1 + c)/√(a² + b²) :: Distance of a point from a line, ignoring sign
+@ Find the line through (1, 2) and (3, 8). :: Slope = 6/2 = 3. Then y − 2 = 3(x − 1), so y = 3x − 1.
+! In the section formula the ratio crosses over: m goes with the second point and n with the first.
+? Slope of the line 2x + 3y = 6 | −2/3 | 2/3 | 3/2 | −3/2 :: y = −(2/3)x + 2.
+? The lines x + 2y = 4 and 2x + 4y = 12 are | parallel | the same line | perpendicular | crossing at (2, 1) :: The slopes match but the second line is x + 2y = 6.
+? Distance between (1, 2) and (4, 6) | 5 | 7 | 25 | √7 :: √(9 + 16) = 5.
+? Distance of (0, 0) from 3x + 4y = 10 | 2 | 10 | 5 | 10/7 :: 10/√(9 + 16) = 2.
+
+# quad | Quadratic equations | 10 11 | quad
+> A quadratic graph is a parabola. Its roots are where that curve crosses the x-axis.
+- Three ways to solve: Factorise when you can see it. Complete the square to understand it. Use the formula when neither is quick.
+- Where the formula comes from: Completing the square on ax² + bx + c = 0 once, with letters, gives the formula for all time.
+- Discriminant: D = b² − 4ac sits under the square root. Positive gives two real roots, zero gives one repeated root, negative gives none on the real line.
+- Vertex: The turning point lies midway between the roots, at x = −b/2a.
+= x = (−b ± √(b² − 4ac))/2a :: Quadratic formula
+= D = b² − 4ac :: Discriminant
+= x = −b/2a :: Turning point
+@ For which k does x² + 6x + k = 0 have equal roots? :: D = 36 − 4k = 0, so k = 9.
+! Dividing both sides by x throws away the root x = 0. Move everything to one side and factorise.
+? Roots of x² − 5x + 6 = 0 | 2 and 3 | −2 and −3 | 1 and 6 | −1 and 6 :: (x − 2)(x − 3) = 0.
+? x² + x + 1 = 0 has | no real roots | two equal roots | two different real roots | one root at 0 :: D = 1 − 4 = −3.
+? The least value of x² − 4x + 7 is | 3 | 7 | 2 | −4 :: Complete the square: (x − 2)² + 3.
+? If one root of x² − 7x + k = 0 is 3, then k is | 12 | 10 | 21 | 4 :: The other root is 4, and 3 × 4 = 12.
+
+# tri | Triangles and quadrilaterals | 9 10
+> Similar shapes are the same shape at a different size. Every length scales together.
+- Similar triangles: Equal angles force proportional sides. Two matching angles are enough.
+- Basic proportionality: A line parallel to one side of a triangle cuts the other two sides in the same ratio.
+- Area scales by the square: Double every length and the area becomes four times as large.
+- Pythagoras: In a right triangle, the squares on the two short sides together equal the square on the longest.
+- Parallelograms: Opposite sides and angles are equal and the diagonals cut each other in half. Right angles make it a rectangle, equal sides a rhombus, both a square.
+= a² + b² = c² :: Right triangle, c the longest side
+= area ratio = (side ratio)² :: Similar figures
+@ A 2 m pole casts a 3 m shadow. A tower casts a 45 m shadow at the same time. How tall is it? :: Same sun angle, similar triangles. Height = 45 × 2/3 = 30 m.
+! Similar does not mean congruent. Congruent triangles are also the same size.
+? Sides of two similar triangles are in the ratio 2 : 3. Their areas are in the ratio | 4 : 9 | 2 : 3 | 8 : 27 | 6 : 9 :: Square the ratio.
+? Which can be the sides of a right triangle? | 8, 15, 17 | 5, 6, 7 | 4, 5, 6 | 7, 8, 12 :: 64 + 225 = 289 = 17².
+? DE is parallel to BC in triangle ABC. AD = 3, DB = 6, AE = 4. Then EC is | 8 | 2 | 6 | 12 :: 3/6 = 4/EC.
+? The diagonals of a rhombus are 6 and 8. Its side is | 5 | 7 | 10 | 14 :: They cross at right angles and halve: 3, 4, 5.
+
+# logic | Proof and algorithms | 9
+> A proof shows something must be true. An algorithm shows exactly how to get it done.
+- Proposition: A statement that is either true or false, often in the form "if P then Q".
+- Converse: Swap the two halves: "if Q then P". A true statement can have a false converse.
+- Counterexample: One case where a claim fails is enough to disprove it. No number of examples can prove it.
+- Algorithm: A finite list of clear steps that always ends with the answer. Euclid's method for the HCF is over 2000 years old and still one of the best.
+= HCF(a, b) = HCF(b, remainder of a ÷ b) :: Euclid's algorithm. Repeat until the remainder is 0
+@ Find the HCF of 48 and 18 by Euclid's algorithm. :: 48 = 2 × 18 + 12. 18 = 1 × 12 + 6. 12 = 2 × 6 + 0. The HCF is 6.
+! "If it rains, the ground is wet" does not mean that wet ground proves rain.
+? The converse of "If a number ends in 0, it is divisible by 5" is | If a number is divisible by 5, it ends in 0 | If a number does not end in 0, it is not divisible by 5 | No number ending in 0 is divisible by 5 | Every number is divisible by 5 :: Swap the two parts. This converse is false: 15.
+? To disprove "all primes are odd" you need | one counterexample | a hundred examples | a graph | the converse :: The number 2 is prime and even.
+? HCF of 252 and 105 | 21 | 7 | 42 | 15 :: 252 = 2 × 105 + 42, 105 = 2 × 42 + 21, 42 = 2 × 21.
+? An algorithm must always | finish after a limited number of steps | use a computer | contain a loop | have one step :: Otherwise it never gives an answer.
+
+# circ | Circles | 9 10
+> A circle is every point at one fixed distance from a centre. Its rules come from that symmetry.
+- Chords: The perpendicular from the centre cuts a chord in half. Equal chords are equally far from the centre.
+- Angles on an arc: An arc makes twice the angle at the centre that it makes at the edge. So the angle in a semicircle is 90°.
+- Tangent: A tangent touches the circle once, and meets the radius there at 90°.
+- Two tangents: From one outside point the two tangents are equal in length.
+- Cyclic quadrilateral: When all four corners lie on a circle, opposite angles add up to 180°.
+= tangent² = d² − r² :: d is the distance from the centre
+= angle at centre = 2 × angle at edge :: Same arc
+@ A point is 13 cm from the centre of a circle of radius 5 cm. How long is the tangent? :: √(169 − 25) = √144 = 12 cm.
+! The angle-at-centre rule needs both angles to stand on the same arc.
+? A chord of length 8 lies in a circle of radius 5. Its distance from the centre is | 3 | 4 | 2 | √89 :: Half the chord is 4, and 5² − 4² = 9.
+? Angle in a semicircle | 90° | 180° | 60° | 45° :: Half of the 180° at the centre.
+? ABCD is cyclic and angle A = 70°. Angle C is | 110° | 70° | 20° | 290° :: Opposite angles add to 180°.
+? The angle between two tangents from a point is 60°. The angle between the radii to the points of contact is | 120° | 60° | 30° | 90° :: The four angles add to 360° and two of them are 90°.
+
+# mens | Area and volume | 9 10
+> Area counts squares. Volume counts cubes. Most solids are a base carried through a height.
+- Part of a circle: A sector is a fraction of the circle: angle ÷ 360. A segment is the sector with its triangle taken away.
+- Prisms and cylinders: Volume is the base area times the height.
+- Cones and pyramids: A cone holds exactly one third of the cylinder around it.
+- Sphere: A sphere has the same surface area as the curved side of the cylinder that just fits around it.
+- Combined solids: Add volumes. For surface area, leave out the faces that are joined.
+= sector area = (θ/360) πr² :: θ in degrees
+= cylinder: V = πr²h, curved area = 2πrh
+= cone: V = πr²h/3, curved area = πrl :: l² = r² + h²
+= sphere: V = 4πr³/3, area = 4πr²
+@ A metal sphere of radius 3 cm is melted into a wire of radius 0.1 cm. How long is the wire? :: Volume stays the same: 4π(27)/3 = 36π = π(0.01)L, so L = 3600 cm = 36 m.
+! Use the slant height for a cone's curved surface and the vertical height for its volume.
+? A cone and a cylinder share the same base and height. Their volumes are in the ratio | 1 : 3 | 1 : 2 | 2 : 3 | 1 : 1 :: The cone is one third.
+? The radius of a sphere is doubled. Its volume becomes | 8 times | 2 times | 4 times | 6 times :: 2³ = 8.
+? Area of a sector of radius 6 and angle 60° | 6π | 12π | 36π | 2π :: (1/6) × 36π.
+? A cone has radius 3 and height 4. Its curved area is | 15π | 12π | 9π | 20π :: l = 5, and πrl = 15π.
+
+# seq | Sequences and series | 9 10 11 | seq
+> An arithmetic progression adds the same amount each step. A geometric one multiplies by it.
+- AP: The gap d is constant, so the graph of its terms is a straight line.
+- Sum of an AP: Pair the first term with the last, the second with the second last. Every pair has the same total. That is the whole formula.
+- GP: The ratio r is constant, so growth or decay speeds away quickly.
+- Infinite GP: If r is between −1 and 1 the terms shrink so fast that the total settles on a finite number.
+- Means: For positive numbers the arithmetic mean is never smaller than the geometric mean.
+= a_n = a + (n − 1)d :: nth term of an AP
+= S_n = n/2 (2a + (n − 1)d) :: Sum of an AP
+= a_n = ar^{n−1} :: nth term of a GP
+= S_n = a(r^n − 1)/(r − 1),  S_∞ = a/(1 − r) :: Sum of a GP
+@ Find 1 + 1/2 + 1/4 + ... forever. :: a = 1, r = 1/2, so the sum is 1/(1 − 1/2) = 2.
+! The nth term uses n − 1 steps, not n. The first term has taken no steps yet.
+? The 10th term of 3, 7, 11, ... | 39 | 43 | 40 | 36 :: 3 + 9 × 4 = 39.
+? Sum of the first 20 natural numbers | 210 | 200 | 190 | 420 :: 20 × 21 / 2.
+? The geometric mean of 4 and 9 | 6 | 6.5 | 36 | 5 :: √36 = 6.
+? Third term of a GP is 12 and the sixth is 96. The ratio is | 2 | 8 | 4 | 3 :: r³ = 96/12 = 8.
+
+# trig | Trigonometry | 10 11
+> Sine and cosine are the height and the distance across as a point goes round a circle of radius 1.
+- Ratios: In a right triangle, sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, tangent is opposite over adjacent.
+- Heights and distances: Draw the triangle, mark the angle from the horizontal, then pick the ratio that joins what you know to what you want.
+- Signs: Sine follows height, so it is positive in the first two quadrants. Cosine follows distance across, so it is positive in the first and fourth.
+- Radians: One radian is the angle whose arc equals the radius. A full turn is 2π.
+- Adding angles: sin(A + B) is not sin A + sin B. The correct expansion mixes both functions.
+= sin²θ + cos²θ = 1 :: Also 1 + tan²θ = sec²θ
+= sin(A + B) = sin A cos B + cos A sin B
+= cos(A + B) = cos A cos B − sin A sin B
+= sin 2A = 2 sin A cos A,  cos 2A = 1 − 2 sin²A
+@ From 30 m away, the top of a tower is at 60° above the horizontal. How tall is it? :: tan 60° = h/30, so h = 30√3, about 52 m.
+! sin²θ means (sin θ)², while sin θ² is the sine of the square of θ.
+? sin 75° equals | (√6 + √2)/4 | (√6 − √2)/4 | √3/2 + 1/√2 | 1/2 :: sin(45° + 30°) expanded.
+? If tan θ = 3/4 and θ is acute, sin θ is | 3/5 | 4/5 | 3/4 | 5/3 :: A 3, 4, 5 triangle.
+? The period of sin 2x is | π | 2π | π/2 | 4π :: Doubling the angle halves the period.
+? The greatest value of 3 sin x + 4 cos x is | 5 | 7 | 12 | 1 :: √(3² + 4²) = 5.
+
+# setf | Sets, relations and functions | 11 12
+> A function is a machine. Each input gives exactly one output.
+- Sets: A collection with a clear rule for what is in it. Union means in either, intersection means in both.
+- Relation: Any set of ordered pairs. Reflexive, symmetric and transitive together make an equivalence relation, which sorts a set into groups.
+- Function: A relation where every input has exactly one output. A vertical line meets its graph at most once.
+- One-one and onto: One-one means different inputs give different outputs. Onto means every possible output is used. Both together mean the function can be reversed.
+- Composition: g(f(x)) runs f first, then g. The order matters.
+= n(A ∪ B) = n(A) + n(B) − n(A ∩ B) :: Take away what was counted twice
+= number of subsets = 2^n :: For n elements
+= f^{−1}(f(x)) = x :: An inverse undoes the function
+@ In a class of 40, 25 like maths, 20 like physics and 10 like both. How many like neither? :: 25 + 20 − 10 = 35 like at least one, so 5 like neither.
+! f^{−1}(x) is the inverse function, not 1/f(x).
+? A set with 5 elements has how many subsets? | 32 | 25 | 10 | 31 :: 2⁵ = 32, counting the empty set and the set itself.
+? f(x) = x² from the real numbers to the real numbers is | neither one-one nor onto | one-one and onto | one-one only | onto only :: 2 and −2 give the same output, and −1 is never reached.
+? The inverse of f(x) = 2x + 3 is | (x − 3)/2 | 2x − 3 | 1/(2x + 3) | x/2 + 3 :: Take away 3, then halve.
+? "Is parallel to or the same line as" on a set of lines is | an equivalence relation | symmetric only | not transitive | not reflexive :: It satisfies all three conditions.
+
+# itrig | Inverse trigonometric functions | 12
+> Sine takes an angle and gives a ratio. Inverse sine takes a ratio and gives back an angle.
+- Why restrict: Many angles share one sine, so sine cannot be reversed as it stands. We keep one stretch where each value appears once.
+- Principal value: The single answer inside that chosen stretch.
+- Domain: sin⁻¹ and cos⁻¹ accept only numbers from −1 to 1. tan⁻¹ accepts any real number.
+- Think in triangles: Let θ = sin⁻¹ x, draw a right triangle with that sine, and read off the other ratios.
+= sin^{−1}x lies in [−π/2, π/2] :: So does tan⁻¹ x, without the ends
+= cos^{−1}x lies in [0, π]
+= sin^{−1}x + cos^{−1}x = π/2 :: For x from −1 to 1
+= tan^{−1}x + tan^{−1}y = tan^{−1}((x + y)/(1 − xy)) :: When xy < 1
+@ Find sin⁻¹(sin 2π/3). :: 2π/3 is outside the range. sin 2π/3 = sin π/3, and π/3 is inside, so the answer is π/3.
+! sin⁻¹(sin x) equals x only when x is already between −π/2 and π/2.
+? cos⁻¹(−1/2) equals | 2π/3 | −π/3 | π/3 | 5π/6 :: The range is 0 to π, and cos 2π/3 = −1/2.
+? tan(sin⁻¹ 3/5) equals | 3/4 | 4/3 | 3/5 | 4/5 :: A 3, 4, 5 triangle.
+? tan⁻¹ 1 + tan⁻¹(−1) equals | 0 | π/2 | π | π/4 :: π/4 − π/4.
+? The domain of sin⁻¹(2x) is | −1/2 to 1/2 | −1 to 1 | −2 to 2 | all real numbers :: 2x must lie between −1 and 1.
+
+# cplx | Complex numbers | 11
+> i is a quarter turn. Multiply by i twice and you face the other way, which is −1.
+- What i is: A number defined by i² = −1. It gives every quadratic two roots.
+- A number in a plane: a + ib is the point (a, b). The first part goes across, the second goes up.
+- Modulus and argument: How far the point is from 0, and the angle it makes. Multiplying complex numbers multiplies the distances and adds the angles.
+- Conjugate: Reflect in the horizontal axis: a − ib. A number times its conjugate is real.
+= i² = −1, i³ = −i, i⁴ = 1 :: Powers repeat every four
+= modulus of a + ib = √(a² + b²)
+= (a + ib)(a − ib) = a² + b²
+= 1/(a + ib) = (a − ib)/(a² + b²)
+@ Write (1 + i)/(1 − i) as a + ib. :: Multiply top and bottom by 1 + i: (1 + i)²/2 = 2i/2 = i.
+! √−4 × √−9 is 2i × 3i = −6. Writing √36 = 6 is wrong, because the rule √a√b = √ab needs at least one non-negative number.
+? i^{50} equals | −1 | 1 | i | −i :: 50 leaves remainder 2 when divided by 4.
+? Modulus of 3 − 4i | 5 | −1 | 7 | 25 :: √(9 + 16).
+? Roots of x² + 4 = 0 | 2i and −2i | 2 and −2 | 4i and −4i | there are none :: x² = −4.
+? (2 + i)(2 − i) equals | 5 | 3 | 4 − i | 4 + i :: 4 + 1.
+
+# ineq | Inequalities and linear programming | 11 12
+> An inequality describes a region, not a point. The best value over that region sits at a corner.
+- Solving: Treat it like an equation, with one exception. Multiplying or dividing by a negative number reverses the sign.
+- On a graph: A line splits the plane in two. Test one point, usually (0, 0), to see which side you want.
+- Feasible region: The area that satisfies every condition at once.
+- Corner principle: Slide the line of constant profit across the region. The last point it touches is a corner, so you need to check only the corners.
+= Z = ax + by :: The quantity to make largest or smallest
+@ Maximise Z = 3x + 2y with x + y ≤ 4, x ≤ 3, x ≥ 0, y ≥ 0. :: Corners: (0,0) gives 0, (3,0) gives 9, (3,1) gives 11, (0,4) gives 8. The maximum is 11.
+! −2x < 6 gives x > −3. Forgetting to reverse the sign is the most common slip here.
+? Solve 5 − 2x ≥ 1. | x ≤ 2 | x ≥ 2 | x ≤ −2 | x ≥ 3 :: −2x ≥ −4, so x ≤ 2.
+? If a feasible region is bounded, the maximum of Z occurs at | a corner point | the centre | the origin | any inside point :: The corner principle.
+? Which point satisfies x + 2y < 5? | (1, 1) | (3, 1) | (1, 2) | (5, 0) :: 1 + 2 = 3, the only one below 5.
+? If Z has the same maximum at two neighbouring corners, it is also maximum | at every point on the edge joining them | nowhere else | at the origin | only midway :: The profit line lies along that edge.
+
+# pnc | Permutations and combinations | 11
+> Count choices stage by stage and multiply. If order does not matter, divide out the repeats.
+- Multiply and add: "And" multiplies. "Or" adds, as long as the cases do not overlap.
+- Permutation: An arrangement, where order matters.
+- Combination: A selection, where order does not. Each group of r was counted r! times as an arrangement, so divide by r!.
+- Repeated letters: Swapping identical letters changes nothing, so divide by the factorial of each repeat.
+= ^nP_r = n!/(n − r)! :: Arrange r of n
+= ^nC_r = n!/(r!(n − r)!) :: Choose r of n
+= ^nC_r = ^nC_{n−r} :: Choosing who goes is choosing who stays
+@ How many ways can the letters of LEVEL be arranged? :: 5!/(2! × 2!) = 120/4 = 30.
+! A committee is a combination. A president and a secretary is a permutation.
+? ^6C_2 equals | 15 | 30 | 12 | 36 :: 6 × 5 / 2.
+? Handshakes among 10 people, each pair once | 45 | 90 | 100 | 20 :: ¹⁰C₂.
+? Three-digit numbers from 1, 2, 3, 4, 5 with no repeats | 60 | 125 | 10 | 15 :: 5 × 4 × 3.
+? Ways to seat 5 people around a round table | 24 | 120 | 60 | 5 :: Fix one person, then arrange 4.
+
+# bin | Binomial theorem | 11
+> Expanding (a + b)^n is a counting problem: from how many brackets do you pick b?
+- Where the coefficients come from: To get a^{n−r}b^r you choose b from r of the n brackets. That can be done in nCr ways.
+- Pascal's triangle: Each number is the sum of the two above it, and the rows are the coefficients.
+- General term: The (r + 1)th term. Write it first, then set the power of x to what you want.
+- Number of terms: There are n + 1 of them.
+= (a + b)^n = Σ ^nC_r a^{n−r} b^r
+= T_{r+1} = ^nC_r a^{n−r} b^r :: General term
+= sum of coefficients = 2^n :: Put a = b = 1
+@ Find the term without x in (x + 1/x)⁶. :: T has power x^{6−2r}. Set 6 − 2r = 0, so r = 3 and the term is ⁶C₃ = 20.
+! The fifth term has r = 4, not 5.
+? Coefficient of x² in (1 + x)⁵ | 10 | 5 | 20 | 2 :: ⁵C₂ = 10.
+? Number of terms in (2x − 3)⁸ | 9 | 8 | 16 | 7 :: n + 1.
+? Coefficient of x³ in (1 + 2x)⁴ | 32 | 4 | 8 | 16 :: ⁴C₃ × 2³ = 32.
+? Sum of the coefficients of (1 + x)^{10} | 1024 | 100 | 10 | 512 :: Put x = 1.
+
+# conic | Conic sections | 11
+> Slice a cone at different tilts and you get a circle, an ellipse, a parabola or a hyperbola.
+- Parabola: Every point is equally far from a fixed point, the focus, and a fixed line, the directrix. Incoming parallel rays all bounce to the focus.
+- Ellipse: The distances to two foci always add to the same total. Planets move on ellipses.
+- Hyperbola: The distances to two foci always differ by the same amount.
+- Eccentricity: One number for the shape. 0 is a circle, below 1 an ellipse, exactly 1 a parabola, above 1 a hyperbola.
+= (x − h)² + (y − k)² = r² :: Circle
+= y² = 4ax :: Parabola, focus (a, 0)
+= x²/a² + y²/b² = 1, c² = a² − b² :: Ellipse
+= x²/a² − y²/b² = 1, c² = a² + b² :: Hyperbola. e = c/a for both
+@ Find the eccentricity of x²/25 + y²/9 = 1. :: c² = 25 − 9 = 16, c = 4, so e = 4/5.
+! c² is a difference for the ellipse and a sum for the hyperbola.
+? Focus of y² = 12x | (3, 0) | (12, 0) | (0, 3) | (4, 0) :: 4a = 12.
+? Centre of x² + y² − 4x + 6y = 3 | (2, −3) | (−2, 3) | (4, −6) | (2, 3) :: Complete the squares.
+? Eccentricity of a parabola | 1 | 0 | between 0 and 1 | more than 1 :: By definition the two distances are equal.
+? Length of the major axis of x²/16 + y²/9 = 1 | 8 | 4 | 16 | 6 :: 2a = 8.
+
+# stat | Statistics | 9 10 11
+> An average says where the data sits. Deviation says how widely it spreads.
+- Mean, median, mode: The mean shares the total equally. The median is the middle value. The mode is the most common. One extreme value pulls the mean but hardly moves the median.
+- Grouped data: The individual values are lost, so each class is represented by its midpoint. The result is an estimate.
+- Variance: The average of the squared distances from the mean. Squaring stops the pluses and minuses cancelling.
+- Standard deviation: The square root of the variance, so it is back in the original units.
+= mean = Σfx/Σf
+= median = l + ((n/2 − cf)/f) × h :: Grouped data
+= 3 median = mode + 2 mean :: An approximate rule
+= σ² = Σx²/n − (mean)² :: Variance
+@ Find the variance of 2, 4, 6. :: Mean 4. Squared distances 4, 0, 4. Variance = 8/3.
+! Adding 5 to every value moves the mean by 5 and leaves the standard deviation alone.
+? The mean of 5 numbers is 8. One number, 12, is removed. The new mean is | 7 | 8 | 4 | 5.6 :: (40 − 12)/4.
+? Every value is multiplied by 3. The variance is multiplied by | 9 | 3 | 1 | 6 :: Variance is in squared units.
+? Median of 7, 1, 9, 3, 5 | 5 | 9 | 3 | 7 :: Put them in order first.
+? Mean is 24 and mode is 12. By the approximate rule the median is | 20 | 18 | 36 | 16 :: (12 + 48)/3.
+
+# prob | Probability | 9 10 11 12 | coin
+> Probability is the share of all equally likely outcomes that give what you want.
+- Between 0 and 1: 0 means impossible, 1 means certain. Everything possible adds up to 1.
+- Not happening: Often it is quicker to find the chance that something does not happen and take it from 1.
+- Conditional probability: Once you know B happened, B becomes the whole world. P(A given B) is the part of B that is also A.
+- Independent events: Knowing one tells you nothing about the other, so you can multiply.
+- Bayes' theorem: It turns "chance of the evidence given the cause" into "chance of the cause given the evidence".
+= P(A ∪ B) = P(A) + P(B) − P(A ∩ B)
+= P(A given B) = P(A ∩ B)/P(B)
+= P(E_1 given A) = P(E_1)P(A given E_1)/Σ P(E_i)P(A given E_i) :: Bayes
+= E(X) = Σ x P(x) :: Expected value
+@ A test catches 90% of sick people and wrongly flags 10% of healthy people. 1% are sick. You test positive. What is the chance you are sick? :: In 1000 people, 9 sick and 99 healthy test positive. 9/108 is about 8%.
+! Five heads in a row do not make tails more likely. The coin has no memory.
+? Two dice are thrown. P(sum is 7) | 1/6 | 1/12 | 7/36 | 1/7 :: 6 of the 36 outcomes.
+? A card is drawn from 52. P(king or heart) | 4/13 | 17/52 | 1/4 | 1/52 :: 4 + 13 − 1 = 16, and 16/52 = 4/13.
+? P(at least one head in 3 tosses) | 7/8 | 3/8 | 1/8 | 1/2 :: 1 − (1/2)³.
+? P(A) = 0.5, P(B) = 0.4, independent. P(A ∩ B) is | 0.2 | 0.9 | 0.1 | 0.7 :: Multiply.
+
+# lim | Limits, continuity and derivatives | 11 12 | tangent
+> A derivative is the slope of a curve at a point: the speed on the speedometer at one instant.
+- Limit: The value a function heads towards as x gets closer to a number, whether or not it ever arrives.
+- Continuous: You can draw it without lifting the pen. The limit exists and equals the actual value.
+- Derivative: Take two points on a curve, find the slope between them, then slide them together.
+- Differentiable: Smooth, with no corner. Every differentiable function is continuous, but not the other way round. The modulus of x has a corner at 0.
+- Chain rule: For a function inside a function, differentiate the outside, then multiply by the derivative of the inside.
+= lim (sin x)/x = 1 as x → 0 :: x in radians
+= f ′(x) = lim (f(x + h) − f(x))/h as h → 0
+= (x^n)′ = nx^{n−1},  (sin x)′ = cos x,  (e^x)′ = e^x,  (ln x)′ = 1/x
+= (uv)′ = u′v + uv′,  (u/v)′ = (u′v − uv′)/v²
+@ Differentiate sin(x²). :: Outside: cos(x²). Inside: 2x. Answer: 2x cos(x²).
+! The derivative of a product is not the product of the derivatives.
+? lim (x² − 9)/(x − 3) as x → 3 | 6 | 0 | 3 | it does not exist :: Factorise and cancel: x + 3.
+? Derivative of x ln x | 1 + ln x | 1/x | ln x | x + ln x :: Product rule.
+? Slope of y = x³ at x = 2 | 12 | 8 | 6 | 4 :: 3x² = 12.
+? The modulus of x at x = 0 is | continuous but not differentiable | differentiable | not continuous | not defined :: It has a sharp corner.
+
+# appd | Using derivatives | 12 | tangent
+> Where a smooth curve peaks or dips, its slope is zero. That finds the best value of almost anything.
+- Rate of change: If the radius of a balloon grows at a known rate, the chain rule gives the rate at which its volume grows.
+- Rising and falling: Positive derivative, the function rises. Negative, it falls.
+- Maximum or minimum: Set the derivative to 0. Then check the second derivative: negative means a peak, positive means a dip.
+- On a closed interval: Compare the values at the turning points and at both ends. The largest wins.
+= f ′(x) = 0 :: Turning points of a smooth function
+= f ″(x) < 0 maximum, f ″(x) > 0 minimum
+= dV/dt = dV/dr × dr/dt :: Related rates
+@ Two numbers add to 10. What is their greatest product? :: P = x(10 − x). P′ = 10 − 2x = 0, so x = 5 and P = 25.
+! A zero derivative does not always mean a peak or a dip. y = x³ is flat at 0 and keeps rising.
+? f(x) = x² − 6x is increasing for | x > 3 | x < 3 | x > 6 | all x :: 2x − 6 > 0.
+? A circle's radius grows at 2 cm/s. When r = 5 cm, the area grows at | 20π cm²/s | 10π cm²/s | 25π cm²/s | 4π cm²/s :: dA/dt = 2πr × dr/dt.
+? The maximum of sin x + cos x | √2 | 2 | 1 | 1/√2 :: At x = π/4.
+? At a point f ′ = 0 and f ″ = 5. The point is | a local minimum | a local maximum | a point of inflection | not a turning point :: A positive second derivative curves upwards.
+
+# integ | Integration and areas | 12 | area
+> Integration adds up infinitely many thin strips. It is also differentiation run backwards.
+- Antiderivative: Ask what would give this when differentiated. Add C, because constants vanish on differentiating.
+- Why the two meet: The area under a curve grows at a rate equal to the curve's height. So the area function's derivative is the curve itself.
+- Substitution: The chain rule in reverse. Look for a function whose derivative is also sitting there.
+- By parts: The product rule in reverse. Choose the part that gets simpler as the one to differentiate.
+- Area between curves: Integrate top minus bottom.
+= ∫x^n dx = x^{n+1}/(n + 1) + C :: n not equal to −1
+= ∫1/x dx = ln|x| + C,  ∫e^x dx = e^x + C
+= ∫u dv = uv − ∫v du :: By parts
+= ∫_a^b f(x) dx = F(b) − F(a) :: Definite integral
+@ Find the area under y = x² from 0 to 3. :: [x³/3] from 0 to 3 = 9.
+! Area below the axis counts as negative. For total area, split where the curve crosses.
+? ∫(2x + 3) dx | x² + 3x + C | 2 + C | x² + C | 2x² + 3x + C :: Raise each power and divide.
+? ∫ from 0 to π of sin x dx | 2 | 0 | 1 | −2 :: −cos π + cos 0.
+? ∫ 2x/(x² + 1) dx | ln(x² + 1) + C | 2 ln x + C | x²/(x² + 1) + C | 1/(x² + 1) + C :: The top is the derivative of the bottom.
+? ∫ x e^x dx | e^x(x − 1) + C | xe^x + C | x²e^x/2 + C | e^x(x + 1) + C :: By parts with u = x.
+
+# de | Differential equations | 12
+> It describes how something changes. Solving it tells you what that thing is.
+- Order and degree: Order is the highest derivative present. Degree is the power of that derivative once roots and fractions are cleared.
+- General and particular: Solving leaves a constant, giving a family of curves. One known point picks out a single curve.
+- Separable: Put all the y on one side, all the x on the other, and integrate both.
+- Homogeneous: If only the ratio y/x matters, put y = vx and it becomes separable.
+- Linear: For dy/dx + Py = Q, multiply by the integrating factor. The left side becomes one derivative.
+= dy/dx = ky gives y = Ce^{kx} :: Growth and decay
+= I.F. = e^{∫P dx} :: Integrating factor
+= y × I.F. = ∫(Q × I.F.) dx + C
+@ Solve dy/dx = 2xy with y = 3 at x = 0. :: dy/y = 2x dx, so ln y = x² + c and y = 3e^{x²}.
+! Add the constant when you integrate, not at the end. Its place changes the answer.
+? Order of y″ + (y′)³ + y = 0 | 2 | 3 | 1 | 0 :: The highest derivative is the second.
+? The solution of dy/dx = y/x is | y = Cx | y = x + C | xy = C | y = Ce^x :: ln y = ln x + c.
+? Integrating factor of dy/dx + 2y = e^x | e^{2x} | e^x | 2x | e^{−2x} :: e raised to ∫2 dx.
+? The general solution of a second-order equation has how many arbitrary constants? | 2 | 1 | 0 | 3 :: One for each integration.
+
+# mat | Matrices and determinants | 12 | matrix
+> A matrix is a transformation of space. Its determinant is how much it stretches area.
+- Multiplying: Row times column. The result means do one transformation after another, which is why AB and BA usually differ.
+- Determinant: The area scale factor. If it is 0, the plane has been squashed onto a line and cannot be recovered.
+- Inverse: The transformation that undoes it. It exists only when the determinant is not 0.
+- Solving equations: Write the system as AX = B. Then X = A⁻¹B.
+- Symmetric: A matrix equal to its own transpose. Skew-symmetric means equal to the negative of its transpose, so its diagonal is all zeros.
+= det [a b; c d] = ad − bc
+= inverse of [a b; c d] = 1/(ad − bc) × [d −b; −c a]
+= (AB)^T = B^TA^T,  (AB)^{−1} = B^{−1}A^{−1} :: The order reverses
+= det(kA) = k^n det A :: For an n × n matrix
+@ Solve x + y = 5, x − y = 1 with a matrix. :: det = −2. The inverse is ½[1 1; 1 −1]. So x = (5 + 1)/2 = 3 and y = (5 − 1)/2 = 2.
+! AB = 0 does not force A = 0 or B = 0.
+? A is 2 × 3 and B is 3 × 4. AB is | 2 × 4 | 3 × 3 | 4 × 2 | not defined :: Inner sizes match, outer sizes remain.
+? det of [3 2; 4 5] | 7 | 23 | 15 | −7 :: 15 − 8.
+? A is 3 × 3 with determinant 4. det(2A) is | 32 | 8 | 16 | 64 :: 2³ × 4.
+? A system AX = B has a unique solution when | det A ≠ 0 | det A = 0 | B = 0 | A is symmetric :: Only then does the inverse exist.
+
+# vec | Vectors and three dimensions | 11 12
+> The dot product asks how much two arrows agree. The cross product gives the arrow at right angles to both.
+- Vector: A size with a direction. Add them tip to tail.
+- Dot product: A number. It is zero when the vectors are perpendicular.
+- Cross product: A vector perpendicular to both, whose length is the area of the parallelogram they form.
+- Direction cosines: The cosines of the angles a line makes with the three axes. Their squares add to 1.
+- Lines in space: A point on the line plus any multiple of its direction. Two lines that never meet and are not parallel are called skew.
+= a · b = ab cos θ = a_1b_1 + a_2b_2 + a_3b_3
+= size of a × b = ab sin θ
+= l² + m² + n² = 1 :: Direction cosines
+= r = a + λb :: Line through a in direction b
+@ Find the angle between i + j and i. :: Dot product 1, lengths √2 and 1. cos θ = 1/√2, so θ = 45°.
+! a × b = −(b × a). The order changes the direction.
+? (2i + 3j) · (i − 2j) equals | −4 | 8 | 4 | −6 :: 2 − 6.
+? Vectors 2i + kj and 3i − 2j are perpendicular. k is | 3 | −3 | 2 | 6 :: 6 − 2k = 0.
+? Distance between (1, 2, 3) and (3, 5, 9) | 7 | 11 | 49 | √11 :: √(4 + 9 + 36).
+? i × j equals | k | −k | 0 | 1 :: By the right-hand rule.

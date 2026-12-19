@@ -1,0 +1,451 @@
+# units | Units and measurement | 9 11 | vernier
+> A measurement is a number, a unit and an honest statement of how sure you are.
+- Base units: Seven SI units, such as the metre, kilogram and second. Every other unit is built from them.
+- Dimensions: Write a quantity in terms of M, L and T. Both sides of a correct equation must have the same dimensions, which catches many slips.
+- Significant figures: The digits you can trust. Multiplying or dividing, keep as many as the least precise number has.
+- Errors: When adding or subtracting, add the absolute errors. When multiplying or dividing, add the percentage errors. A power multiplies the percentage error.
+- Thinking like a scientist: Ask a question, change one thing at a time, measure, and be ready to be wrong.
+= [force] = MLT^{−2}
+= [energy] = ML²T^{−2} :: Same as work
+= if Z = A^aB^b, then ΔZ/Z = a ΔA/A + b ΔB/B :: Largest fractional error
+@ The side of a cube is measured with 2% error. What is the error in its volume? :: V = a³, so 3 × 2% = 6%.
+! Correct dimensions do not prove an equation. They cannot check a plain number such as ½.
+? Dimensions of pressure | ML⁻¹T⁻² | MLT⁻² | ML²T⁻² | ML⁻²T⁻² :: Force divided by area.
+? Significant figures in 0.00450 | 3 | 5 | 2 | 6 :: Leading zeros do not count. The last zero does.
+? Mass is known to 1% and speed to 2%. The error in kinetic energy is | 5% | 3% | 4% | 2% :: 1% + 2 × 2%.
+? Which is a base SI unit? | kelvin | newton | joule | pascal :: The others are built from kg, m and s.
+
+# mot | Motion in a straight line | 9 11 | motion
+> Velocity is the slope of a position graph. Acceleration is the slope of a velocity graph.
+- Distance and displacement: Distance is the whole path. Displacement is the straight change from start to finish, with a direction.
+- Speed and velocity: Velocity is speed with a direction, so turning round changes its sign.
+- Reading graphs: On a velocity-time graph, the slope is acceleration and the area underneath is displacement.
+- Constant acceleration: Only then do the three equations of motion apply.
+- Free fall: Without air, everything falls with the same acceleration, g, whatever its mass.
+= v = u + at
+= s = ut + ½at²
+= v² = u² + 2as
+= s_n = u + a(2n − 1)/2 :: Distance in the nth second
+@ A car at 20 m/s brakes at 5 m/s². How far does it go before stopping? :: 0 = 400 − 2 × 5 × s, so s = 40 m.
+! Zero velocity does not mean zero acceleration. A ball at the top of its flight still accelerates at g.
+? Braking distance when the speed is doubled, with the same braking | 4 times | 2 times | the same | 8 times :: s = u²/2a.
+? The area under a velocity-time graph gives | displacement | acceleration | force | speed :: Velocity × time.
+? A stone is dropped from 45 m, with g = 10 m/s². It lands after | 3 s | 4.5 s | 9 s | 2 s :: 45 = 5t².
+? A round trip goes out at 40 km/h and back at 60 km/h. Average speed is | 48 km/h | 50 km/h | 100 km/h | 20 km/h :: 2 × 40 × 60/100. More time is spent at the slower speed.
+
+# plane | Motion in a plane | 11
+> Motion across and motion up do not affect each other. Split them, solve each, then join them.
+- Components: Any vector can be split into two at right angles: A cos θ along and A sin θ across.
+- Projectile: Steady motion sideways plus free fall. The path is a parabola.
+- Circular motion: Even at constant speed, the direction keeps changing, so there is an acceleration. It points to the centre.
+- Relative velocity: How something moves as seen by someone who is also moving. Subtract the velocities as vectors.
+= R = u² sin 2θ/g,  H = u² sin²θ/2g,  T = 2u sin θ/g
+= a = v²/r = ω²r :: Towards the centre
+= v_{AB} = v_A − v_B :: Velocity of A as seen from B
+@ Rain falls at 4 m/s. You walk at 3 m/s. How fast does the rain seem to move? :: √(16 + 9) = 5 m/s, slanting towards you.
+! Moving in a circle at constant speed is still accelerated motion.
+? For the greatest range the launch angle is | 45° | 30° | 60° | 90° :: sin 2θ is largest at 45°.
+? A car rounds a bend of radius 50 m at 10 m/s. Its acceleration is | 2 m/s² | 0.2 m/s² | 5 m/s² | 0 :: 100/50.
+? A ball is thrown sideways and another is dropped, from the same height. Which lands first? | Both together | The dropped one | The thrown one | The heavier one :: Their vertical motion is identical.
+? Two forces of 3 N and 4 N at right angles have a resultant of | 5 N | 7 N | 1 N | 12 N :: Pythagoras.
+
+# laws | Newton's laws and friction | 9 11 | slope
+> Force does not keep things moving. Force changes how they move.
+- First law: With no net force, a body at rest stays at rest and a moving body keeps its velocity.
+- Second law: Net force equals the rate of change of momentum. For constant mass that is F = ma.
+- Third law: Forces come in pairs, equal and opposite, acting on two different bodies. So they never cancel each other.
+- Momentum is conserved: If no outside force acts, the total stays the same. That is how a rocket moves in empty space.
+- Friction: It matches the push up to a limit, then the object slips. Sliding friction is usually a little smaller than that limit.
+- Free-body diagram: Draw one body alone with every force on it. Most mistakes disappear at this step.
+= F = ma = Δp/Δt
+= impulse = F × t = change in momentum
+= f ≤ μN :: Static friction
+= v = √(μrg) :: Greatest safe speed on a flat bend
+@ A 2 kg and a 3 kg block are joined by a string and pulled with 10 N by the 3 kg block. Find the tension. No friction. :: a = 10/5 = 2 m/s². The string pulls only the 2 kg block, so T = 4 N.
+! Your weight and the push of the floor are not a third-law pair. Both act on you.
+? A 5 kg body moves at a constant 4 m/s. The net force is | 0 | 20 N | 50 N | 1.25 N :: No acceleration, no net force.
+? You weigh 600 N. In a lift accelerating upwards, a scale reads | more than 600 N | 600 N | less than 600 N | 0 :: The floor must support you and also accelerate you.
+? A 0.1 kg ball at 20 m/s bounces straight back at 20 m/s. Change in momentum | 4 kg m/s | 0 | 2 kg m/s | 8 kg m/s :: 0.1 × 40. The direction reversed.
+? Why do you bend your knees when you land? | It takes longer to stop, so the force is smaller | It reduces your momentum before landing | It increases friction | It reduces gravity :: Same change in momentum, more time.
+
+# work | Work, energy and power | 9 11 | energy
+> Energy is never made or destroyed. It only changes form, so you can follow it like money.
+- Work: Force times the distance moved along the force. Holding a heavy bag still does no work on the bag.
+- Kinetic energy: The work needed to bring a body up to speed. It depends on speed squared.
+- Potential energy: Energy stored by position, as in a raised weight or a stretched spring.
+- Conservation: Without friction, kinetic plus potential stays constant. Often you can skip the forces entirely.
+- Collisions: Momentum is always conserved. Kinetic energy is conserved only in elastic collisions.
+- Simple machines: A lever or pulley reduces the force by increasing the distance. The work is never less.
+= W = Fs cos θ
+= KE = ½mv²,  PE = mgh,  spring = ½kx²
+= work done by net force = change in KE
+= P = W/t = Fv
+@ A ball slides down a smooth slope 5 m high. How fast is it at the bottom? (g = 10) :: mgh = ½mv², so v = √(2 × 10 × 5) = 10 m/s. The slope's shape does not matter.
+! Work is zero when the force is at right angles to the motion. Gravity does no work on a satellite in a circular orbit.
+? Speed is doubled. Kinetic energy becomes | 4 times | 2 times | the same | 8 times :: It depends on v².
+? Power needed to lift 50 kg through 10 m in 20 s (g = 10) | 250 W | 5000 W | 25 W | 500 W :: 5000 J in 20 s.
+? Two equal bodies, one at rest, collide head-on elastically. The moving one | stops | bounces straight back | keeps its speed | halves its speed :: Equal masses swap velocities.
+? The same spring is stretched twice as far. Its stored energy becomes | 4 times | 2 times | half | 8 times :: ½kx².
+
+# rot | Rotational motion | 11 | race
+> Everything in straight-line motion has a twin in rotation. Torque plays the part of force, moment of inertia the part of mass.
+- Centre of mass: The point that moves as if all the mass and all the outside forces were there.
+- Torque: Force times its perpendicular distance from the pivot. That is why a door handle is far from the hinge.
+- Moment of inertia: How hard it is to change the spin. Mass far from the axis counts much more, because distance is squared.
+- Angular momentum: With no outside torque it stays constant. A skater pulls in her arms, I falls, so she spins faster.
+- Rolling: Moving forward and spinning together. Less goes into spin when mass is near the centre, so a solid sphere beats a ring down a slope.
+= τ = rF sin θ = Iα
+= L = Iω
+= I: ring MR², disc ½MR², solid sphere ⅖MR², rod about centre ML²/12
+= KE of rolling = ½mv² + ½Iω²,  v = ωR
+= I = I_{cm} + Md² :: Parallel axes
+@ A skater's moment of inertia falls from 4 to 2 units while she spins at 3 rev/s. Find her new rate. :: 4 × 3 = 2 × ω, so 6 rev/s.
+! Her kinetic energy goes up, not just her speed. She does work pulling her arms in.
+? A ring, a disc and a solid sphere roll from rest down the same slope. First to the bottom | solid sphere | ring | disc | all together :: It has the smallest I for its mass and radius.
+? A 10 N force acts at right angles, 0.5 m from a hinge. Torque | 5 N m | 20 N m | 10 N m | 0.05 N m :: r × F.
+? Moment of inertia of a disc about its central axis is ½MR². About a parallel axis at its rim it is | 3/2 MR² | MR² | 2MR² | 5/4 MR² :: Add MR².
+? Angular momentum is conserved when | net external torque is zero | net force is zero | energy is conserved | the body is rigid :: Torque changes angular momentum.
+
+# grav | Gravitation | 11 | orbit
+> The Moon is falling. It moves sideways fast enough to keep missing the Earth.
+- One law for all: Every pair of masses attracts, with a force that falls as the square of the distance.
+- What g is: The pull of the Earth on each kilogram. It shrinks as you go up, and also as you go down into the Earth.
+- Orbit: Gravity supplies the inward force. A satellite's speed does not depend on its own mass.
+- Escape speed: Fast enough that gravity can slow you but never bring you back. About 11.2 km/s from the Earth's surface.
+- Kepler's laws: Planets move on ellipses, sweep equal areas in equal times, and T² grows as the cube of the orbit size.
+= F = GMm/r²
+= g = GM/R²
+= v_{orbit} = √(GM/r),  v_{escape} = √(2GM/R)
+= T² ∝ r³
+= U = −GMm/r :: Zero at infinite distance
+@ How heavy is a 60 kg person at a height equal to the Earth's radius? :: Distance from the centre doubles, so g falls to one quarter. Weight is a quarter of its surface value, about 150 N.
+! Astronauts float because they and their craft fall together, not because there is no gravity. At the space station gravity is still about 90% as strong.
+? Distance between two masses is tripled. The force becomes | 1/9 | 1/3 | 3 times | 9 times :: Inverse square.
+? Escape speed depends on | the planet's mass and radius | the rocket's mass | the launch angle | the rocket's fuel :: √(2GM/R).
+? A planet has twice the Earth's mass and the same radius. Its g is | 2g | g | 4g | g/2 :: g = GM/R².
+? Orbit radius is made 4 times larger. The period becomes | 8 times | 4 times | 16 times | 2 times :: T ∝ r^{3/2}.
+
+# solids | Elasticity | 11 | stress
+> Stress is how hard you pull on each square metre. Strain is how much it gives.
+- Stress and strain: Stress is force per area. Strain is the fractional change in size, so it has no unit.
+- Hooke's law: For small loads, strain is proportional to stress.
+- Young's modulus: Stress divided by strain. A large value means stiff. Steel is stiffer than rubber, so in physics steel is the more elastic one.
+- Beyond the limit: Past the elastic limit the material stays deformed. Further still, it breaks.
+= Y = (F/A)/(ΔL/L) = FL/(A ΔL)
+= bulk modulus B = −ΔP/(ΔV/V)
+= energy stored per volume = ½ × stress × strain
+@ A wire stretches 1 mm under a load. How much does a wire of the same material, twice as long and twice the radius, stretch? :: ΔL ∝ L/A. 2/4 = ½, so 0.5 mm.
+! In everyday speech rubber is elastic. In physics, elastic means it resists stretching and returns to shape, so steel wins.
+? The unit of strain | none | N/m² | m | N :: A ratio of lengths.
+? A wire is cut in half. Its Young's modulus | stays the same | halves | doubles | becomes a quarter :: It belongs to the material, not the piece.
+? Load on a wire is doubled within the elastic limit. Stored energy becomes | 4 times | 2 times | the same | 8 times :: Both force and extension double.
+? Which is the hardest to compress? | A solid | A liquid | A gas | All the same :: Solids usually have the largest bulk modulus.
+
+# fluids | Fluids | 11 | floats
+> A fluid pushes equally in every direction, and pushes harder the deeper you go.
+- Pressure with depth: The water above you has weight. The shape of the container does not matter, only depth.
+- Pascal's law: Pressure applied to an enclosed fluid is passed on equally everywhere. A small force on a small piston lifts a car on a large one.
+- Buoyancy: The push from below is greater than the push from above. The difference equals the weight of fluid displaced.
+- Bernoulli: Where a fluid speeds up, its pressure drops.
+- Surface tension and viscosity: Surface tension pulls a drop round. Viscosity is the fluid's internal friction.
+= P = P_0 + ρgh
+= upthrust = ρVg :: ρ of the fluid, V submerged
+= A_1v_1 = A_2v_2 :: Continuity
+= P + ½ρv² + ρgh = constant :: Bernoulli
+= v_t = 2r²(ρ − σ)g/9η :: Terminal speed of a small sphere
+= excess pressure: drop 2S/r, soap bubble 4S/r
+@ A block floats with three quarters of its volume under water. Find its density. :: Floating: weight = upthrust, so density = ¾ × 1000 = 750 kg/m³.
+! A heavy ship floats and a light coin sinks. What matters is average density, not weight.
+? A pipe narrows to half its area. The speed of the water | doubles | halves | stays the same | becomes 4 times :: A × v is constant.
+? Pressure 10 m below the surface of water, above atmospheric (g = 10) | 10⁵ Pa | 10⁴ Pa | 10³ Pa | 10⁶ Pa :: 1000 × 10 × 10.
+? Terminal speed of a raindrop whose radius is doubled becomes | 4 times | 2 times | 8 times | half :: v ∝ r².
+? An ice cube floats in a glass of water. When it melts, the level | stays the same | rises | falls | rises then falls :: It displaced its own weight of water already.
+
+# heat | Heat and temperature | 11 | heating
+> Temperature is how fast the particles jiggle on average. Heat is energy on the move between a hotter and a colder body.
+- Expansion: Heated particles need more room. For small changes, area expands twice and volume three times the linear rate.
+- Specific heat: Energy to warm 1 kg by 1 degree. Water's is large, which keeps coastal places mild.
+- Latent heat: While ice melts or water boils, the temperature does not rise. The energy goes into breaking particles apart.
+- Three ways to travel: Conduction passes it along, convection carries it in a moving fluid, radiation needs no material at all.
+- Radiation: A hot body gives off energy in proportion to the fourth power of its kelvin temperature. Hotter bodies glow at shorter wavelengths.
+= ΔL = LαΔT,  β = 2α,  γ = 3α
+= Q = mcΔT,  Q = mL
+= rate of conduction = KAΔT/L
+= E = σT⁴,  λ_{max}T = constant
+@ How much heat turns 1 kg of ice at 0 °C into water at 20 °C? (L = 334 kJ/kg, c = 4.2 kJ/kg K) :: 334 + 4.2 × 20 = 418 kJ.
+! Metal feels colder than wood in the same room. Both are at the same temperature. The metal just takes heat from your hand faster.
+? A metal plate with a hole is heated. The hole | gets bigger | gets smaller | stays the same | disappears :: Everything scales up, the hole included.
+? Kelvin temperature of a body is doubled. Its radiation becomes | 16 times | 2 times | 4 times | 8 times :: T⁴.
+? 100 g of water at 80 °C is mixed with 100 g at 20 °C. Final temperature | 50 °C | 60 °C | 100 °C | 40 °C :: Equal masses meet midway.
+? Steam at 100 °C burns worse than water at 100 °C because | it releases latent heat as it condenses | it is hotter | it has more mass | it moves slower :: About 2260 kJ for every kilogram.
+
+# thermo | Thermodynamics | 11 | pv
+> You can turn all your work into heat, but you can never turn all your heat into work in a cycle.
+- First law: Energy conservation. Heat put in goes to raising internal energy and to doing work.
+- Internal energy: For an ideal gas it depends only on temperature.
+- Four processes: Isothermal keeps temperature, adiabatic allows no heat in or out, isobaric keeps pressure, isochoric keeps volume and does no work.
+- Second law: Heat does not flow by itself from cold to hot. No engine is perfect.
+- Carnot engine: The best any engine can do between two temperatures. The limit depends on nothing else.
+= ΔQ = ΔU + W :: W is work done by the gas
+= work = area under the P-V curve
+= C_p − C_v = R :: Per mole
+= PV^γ = constant :: Adiabatic
+= efficiency = 1 − T_2/T_1 :: Carnot, in kelvin
+@ An engine works between 600 K and 300 K. Find its greatest possible efficiency. :: 1 − 300/600 = 50%.
+! Always use kelvin here. With Celsius the Carnot formula gives nonsense.
+? A gas takes in 100 J and does 40 J of work. Its internal energy changes by | +60 J | +140 J | −60 J | +40 J :: ΔU = Q − W.
+? In an isothermal expansion of an ideal gas | internal energy is constant | no heat enters | no work is done | temperature falls :: Temperature fixed means U fixed.
+? A gas expands suddenly and adiabatically. Its temperature | falls | rises | stays the same | becomes 0 K :: It does work using its own internal energy.
+? A fridge left running with its door open in a closed room | warms the room | cools the room | changes nothing | cools only the floor :: Electrical energy ends up as heat in the room.
+
+# kin | Kinetic theory of gases | 11 | gas
+> Gas pressure is the steady drumming of countless molecules on the walls.
+- Ideal gas: Tiny particles, far apart, that ignore each other except when they collide. Real gases come close at low pressure and high temperature.
+- Temperature is kinetic energy: The average kinetic energy of a molecule depends only on temperature, not on which gas it is.
+- Speed depends on mass: At the same temperature light molecules move faster. That is why the Earth holds little hydrogen in its air.
+- Degrees of freedom: Ways a molecule can hold energy. A single atom has 3. A rigid pair has 5.
+= PV = nRT
+= average KE per molecule = (3/2)kT :: Moving from place to place
+= v_{rms} = √(3RT/M)
+= U = (f/2)nRT,  γ = 1 + 2/f
+@ A gas is heated from 300 K to 1200 K. By what factor does the rms speed change? :: v ∝ √T, and √4 = 2. It doubles.
+! Heating from 20 °C to 40 °C does not double the energy. In kelvin that is only 293 to 313.
+? At the same temperature the rms speed of hydrogen (M = 2) compared with oxygen (M = 32) is | 4 times | 16 times | equal | one quarter :: √(32/2).
+? Volume of a gas is halved at constant temperature. Its pressure | doubles | halves | is unchanged | becomes 4 times :: PV is constant.
+? γ for a monatomic gas | 5/3 | 7/5 | 4/3 | 3/2 :: f = 3, so 1 + 2/3.
+? Average kinetic energy of a gas molecule is zero at | 0 K | 0 °C | −100 °C | 273 K :: In this classical picture.
+
+# shm | Oscillations | 11 | shm
+> Pull something from balance, and if the pull back grows with the distance, it swings in a sine wave.
+- The condition: The restoring force is proportional to the displacement and points back to the centre.
+- Where things are largest: Speed is greatest at the centre. Acceleration and force are greatest at the ends.
+- Energy: It passes back and forth between kinetic and potential. The total depends on amplitude squared.
+- Pendulum: For small swings the period depends only on length and g, not on the mass or the size of the swing.
+- Resonance: Push at the natural frequency and the swing builds up. That is how you push a child on a swing.
+= x = A sin(ωt + φ)
+= a = −ω²x
+= v = ω√(A² − x²)
+= T = 2π√(m/k) :: Spring
+= T = 2π√(L/g) :: Pendulum
+= E = ½kA²
+@ A pendulum has a period of 2 s. Its length is made 4 times longer. Find the new period. :: T ∝ √L, so 4 s.
+! A heavier bob does not swing slower. Mass cancels out.
+? In simple harmonic motion the speed is greatest at | the centre | the ends | halfway | nowhere, it is constant :: All the energy is kinetic there.
+? The mass on a spring is made 4 times larger. The period becomes | 2 times | 4 times | half | the same :: √4.
+? A pendulum clock is taken to the Moon. It runs | slow | fast | at the same rate | backwards :: Smaller g, longer period.
+? Amplitude is doubled. Total energy becomes | 4 times | 2 times | the same | 8 times :: ½kA².
+
+# wave | Waves and sound | 9 11 | waves
+> A wave carries energy, not matter. The water goes up and down while the wave goes across.
+- Two kinds: In transverse waves the movement is across the direction of travel. In longitudinal waves, such as sound, it is along it.
+- Pitch, loudness, quality: Pitch comes from frequency, loudness from amplitude, quality from the mix of frequencies.
+- Sound needs a medium: It travels fastest in solids, slowest in gases, and not at all in a vacuum.
+- Adding waves: When two waves meet their displacements add. Two similar frequencies give beats.
+- Standing waves: A wave meeting its own reflection seems to stand still. Strings and air columns only allow the patterns that fit.
+- Echo and ultrasound: Distance is speed times time, divided by 2, because the sound goes there and back.
+= v = fλ
+= beats per second = f_1 − f_2
+= string, both ends fixed: f = nv/2L
+= pipe open at both ends: nv/2L,  closed at one end: nv/4L for odd n
+= v = √(T/μ) :: On a string
+@ An echo returns after 2 s. Sound travels at 340 m/s. How far away is the cliff? :: 340 × 2/2 = 340 m.
+! Frequency is set by the source. When a wave enters a new material its speed and wavelength change, but its frequency does not.
+? A wave has frequency 50 Hz and wavelength 4 m. Its speed is | 200 m/s | 12.5 m/s | 54 m/s | 0.08 m/s :: f × λ.
+? Two tuning forks of 256 Hz and 260 Hz sound together. Beats per second | 4 | 258 | 516 | 2 :: The difference.
+? A pipe closed at one end produces | only odd harmonics | only even harmonics | all harmonics | no harmonics :: A node at one end, an antinode at the other.
+? An ambulance comes towards you. Its siren sounds | higher in pitch | lower in pitch | unchanged | louder only :: The waves are squeezed together. This is the Doppler effect.
+
+# elec | Electric charge, field and potential | 12 | field
+> A charge changes the space around it. Another charge feels that space, not the distant charge directly.
+- Charge: It comes in two kinds, is conserved, and comes in whole multiples of e.
+- Field: Force on each unit of positive charge. Lines start on positive, end on negative, and never cross.
+- Gauss's law: The total field coming out of a closed surface depends only on the charge inside. Choose a surface that matches the symmetry.
+- Potential: Energy per unit charge, a kind of electrical height. Positive charge rolls from high to low.
+- Conductors: Inside a conductor at rest the field is zero, and all the extra charge sits on the surface.
+- Capacitor: Two plates that store charge. An insulator between them raises the capacity.
+= F = kq_1q_2/r²,  k = 9 × 10⁹
+= E = kq/r²,  V = kq/r
+= flux = q/ε_0
+= C = Q/V = ε_0KA/d
+= energy = ½CV²
+= series: 1/C = 1/C_1 + 1/C_2,  parallel: C = C_1 + C_2
+@ Capacitors of 3 μF and 6 μF are in series. Find the total. :: 1/C = 1/3 + 1/6 = 1/2, so 2 μF.
+! Capacitors combine the opposite way to resistors. In series the total gets smaller.
+? Distance between two charges is halved. The force becomes | 4 times | 2 times | half | one quarter :: Inverse square.
+? Electric field inside a charged hollow conductor | zero | the same as at the surface | infinite | greatest at the centre :: Charge stays on the surface.
+? A charged capacitor is disconnected from the battery, then its plates are pulled apart. The voltage | rises | falls | stays the same | becomes zero :: Q fixed, C falls, so V = Q/C rises.
+? Work to move 2 C through a potential difference of 5 V | 10 J | 2.5 J | 7 J | 0.4 J :: W = qV.
+
+# cur | Current electricity | 10 12 | circuit
+> Voltage pushes, resistance holds back, and current is what gets through.
+- Current: Charge passing each second. Electrons drift slowly, but the push reaches everywhere almost at once, so the bulb lights immediately.
+- Ohm's law: For many conductors at constant temperature, current is proportional to voltage.
+- Resistance: Longer wires resist more, thicker ones less. Resistivity belongs to the material.
+- Series and parallel: In series the current is shared by all. In parallel the voltage is. Homes are wired in parallel so each appliance gets the full voltage.
+- Kirchhoff's rules: Current into a junction equals current out. Around any loop, the voltages add to zero.
+- Real cells: A cell has some resistance inside, so its terminal voltage drops when it supplies current.
+= V = IR
+= R = ρL/A
+= series: R = R_1 + R_2,  parallel: 1/R = 1/R_1 + 1/R_2
+= P = VI = I²R = V²/R
+= V = E − Ir :: Terminal voltage
+= P/Q = R/S :: Balanced Wheatstone bridge
+@ A wire of resistance R is stretched to twice its length. Find the new resistance. :: Length doubles and area halves, because the volume is fixed. So 4R.
+! Current is not used up by a bulb. The same current comes out. What the bulb takes is energy.
+? Resistors of 6 Ω and 3 Ω in parallel give | 2 Ω | 9 Ω | 4.5 Ω | 18 Ω :: (6 × 3)/(6 + 3).
+? A 100 W, 220 V bulb has a resistance of | 484 Ω | 2.2 Ω | 220 Ω | 45 Ω :: 220²/100.
+? A 2 kW heater runs for 3 hours. Units of electricity used | 6 | 1.5 | 5 | 6000 :: 2 kW × 3 h = 6 kWh.
+? A cell of emf 1.5 V and internal resistance 0.5 Ω gives 1 A. Its terminal voltage is | 1 V | 1.5 V | 2 V | 0.5 V :: 1.5 − 0.5.
+
+# mag | Magnetism | 10 12 | charge
+> Moving charge makes a magnetic field, and a magnetic field pushes on moving charge.
+- Field of a current: Circles around a straight wire. Grip the wire with your right hand, thumb along the current, and your fingers curl the way the field goes.
+- Solenoid: A coil behaves like a bar magnet with a nearly uniform field inside.
+- Force on a charge: Always at right angles to its motion. So it bends the path but never changes the speed.
+- Force on a wire: This turns a motor. Fleming's left hand gives the direction.
+- No single poles: Cut a magnet and each piece has both poles.
+- Materials: Diamagnetic are weakly pushed out, paramagnetic weakly drawn in, ferromagnetic strongly drawn in and can stay magnetised.
+= B = μ_0I/2πr :: Straight wire
+= B = μ_0nI :: Inside a solenoid
+= F = qvB sin θ,  F = BIL sin θ
+= r = mv/qB :: Radius of the circular path
+= F/L = μ_0I_1I_2/2πd :: Two parallel wires
+@ A proton circles in a magnetic field. Its speed is doubled. What happens to the radius and the time for one circle? :: r = mv/qB doubles. T = 2πm/qB does not depend on speed, so it stays the same.
+! A magnetic field does no work on a moving charge. It can change direction, never kinetic energy.
+? A charge moves parallel to a magnetic field. The force is | zero | greatest | qvB | against the motion :: sin 0 = 0.
+? Two parallel wires carry currents in the same direction. They | attract | repel | do nothing | rotate :: Each lies in the other's field.
+? Distance from a long straight wire is doubled. The field becomes | half | one quarter | double | the same :: B ∝ 1/r.
+? Which is ferromagnetic? | Nickel | Copper | Aluminium | Water :: Iron, cobalt and nickel are the usual three.
+
+# emi | Induction and alternating current | 12 | induction
+> Change the magnetic field through a coil and the coil makes a voltage to fight the change.
+- Faraday's law: Voltage appears only while the flux is changing. Faster change, larger voltage.
+- Lenz's law: The induced current opposes the change that made it. Otherwise you would get energy for nothing.
+- Self-induction: A coil resists changes in its own current, the way mass resists changes in motion.
+- AC: The current swings back and forth. The rms value is the steady current that would heat equally.
+- Reactance: An inductor blocks high frequencies and a capacitor blocks low ones. At resonance they cancel.
+- Transformer: A changing current in one coil makes a voltage in another. High voltage means low current, so less energy is wasted in long cables.
+= emf = −N ΔΦ/Δt,  Φ = BA cos θ
+= emf = BLv :: A rod cutting across a field
+= V_{rms} = V_0/√2
+= X_L = ωL,  X_C = 1/ωC
+= Z = √(R² + (X_L − X_C)²)
+= ω_0 = 1/√(LC) :: Resonance
+= V_s/V_p = N_s/N_p
+@ A transformer has 100 turns on the first coil and 2000 on the second. Input is 220 V. Find the output. :: 220 × 20 = 4400 V. In an ideal one the current falls by the same factor.
+! A transformer does not work on steady DC. No change in flux, no output.
+? A magnet rests still inside a coil. The induced voltage is | zero | greatest | steady and small | alternating :: Nothing is changing.
+? Peak voltage of a 220 V rms supply is about | 311 V | 220 V | 156 V | 440 V :: 220 × √2.
+? At resonance in a series LCR circuit | current is greatest | impedance is greatest | current is zero | resistance is zero :: Z = R, its smallest.
+? Long-distance power lines use high voltage to | reduce heating in the wires | increase current | travel faster | avoid transformers :: Loss is I²R.
+
+# emw | Electromagnetic waves | 12 | spectrum
+> Light is an electric field and a magnetic field, each making the other, racing through empty space.
+- Maxwell's missing piece: A changing electric field makes a magnetic field, just as a current does. He called it displacement current.
+- What they share: All travel at c in a vacuum. E, B and the direction of travel are at right angles to one another.
+- The spectrum: From longest wavelength to shortest: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.
+- Uses: Microwaves for radar and cooking, infrared for remotes and heat, ultraviolet for killing germs, X-rays for bones, gamma rays for treating cancer.
+= c = 1/√(μ_0ε_0) = 3 × 10⁸ m/s
+= c = fλ
+= E_0/B_0 = c
+@ An FM station broadcasts at 100 MHz. Find the wavelength. :: 3 × 10⁸ ÷ 10⁸ = 3 m.
+! Radio waves are light, not sound. Your radio turns them into sound.
+? Which has the shortest wavelength? | Gamma rays | X-rays | Radio waves | Infrared :: And the highest frequency.
+? Electromagnetic waves are made by | accelerating charges | charges at rest | steady currents | neutral atoms at rest :: Steady motion does not radiate.
+? Which do not need a medium? | X-rays | Sound waves | Water waves | Waves on a string :: They are electromagnetic.
+? If E_0 = 300 V/m, then B_0 is | 10⁻⁶ T | 300 T | 9 × 10¹⁰ T | 10⁻⁸ T :: E/c.
+
+# ray | Light: mirrors, lenses and the eye | 10 12 | lens
+> Light bends when it changes speed. A lens is a shape that bends every ray to the same point.
+- Reflection: The angle in equals the angle out. A concave mirror gathers light, a convex mirror spreads it and shows a wide view.
+- Refraction: Entering glass, light slows and bends towards the normal. Leaving, it bends away.
+- Total internal reflection: Going from dense to light at a steep enough angle, no light gets out. This carries data through optical fibres.
+- Real and virtual: A real image can be caught on a screen. A virtual one can only be seen by looking in.
+- The eye: The lens changes shape to focus. Short sight needs a concave lens, long sight a convex one.
+- Colour: Blue light scatters more than red, so the sky is blue and sunsets are red. A prism separates colours because each bends by a different amount.
+= n_1 sin θ_1 = n_2 sin θ_2 :: Snell's law
+= 1/v + 1/u = 1/f,  m = −v/u :: Mirror
+= 1/v − 1/u = 1/f,  m = v/u :: Lens
+= sin C = 1/n :: Critical angle
+= P = 1/f, in metres :: Power in dioptres
+= 1/f = (n − 1)(1/R_1 − 1/R_2)
+@ An object is 30 cm from a convex lens of focal length 20 cm. Where is the image? :: u = −30. 1/v = 1/20 − 1/30 = 1/60. v = +60 cm: real, upside down and twice as large.
+! Put the signs in with care. Distances against the incoming light are negative, so u is negative for a real object.
+? Power of a lens of focal length −50 cm | −2 D | −0.02 D | 2 D | −50 D :: 1/(−0.5).
+? Short sight is corrected by | a concave lens | a convex lens | a cylindrical lens | a plane glass :: It moves the image back onto the retina.
+? Critical angle for a medium with n = 2 | 30° | 45° | 60° | 90° :: sin C = 1/2.
+? An object is at the centre of curvature of a concave mirror. The image is | real, inverted, same size | virtual, upright, larger | real, inverted, smaller | at infinity :: It forms at the same place.
+
+# wopt | Wave optics | 12 | slits
+> Add light to light and you can get darkness. Only a wave can do that.
+- Huygens' idea: Every point on a wavefront sends out its own little wave. Their outer edge is the next wavefront.
+- Interference: Where crests meet crests it is bright. Where crest meets trough it is dark.
+- Coherent sources: A steady pattern needs two sources with a fixed phase relation. Young split one source into two.
+- Diffraction: Light spreads after a narrow gap. The narrower the gap, the wider the spread.
+- Polarisation: Light can be made to vibrate in one plane only. This proves it is transverse.
+= bright: path difference = nλ
+= dark: path difference = (n + ½)λ
+= β = λD/d :: Fringe width
+= I = I_0 cos²θ :: Malus's law
+= tan i_B = n :: Brewster's angle
+@ In Young's experiment the slits are 1 mm apart, the screen is 1 m away and λ = 600 nm. Find the fringe width. :: 600 × 10⁻⁹ × 1/10⁻³ = 0.6 mm.
+! Energy is not destroyed at the dark fringes. It is moved to the bright ones.
+? The whole double-slit setup is placed in water. The fringes | get closer | get wider | disappear | do not change :: The wavelength is shorter in water.
+? Slit separation is doubled. Fringe width becomes | half | double | 4 times | the same :: β ∝ 1/d.
+? Sound cannot be polarised because it is | longitudinal | slow | invisible | a wave of low frequency :: Its vibration has no sideways direction to choose.
+? Unpolarised light of intensity I passes through one polariser. What comes out is | I/2 | I | I/4 | 0 :: The average of cos²θ is ½.
+
+# dual | Dual nature of matter and light | 12 | photo
+> Light arrives in packets. And matter, looked at closely enough, behaves as a wave.
+- Photoelectric effect: Light knocks electrons out of a metal, but only above a certain frequency, however bright it is.
+- Einstein's answer: One photon gives all its energy to one electron. Part pays the exit fee, the work function. The rest is kinetic energy.
+- Brightness and colour: Brighter light gives more electrons. Higher frequency gives faster ones.
+- Matter waves: Every moving thing has a wavelength. For a cricket ball it is far too small to notice. For an electron it matters.
+= E = hf = hc/λ
+= KE_{max} = hf − φ = eV_0 :: V₀ is the stopping potential
+= λ = h/p = h/mv :: de Broglie
+= λ = 1.227/√V nm :: Electron accelerated through V volts
+= hc ≈ 1240 eV nm
+@ Light of 310 nm falls on a metal with work function 2.5 eV. Find the greatest kinetic energy. :: 1240/310 = 4 eV. 4 − 2.5 = 1.5 eV.
+! Doubling the brightness does not make the electrons faster. It only makes more of them.
+? Light just below the threshold frequency is made 10 times brighter. Electrons emitted | none | 10 times as many | faster ones | half as many :: Each photon still has too little energy.
+? The stopping potential depends on | frequency of light | intensity of light | area of the metal | distance to the lamp :: eV₀ = hf − φ.
+? Momentum of a particle is doubled. Its de Broglie wavelength | halves | doubles | stays the same | becomes 4 times :: λ = h/p.
+? Which shows the wave nature of electrons? | Electron diffraction | Photoelectric effect | Free fall | Static charge :: Davisson and Germer saw it.
+
+# nuc | Atoms and nuclei | 12 | levels
+> Almost all of an atom is empty. Its mass sits in a nucleus, and a little of that mass can become a great deal of energy.
+- Rutherford: Most alpha particles went straight through gold foil and a few bounced back. So the positive charge is packed into a tiny centre.
+- Bohr's levels: In hydrogen the electron may have only certain energies. Jumping down gives out a photon equal to the gap.
+- Binding energy: A nucleus weighs less than its parts. The missing mass is the energy that holds it together.
+- Fission and fusion: Iron is near the peak of binding energy per nucleon. Splitting heavy nuclei or joining light ones moves towards the peak and releases energy.
+- Decay: Alpha is a helium nucleus, beta an electron or positron, gamma a photon. Each nucleus decays at random, but half of any sample goes in one half-life.
+= E_n = −13.6/n² eV :: Hydrogen
+= r_n = 0.529 n² Å
+= 1/λ = R(1/n_1² − 1/n_2²)
+= E = Δm c²,  1 u = 931.5 MeV
+= N = N_0(½)^{t/T}
+= R = R_0A^{1/3} :: Size of a nucleus
+@ A sample has a half-life of 5 days. How much is left after 20 days? :: Four half-lives: (½)⁴ = 1/16.
+! After two half-lives a quarter remains, not zero.
+? Energy needed to ionise hydrogen from its ground state | 13.6 eV | 3.4 eV | 10.2 eV | 1.51 eV :: From −13.6 eV to 0.
+? Photon emitted when hydrogen falls from n = 2 to n = 1 | 10.2 eV | 13.6 eV | 3.4 eV | 1.9 eV :: 13.6 − 3.4.
+? The Sun's energy comes from | fusion | fission | burning | radioactive decay :: Hydrogen becomes helium.
+? All nuclei have nearly the same | density | radius | mass | charge :: R³ ∝ A, so mass over volume is constant.
+
+# semi | Semiconductors | 12 | diode
+> A semiconductor is a nearly empty road. Add one impurity in a million and traffic flows.
+- Bands: In metals electrons move freely. In insulators a wide energy gap stops them. Semiconductors have a small gap.
+- Heating: More electrons cross the gap, so resistance falls. Metals do the opposite.
+- Doping: Adding atoms with 5 outer electrons gives n-type, with spare electrons. Adding atoms with 3 gives p-type, with spare holes.
+- p-n junction: At the join, electrons and holes cancel and leave a barrier. Current flows easily only one way.
+- Uses: A diode turns AC into DC. An LED turns current into light. A solar cell turns light into current.
+= n_e n_h = n_i² :: At a given temperature
+= silicon barrier about 0.7 V, germanium about 0.3 V
+= half-wave output: f,  full-wave output: 2f :: For input frequency f
+@ A silicon diode and a 100 Ω resistor are in series with a 5 V cell, forward biased. Find the current. :: (5 − 0.7)/100 = 43 mA.
+! n-type material is not negatively charged. Each extra electron came with an extra proton.
+? Silicon doped with phosphorus becomes | n-type | p-type | an insulator | a metal :: Phosphorus has 5 outer electrons.
+? In reverse bias the depletion layer | widens | narrows | disappears | does not change :: The barrier grows.
+? Heating a pure semiconductor makes its resistance | fall | rise | stay the same | become infinite :: More carriers are freed.
+? Input to a full-wave rectifier is 50 Hz. The output ripple is | 100 Hz | 50 Hz | 25 Hz | 0 Hz :: Both halves are used.

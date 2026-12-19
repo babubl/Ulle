@@ -1,0 +1,23 @@
+import {T,stage3d} from '../kit3d.js';
+export const EL='Hydrogen,H,0 1|Helium,He,1 2|Lithium,Li,3 4|Beryllium,Be,5|Boron,B,5 6|Carbon,C,6 7|Nitrogen,N,7 8|Oxygen,O,8 9 10|Fluorine,F,10|Neon,Ne,10 11 12|Sodium,Na,12|Magnesium,Mg,12 13 14|Aluminium,Al,14|Silicon,Si,14 15 16|Phosphorus,P,16|Sulfur,S,16 17 18 20|Chlorine,Cl,18 20|Argon,Ar,18 20 22|Potassium,K,20 22|Calcium,Ca,20 22 23 24 26'.split('|').map(s=>{const[n,y,k]=s.split(',');return{n,y,k:k.split(' ').map(Number)}});
+export const shells=e=>{const o=[];for(const c of[2,8,8,2]){if(e<=0)break;o.push(Math.min(c,e));e-=c}return o};
+const sup=c=>c===0?'':(Math.abs(c)>1?Math.abs(c):'')+(c>0?'+':'−');
+export function mount(el,ctl,api){
+ const N={p:3,n:4,e:3},MAX={p:20,n:28,e:20},st=stage3d(el,{fov:32,pos:[0,3.4,8.6]});st.ctl.minDistance=4;st.ctl.maxDistance=26;
+ const root=new T.Group();st.scene.add(root);const ball=new T.SphereGeometry(1,24,16),M=(c,r=.35,e=0)=>new T.MeshStandardMaterial({color:c,roughness:r,emissive:c,emissiveIntensity:e}),mp=M('#ff4f5e'),mn=M('#aab2c4'),me=M('#4fd1ff',.3,.7),ring=new T.MeshBasicMaterial({color:'#ff7ab0',transparent:true,opacity:.6});
+ const nuc=new T.Group(),sh=new T.Group();root.add(nuc,sh);let orbit=[],pulse=0;
+ const tag=document.createElement('div');tag.className='tag';el.append(tag);
+ ctl.innerHTML=`<output id="ar"></output><div class="step3">${[['p','Protons','#ff4f5e'],['n','Neutrons','#aab2c4'],['e','Electrons','#4fd1ff']].map(([k,l,c])=>`<div style="--k:${c}"><span><i></i>${l}</span><button data-k="${k}" data-d="-1" aria-label="Remove one of the ${l.toLowerCase()}">−</button><b id="a${k}"></b><button data-k="${k}" data-d="1" aria-label="Add one to the ${l.toLowerCase()}">+</button></div>`).join('')}</div><div class="row">${[1,2,6,8,11,17,20].map(z=>`<button data-z="${z}">${EL[z-1].n}</button>`).join('')}</div>`;
+ function build(){
+  nuc.clear();const n=N.p+N.n,s=.2,pick=new Set([...Array(n).keys()].sort((a,b)=>(a*.7321+.1)%1*1e3%1-(b*.7321+.1)%1*1e3%1).slice(0,N.p));for(let i=0;i<n;i++){const t=i*.5698403*6.28319,z=1-2*((i*.7548777+.5)%1),q=Math.sqrt(1-z*z),R=n===1?0:s*.98*Math.cbrt(i+.6),isP=pick.has(i);const m=new T.Mesh(ball,isP?mp:mn);m.scale.setScalar(s);m.position.set(Math.cos(t)*q*R,z*R,Math.sin(t)*q*R);nuc.add(m)}
+  sh.children.forEach(g=>g.children[0].geometry.dispose());sh.clear();orbit=[];shells(N.e).forEach((c,i)=>{const R=1.25+i*.72,g=new T.Group();g.rotation.set(.18*(i%2?-1:1)*(i+.5),0,.16*(i%2?1:-1)*(i+.6));const r=new T.Mesh(new T.TorusGeometry(R,.011,6,120),ring);r.rotation.x=Math.PI/2;g.add(r);const b=[];for(let k=0;k<c;k++){const m=new T.Mesh(ball,me);m.scale.setScalar(.1);g.add(m);b.push([m,k/c*6.2832])}orbit.push({b,R,w:.9/(i+1)});sh.add(g)});pulse=1;far();read()}
+ function read(){for(const k in N)ctl.querySelector('#a'+k).textContent=N[k];const E=EL[N.p-1],c=N.p-N.e,S=shells(N.e),o=S.at(-1)||0,full=(S.length===1&&o===2)||o===8&&S.length>1,ok=E.k.includes(N.n),A=N.p+N.n,val=full?0:o<=4?o:8-o;
+  tag.innerHTML=`<b>${E.y}<sup>${sup(c)}</sup></b><span>${E.n}-${A}</span>`;
+  ctl.querySelector('#ar').innerHTML=[['Charge',c?sup(c):'Neutral'],['Electrons by shell',S.join(', ')||'None'],['Nucleus',ok?'Stable':'Unstable'],c?['Outer shell',full?'Full':S.length?'Not full':'Empty']:['Valency',val]].map(([i,b])=>`<span><i>${i}</i><b>${b}</b></span>`).join('');
+  if(!started)return;if(N.p===6&&N.n===6&&N.e===6)api.done(0);if(N.p===6&&N.n===8)api.done(1);if(N.p===11&&N.e===10)api.done(2);if((N.p===10||N.p===18)&&N.e===N.p)api.done(3)}
+ let fit=1,zoom=0;const far=()=>zoom=Math.max(6,(orbit.at(-1)?.R||1.2)*1.1/(.287*Math.min(1.05,fit))+.6);st.ctl.addEventListener('start',()=>zoom=0);let started=false;const add=(k,d)=>{started=true;N[k]=Math.max(k==='p'?1:0,Math.min(MAX[k],N[k]+d));build()};
+ ctl.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.k)add(b.dataset.k,+b.dataset.d);else{started=b.dataset.z!=='6';const z=+b.dataset.z;Object.assign(N,{p:z,e:z,n:EL[z-1].k[z===1||z===2?z-1&&1:0]});if(z===1)N.n=0;build();started=true}};
+ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ st.onsize=(w,h)=>{const top=api.top();st.cam.setViewOffset(w,h,0,-top/2,w,h);fit=w/h;far()};
+ st.frame((dt,t)=>{if(!calm)nuc.rotation.y+=dt*.25;pulse=Math.max(0,pulse-dt*3);nuc.scale.setScalar(1+pulse*.1);if(zoom){const l=st.cam.position.length();st.cam.position.setLength(l+(zoom-l)*Math.min(1,dt*4));if(Math.abs(zoom-l)<.01)zoom=0}for(const o of orbit)for(const[m,a]of o.b){const q=a+(calm?0:t*o.w);m.position.set(Math.cos(q)*o.R,0,Math.sin(q)*o.R)}});
+ build();started=true;st.start();return{stop(){st.stop();tag.remove()},set:(p,n,e)=>{Object.assign(N,{p,n,e});build()}}}

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ulle</title>
+<meta name="claude:search" content="Ulle is an open site of interactive 3D models for anyone curious. Visitors turn and take apart the human body, a beating heart, the solar system, the inside of the Earth, a living cell and a running car engine on a black background, tapping parts to read what they do. It also has playable maths and science ideas, explained topics, practice questions and formula sheets.">
+<meta name="description" content="Interactive 3D models of the body, space, the Earth, a cell and an engine, for anyone curious.">
+<meta name="theme-color" content="#0b0c0f">
+<link rel="manifest" href="app.webmanifest"><link rel="icon" href="icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400..700&display=swap">
+<style>
+/* Near-black stages hold the working models; white pages hold the words. Each subject owns one flat colour. */
+:root{color-scheme:light;--ink:#0b0c0f;--soft:#5a5f6b;--line:#dfe1e6;--M:#2b50ff;--P:#ffc21a;--C:#ff5c97;--B:#23b26d;--E:#8a8f9c}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:60px}html,body{height:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 "Anek Latin","Anek Tamil",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}h1,h2,h3{line-height:1.05;font-weight:650;letter-spacing:-.01em;text-wrap:balance}
+a{color:inherit}button,input,select{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid #2b50ff;outline-offset:2px}.stage :focus-visible,.ctl :focus-visible{outline-color:#fff}
+[hidden]{display:none!important}.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(16px,4vw)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#bar{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff;display:flex;align-items:center;gap:6px 22px;height:54px;padding-inline:max(16px,4vw)}
+#bar a{text-decoration:none;display:flex;align-items:center;min-height:44px}#brand{font-size:23px;font-weight:700;letter-spacing:-.02em;gap:9px}
+#brand svg{width:26px;height:26px}#bar nav a{white-space:nowrap}#bar nav a[aria-current]{text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}#worlds{display:none!important}.full #worlds{display:flex!important;overflow-x:auto;scrollbar-width:none;margin-left:auto}.full #bar nav:not(#worlds){display:none}.full #brand span{display:none}#brand i{font:500 .72em "Noto Sans Tamil","Tamil Sangam MN","Nirmala UI",sans-serif;opacity:.7;margin-left:3px}@media(max-width:759px){#bar nav:not(#worlds){display:none}#worlds{gap:9px;font-size:14px}#bar{padding-inline:12px;gap:12px}}#bar nav{margin-left:auto;display:flex;gap:20px;font-size:16px}
+.les #brand span{display:none}#crumb{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+</style>
+<header id="bar"><a id="brand" href="#home" aria-label="Ulle home"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 13V0a13 13 0 0 1 13 13z" fill="#2b50ff"/><path d="M13 13h13a13 13 0 0 1-13 13z" fill="#ffc21a"/><path d="M13 13v13A13 13 0 0 1 0 13z" fill="#ff5c97"/><path d="M13 13H0A13 13 0 0 1 13 0z" fill="#23b26d"/></svg><span>Ulle <i lang="ta">உள்ளே</i></span></a><span id="crumb" hidden></span><nav aria-label="Main"><a href="#home">Explore</a><a href="#learn">Learn</a><a href="#practice">Practise</a><a href="#formulas">Formulas</a></nav><nav id="worlds" aria-label="3D worlds"><a href="#body">Body</a><a href="#heart">Heart</a><a href="#space">Space</a><a href="#earth">Earth</a><a href="#cell">Cell</a><a href="#engine">Engine</a></nav></header>
+
+<main id="home">
+<style>
+#home{background:#000;color:#fff}#hero{padding:26px 0 18px}#hero h1{font-size:clamp(36px,7vw,52px);max-width:15ch}#hero p{font-size:18px;color:#c9ccd4;max-width:44ch;margin-top:8px}
+#gal{display:grid;grid-template-columns:1fr 1fr;gap:3px}#gal a{position:relative;display:block;height:clamp(230px,36vh,400px);overflow:hidden;text-decoration:none;background:#000}#gal a:first-child{grid-column:1/-1;height:clamp(330px,56vh,560px)}#gal a:last-child{grid-column:1/-1}#gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}#gal a:hover img{transform:scale(1.04)}#gal a::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#000d)}#gal div{position:absolute;left:16px;right:12px;bottom:13px;z-index:1}#gal strong{display:block;font-size:clamp(22px,3vw,32px);line-height:1.05;font-weight:650}#gal span{display:block;font-size:15px;line-height:1.25;color:#d3d6dd;margin-top:4px}
+@media(min-width:900px){#gal{grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;height:min(96vh,940px)}#gal a,#gal a:first-child,#gal a:last-child{height:auto;min-height:0;grid-column:auto}}
+.dk{padding-block:44px 18px}.dk h2{font-size:clamp(28px,4.6vw,40px)}.dk p{color:#c9ccd4;margin-top:6px;max-width:56ch}
+#tiles{display:grid;grid-template-columns:1fr 1fr}#tiles a{position:relative;display:block;height:clamp(195px,30vh,300px);text-decoration:none;overflow:hidden;color:var(--t,#fff)}#tiles canvas,#tiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}#tiles b{position:absolute;left:16px;top:11px;font-size:16px;font-weight:500}#tiles strong{position:absolute;left:16px;right:10px;bottom:11px;font-size:clamp(20px,2.6vw,28px);line-height:1.05;font-weight:650;z-index:1}#tiles em{position:absolute;right:12px;top:11px;font-style:normal;font-size:14px}#tiles a:last-child::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#000c 70%)}@media(min-width:1000px){#tiles{grid-template-columns:repeat(4,1fr)}}
+.ideas{background:#fff;color:var(--ink)}
+</style>
+<section id="hero"><div class="wrap"><h1>Pick it up and look inside</h1><p>3D models of real things. Turn them, take them apart and find out how they work. Free, for anyone curious.</p></div></section>
+<section id="gal" aria-label="3D worlds">
+<a href="#body"><img src="img/g-body.webp" alt=""><div><strong>Human body</strong><span>Twelve systems, from bones to nerves</span></div></a>
+<a href="#heart"><img src="img/g-heart.webp" alt=""><div><strong>Beating heart</strong><span>Cut it open and follow the blood</span></div></a>
+<a href="#space"><img src="img/g-space.webp" alt=""><div><strong>Solar system</strong><span>The planets, and their true sizes</span></div></a>
+<a href="#earth"><img src="img/g-earth.webp" alt=""><div><strong>Inside the Earth</strong><span>Down to the core, up to the edge of space</span></div></a>
+<a href="#cell"><img src="img/g-cell.webp" alt=""><div><strong>Living cell</strong><span>The tiny factory you are made of</span></div></a>
+<a href="#engine"><img src="img/g-engine.webp" alt=""><div><strong>Car engine</strong><span>Running, with the metal made of glass</span></div></a></section>
+<section class="dk wrap"><h2>Ideas you can play with</h2><p>Change something and see what happens.</p></section>
+<div id="tiles"><a href="#circle" style="background:var(--M)"><canvas data-k="circle"></canvas><b>Maths</b><em></em><strong>Sine and cosine</strong></a><a href="#projectile" style="background:var(--P);--t:#0b0c0f"><canvas data-k="projectile"></canvas><b>Physics</b><em></em><strong>Throwing a ball</strong></a><a href="#atom" style="background:var(--C);--t:#0b0c0f"><canvas data-k="atom"></canvas><b>Chemistry</b><em></em><strong>Build an atom</strong></a><a href="#digestion" style="background:#0c3f29"><img src="img/digest.webp" alt=""><b>Biology</b><em></em><strong>Digestion</strong></a></div>
+<section class="ideas"><div class="wrap pg"><h2>Understand the ideas</h2><p class="sub" id="facts"></p><div class="choices" id="subs"></div></div></section>
+<style>
+footer{background:var(--ink);color:#c9ccd4;padding:32px 0 40px;font-size:15px}footer .wrap{display:grid;gap:10px}footer p{max-width:80ch}
+</style>
+<footer><div class="wrap"><p>Your progress is saved only on this device. There is no account and nothing is sent to us.</p><p>3D body: Z-Anatomy (CC BY-SA 4.0), BodyParts3D, © The Database Center for Life Science, and others. Planet images: Solar System Scope (CC BY 4.0). Full credits are under Sources in each 3D world. For learning only, not medical advice.</p><p>Chapter names follow NCERT textbooks. This site is independent and is not affiliated with NCERT or CBSE.</p></div></footer>
+</main>
+
+<main id="lesson" hidden>
+<style>
+#lesson{--k:var(--M);--kt:#fff}#play{background:var(--ink);color:#fff;display:flex;flex-direction:column;height:calc(100dvh - 54px);min-height:500px}
+.stage{position:relative;flex:1;overflow:hidden;min-height:190px}.stage canvas{display:block;width:100%;height:100%}
+#try{flex:none;min-height:66px;display:flex;gap:10px;align-items:flex-start;padding:10px 16px;background:var(--k);color:var(--kt);font-size:17px;line-height:1.28;font-weight:550;}
+#try small{flex:none;font-size:14px;font-weight:500;padding-top:2px}#try div{flex:1}#try button{pointer-events:auto;flex:none;min-height:44px;margin:-10px -8px -10px 0;padding:0 8px;background:none;border:0;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.ctl{padding:10px 16px calc(12px + env(safe-area-inset-bottom));display:grid;gap:8px;background:#15171d}
+.ctl output{display:flex;justify-content:space-between;gap:10px}.ctl output span{display:grid;line-height:1.15}.ctl i{font-style:normal;font-size:13px;color:#a8adba}.ctl output b{font-size:19px;font-weight:600;color:var(--k,#fff);font-variant-numeric:tabular-nums}#lesson .ctl output span{--k:#fff}.ctl output small{font-size:14px;font-weight:500}
+.sl{display:flex;align-items:center;gap:10px;font-size:15px}.sl input{flex:1;width:60px;height:40px;accent-color:#fff}.two{display:grid;gap:0 20px}.two .sl b{width:54px}
+.row{display:flex;gap:5px;overflow-x:auto;scrollbar-width:none}.row button{flex:1 0 auto;min-height:44px;padding:0 10px;border-radius:22px;border:0;background:#2a2d36;font-weight:550;white-space:nowrap;font-size:16px}.row button[aria-pressed=true]{background:#fff;color:#0b0c0f}.row button:disabled{opacity:.4}.row .big{flex-grow:1.6;background:var(--k);color:var(--kt);padding-inline:20px;font-weight:650}
+.step3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.step3>div{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;background:#2a2d36;border-radius:14px;text-align:center}.step3 span{grid-column:1/-1;font-size:14px;padding-top:6px}.step3 span i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--k);margin-right:6px}.step3 button{height:44px;border:0;background:none;font-size:25px}.step3 b{font-size:20px;font-variant-numeric:tabular-nums;min-width:22px}
+.tag{position:absolute;left:16px;bottom:8px;line-height:1.05;pointer-events:none}.tag b{display:block;font-size:54px;font-weight:650}.tag sup{font-size:26px}.tag span{font-size:18px;color:#c9ccd4}
+.load{position:absolute;inset:50% 0 auto;text-align:center;padding:0 20px}
+#dc{min-height:172px}#dc h2{font-size:23px;margin-bottom:4px}#dc p{font-size:16px;line-height:1.3;color:#e3e5ea}#dc dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin-top:8px;font-size:15px;line-height:1.3}#dc dt{color:#a8adba}
+#text{padding-block:30px 60px}#text h1{font-size:clamp(32px,5.4vw,46px)}#text>div>p.lead{font-size:20px;line-height:1.4;margin-top:10px;max-width:46ch}#text section{margin-top:36px}#text h2{font-size:26px;margin-bottom:12px}#text section p{max-width:62ch}#text section p+p{margin-top:10px}
+#tries{list-style:none;display:grid;gap:14px}#tries li{display:grid;grid-template-columns:30px 1fr;gap:12px}#tries li::before{content:"";width:26px;height:26px;border:2px solid #9a9fab;border-radius:50%}#tries li.ok::before{content:"✓";background:var(--k);color:var(--kt);border-color:var(--k);display:grid;place-items:center;font-weight:700;font-size:16px}#tries b{font-weight:600}#tries span{display:block;color:var(--soft)}
+#key{display:grid;gap:2px;margin-top:20px;background:var(--k);color:var(--kt);border-radius:16px;padding:14px 18px}#key div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 18px;padding:7px 0;align-items:baseline}#key b{font-size:21px;font-weight:600}#key span{font-size:16px}
+#quiz fieldset{border:0;padding:0;margin:0 0 26px}#quiz legend{font-weight:600;font-size:18px;line-height:1.3;padding:0;margin-bottom:9px}#quiz button.o{display:block;width:100%;text-align:left;min-height:48px;padding:9px 15px;margin-top:7px;border:1.5px solid #b9bdc7;border-radius:12px;background:#fff;line-height:1.25}#quiz .o:hover:not(:disabled){border-color:var(--ink)}#quiz .o:disabled{color:inherit;cursor:default}#quiz .o.y{background:#d9f5e6;border-color:#158a50;font-weight:600}#quiz .o.n{background:#ffe1e1;border-color:#c62f2f}#quiz p{margin-top:9px}
+#score{font-size:20px;font-weight:600;margin-bottom:14px}#nextl{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}#nextl a{background:var(--ink);color:#fff}
+@media(min-width:960px){#try{min-height:54px}#lesson:not([hidden]){display:grid;grid-template-columns:minmax(0,1.45fr) minmax(380px,1fr)}#play{position:sticky;top:54px}#text{padding:34px max(28px,3vw) 80px}.two{grid-template-columns:1fr 1fr}.ctl{padding:14px 24px 18px}#try{padding-inline:24px;font-size:19px}.tag{left:24px}}
+@media(max-width:380px){.row button{padding-inline:10px;font-size:15px}.ctl output b{font-size:17px}}
+</style>
+<div id="play"><div id="try" role="status"><small id="tn"></small><div id="tt"></div><button id="tb" hidden>Next</button></div><div class="stage" id="stage"></div><div class="ctl" id="ctl"></div></div>
+<article id="text"><div class="wrap"><h1 id="lt"></h1><p class="lead" id="ll"></p>
+<section><h2>Try these</h2><ul id="tries"></ul></section><section><h2>The idea</h2><div id="idea"></div><div id="key"></div></section>
+<section><h2>Easy to mix up</h2><p id="mix"></p></section><section><h2>Check yourself</h2><p id="score" role="status" hidden></p><div id="quiz"></div></section>
+<section><h2>In your textbook</h2><p id="book"></p></section><div id="nextl"></div></div></article>
+</main>
+
+<main id="explore" hidden><style>#explore iframe{display:block;width:100%;height:calc(100dvh - 54px);border:0;background:#000}</style></main>
+
+<main id="page" hidden></main>
+<nav id="tabs" aria-label="Sections"><a href="#home">Explore</a><a href="#learn">Learn</a><a href="#practice">Practise</a><a href="#formulas">Formulas</a></nav>
+<style>
+#tabs{position:fixed;inset:auto 0 0;z-index:20;display:flex;background:var(--ink);padding-bottom:env(safe-area-inset-bottom)}#tabs a{flex:1;display:grid;place-items:center;min-height:54px;color:#b9bdc7;text-decoration:none;font-size:16px;font-weight:550}#tabs a[aria-current]{color:#fff;box-shadow:inset 0 3px #fff}.full #tabs,.nofoot #tabs{display:none}@media(min-width:760px){#tabs{display:none}}@media(max-width:759px){#home,#page{padding-bottom:54px}}
+.pg{padding-block:30px 44px}.pg h1{font-size:clamp(32px,5.4vw,46px)}.pg h2{font-size:27px;margin:34px 0 12px}.pg>h2:first-child{margin-top:0}.sub{color:var(--soft);margin-top:8px;max-width:64ch}.small{font-size:15px}
+.btn.dark{background:var(--ink);color:#fff}.btn.line{border:1.5px solid #9a9fab;background:#fff}.btn:disabled{opacity:.4}.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.tabs{display:flex;gap:7px;max-width:640px;margin-top:12px}.tabs button{flex:1 1 auto;white-space:nowrap;min-height:46px;padding:0 8px;border-radius:23px;border:1.5px solid #c9ccd4;background:#fff;font-weight:550}.tabs button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}.tabs.wrapt{flex-wrap:wrap}.tabs.wrapt button{flex:0 1 auto;padding:0 17px}@media(max-width:420px){.tabs:not(.wrapt){gap:4px}.tabs:not(.wrapt) button{font-size:15px;padding:0 4px}}
+#find,.fld input{width:100%;max-width:640px;min-height:48px;border:1.5px solid #9a9fab;border-radius:12px;padding:0 14px;margin-top:16px;font-size:17px;background:#fff}.fld{display:block;margin-top:16px;font-weight:550}.fld input{max-width:210px;margin:0 0 0 8px;font-weight:400}
+#list{display:grid;gap:22px 44px;margin-top:22px}#list ul{border-top:3px solid var(--k,var(--ink))}#list h3{font-size:21px;margin-bottom:8px}ul{list-style:none;margin:0;padding:0}#list li a,.plain li{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:50px;padding:6px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:550;line-height:1.25}#list a:hover .nm,.plain a:hover{text-decoration:underline}#list small{font-weight:400;font-size:15px;color:var(--soft);white-space:nowrap}#list em{font-style:normal;font-size:15px;color:#117a45}.plain{margin-top:10px;max-width:760px}.plain a{flex:1;text-decoration:none;min-height:38px;display:flex;align-items:center}.plain span{font-weight:400;font-size:15px}.tg{background:var(--k);color:var(--kt);border-radius:14px;padding:4px 12px}
+.meter{display:block;flex:none;width:70px;height:8px;border-radius:4px;background:#dfe1e6;overflow:hidden}.meter i{display:block;height:100%;background:var(--k)}.bars{display:grid;gap:12px;margin-top:24px;max-width:640px}.bars div{display:grid;grid-template-columns:110px 1fr 80px;gap:12px;align-items:center}.bars .meter{width:100%;height:18px;border-radius:9px}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:10px;margin-top:18px}.choice{text-align:left;border:0;border-radius:16px;padding:16px 18px;background:#eceef2;display:grid;gap:2px;align-content:start;min-height:96px}.choice b{font-size:21px;font-weight:650;line-height:1.15}.choice.col{background:var(--k);color:var(--kt)}.choice:disabled{color:#6a6f7b;cursor:default}
+.topic header{background:var(--k);color:var(--kt);padding-block:24px 28px}.topic header h1{font-size:clamp(34px,6vw,52px);margin:4px 0 12px}.topic .big{font-size:21px;line-height:1.35;max-width:44ch;font-weight:500}.cols{padding-block:26px 50px}.topic section{margin-bottom:34px}.topic h2{font-size:26px;margin-bottom:12px}.pt{margin-bottom:17px;max-width:64ch}.pt h3{font-size:19px;margin-bottom:3px}.topic section>p{max-width:64ch}.topic section>p+p,.topic section>.btn{margin-top:12px}
+.pt ol{margin:8px 0;padding:0;list-style:none;counter-reset:s}.pt li{counter-increment:s;position:relative;padding:7px 0 7px 40px}.pt li::before{content:counter(s);position:absolute;left:0;top:7px;width:27px;height:27px;border-radius:50%;background:var(--k);color:var(--kt);display:grid;place-items:center;font-size:15px;font-weight:650}.deep{margin-bottom:28px}.deep h3{font-size:21px;margin-bottom:6px}.deep p+p{margin-top:9px}.wk{margin:18px 0 26px;max-width:64ch}.wk h3{font-size:19px;margin-bottom:4px}.wk .btn,.wk p+p,.wk .btn+p{margin-top:10px}.recap{background:var(--k);color:var(--kt);border-radius:18px;padding:20px}.recap p{font-size:19px;line-height:1.4}
+.jump{display:flex;gap:8px;overflow-x:auto;margin-top:18px;scrollbar-width:none}.jump button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid currentColor;background:none;font-weight:600}.lv{display:inline-block;background:var(--ink);color:#fff;border-radius:12px;padding:2px 11px;font-size:14px;margin-bottom:3px}#list .fl{display:inline-block;background:var(--P);color:#0b0c0f;border-radius:12px;padding:1px 10px;margin-left:8px;font-weight:600;font-size:14px}[data-j]{scroll-margin-top:68px}
+.keys{background:var(--ink);color:#fff;border-radius:18px;padding:20px 20px 12px}.keys div,.fsheet section>div{padding:10px 0;border-top:1px solid #ffffff26}.keys b,.fsheet b{display:block;font-weight:600;font-size:18px;line-height:1.4}.keys span{color:#b9bdc7;font-size:15px}sup,sub{font-size:.72em;line-height:0}
+.fig{background:var(--ink);color:#fff;border-radius:18px;overflow:hidden}.figc{height:290px}.figc canvas{display:block;width:100%;height:100%}.figk{padding:8px 18px 0;display:grid;gap:2px 22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr))}.figk .sl{display:grid;gap:0;font-size:15px}.figk .sl input{width:100%;height:34px;accent-color:#fff}.figs{padding:8px 18px 16px;font-size:17px;line-height:1.35;min-height:78px}.seg{grid-column:1/-1;display:flex;gap:6px;align-items:center;padding:4px 0}.seg span{font-size:15px;width:70px}.seg button{min-height:44px;flex:1;border:0;border-radius:22px;background:#2a2d36}.seg button[aria-pressed=true]{background:#fff;color:#0b0c0f}
+.q{border:0;padding:0;margin:0 0 26px;max-width:680px}.q legend{font-weight:600;font-size:19px;line-height:1.35;padding:0;margin-bottom:9px}.q .o{display:block;width:100%;text-align:left;min-height:48px;padding:9px 15px;margin-top:7px;border:1.5px solid #b9bdc7;border-radius:12px;background:#fff;line-height:1.3}.q .o:disabled{color:inherit;cursor:default}.q .y{background:#d9f5e6;border-color:#158a50}.q .n{background:#ffe1e1;border-color:#c62f2f}.q .sel{background:var(--ink);color:#fff;border-color:var(--ink)}.q>p{margin-top:10px}.chip{display:inline-block;background:var(--k);color:var(--kt);border-radius:15px;padding:4px 13px;font-size:15px;margin:14px 0}
+.fsheet{display:grid;gap:26px 44px;margin-top:22px}.fsheet h3{font-size:21px;padding-bottom:8px;border-bottom:3px solid var(--k)}.fsheet section>div{border-top:0;border-bottom:1px solid var(--line)}.fsheet span{color:var(--soft);font-size:15px}
+.tbar{position:sticky;top:54px;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:8px 0;z-index:5}.clock{font-size:30px;font-variant-numeric:tabular-nums;font-weight:650}.clock.low{color:#c62f2f}.sure{background:#eceef2;border-radius:16px;padding:16px;margin:8px 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center}.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px;margin-top:10px}.pal button{min-height:44px;border:1.5px solid #c9ccd4;border-radius:10px;background:#fff;font-variant-numeric:tabular-nums}.pal .a{background:var(--ink);color:#fff}.pal .r{background:#ffc21a;color:#0b0c0f}.pal .c{outline:3px solid #2b50ff}
+.rv{border-bottom:1px solid var(--line);max-width:760px}.rv summary{cursor:pointer;min-height:48px;padding:11px 0;font-weight:550;line-height:1.3}.rv summary span:first-child:not(:last-child){margin-right:10px;font-size:15px}.rv p{padding-bottom:8px}.ok{color:#117a45}.no{color:#b32626}.bl{color:var(--soft)}
+@media(min-width:760px){#list,.fsheet{grid-template-columns:1fr 1fr}}@media(min-width:960px){.cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0 56px}}
+</style>
+
+<script src="organs.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

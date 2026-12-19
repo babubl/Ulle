@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Human body in 3D</title>
+<meta name="claude:search" content="An interactive 3D human body atlas on a black background. Pick one body system, such as bones, muscles, nerves, digestion or breathing, and only that system is shown. Turn the body a full 360 degrees, zoom in, and tap a name or an organ to see where it sits and what it does. An anatomy viewer, anatomy explorer or organ map.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#fff;--soft:#b4b4b4;--line:#333;--c:#fff}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#000;color:var(--ink);font:16px/1.45 Archivo,system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+button:focus-visible,input:focus-visible,canvas:focus-visible{outline:2px solid #fff;outline-offset:2px}
+h1,h2,p{margin:0}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#view{position:fixed;inset:0}
+#view canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+#lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#lines path{fill:none;stroke:#fff;stroke-opacity:.42;stroke-width:1}
+#lines circle{fill:#fff}
+#tags button{position:absolute;left:0;top:0;font-size:13px;line-height:1.15;max-width:104px;padding:5px 2px;text-shadow:0 0 4px #000,0 0 4px #000,0 0 8px #000;text-wrap:balance}
+#tags .r{text-align:left}#tags .l{text-align:right}
+#tags button:hover,#tags .on{color:var(--c);text-decoration:underline;text-underline-offset:3px}
+.lr{position:absolute;left:0;top:0;font-size:13px;color:#8a8a8a;pointer-events:none}
+
+header{position:fixed;inset:0 0 auto;padding:10px 16px 18px;pointer-events:none;background:linear-gradient(#000 82%,transparent)}
+header nav{display:flex;gap:20px;pointer-events:auto;width:max-content}
+header nav a{color:#fff;text-decoration:none;font-size:15px;font-weight:600;padding:8px 0 5px;border-bottom:2px solid #fff}
+h1{font-size:clamp(26px,7vw,46px);line-height:1.05;font-weight:650;font-stretch:112%;margin-top:10px;color:var(--c)}
+#about{font-size:14px;color:#d0d0d0;max-width:44ch;margin-top:5px}
+#sex{display:flex;gap:8px;margin-top:8px;pointer-events:auto}
+.pill{min-height:44px;padding:0 16px;border:1px solid #555;border-radius:22px;font-size:15px}
+.pill[aria-pressed=true]{background:var(--c);color:#000;border-color:var(--c)}
+
+footer{position:fixed;inset:auto 0 0;padding:20px 0 calc(8px + env(safe-area-inset-bottom));background:linear-gradient(transparent,#000 22px)}
+#peel{display:flex;align-items:center;gap:12px;padding:0 16px 2px;font-size:14px}
+#peel input{flex:1;max-width:340px;height:44px;accent-color:#e8705f}
+#tools{display:flex;padding:0 10px}
+#tools button{flex:1;min-height:44px;font-size:14px;color:var(--soft)}
+#tools button[aria-pressed=true]{color:#fff;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:var(--c)}
+#systems{display:flex;gap:8px;overflow-x:auto;padding:4px 16px 8px;scrollbar-width:none}
+#systems::-webkit-scrollbar{display:none}
+#systems button{flex:none;min-height:46px;padding:0 16px;border-radius:23px;background:#1b1b1b;font-size:16px;font-weight:550;display:flex;align-items:center;gap:9px}
+#systems i{width:10px;height:10px;border-radius:50%;background:var(--s)}
+#systems button[aria-pressed=true]{background:var(--s);color:#000}
+#systems button[aria-pressed=true] i{background:#000}
+
+#card{position:fixed;left:10px;right:10px;bottom:calc(142px + env(safe-area-inset-bottom));background:#161616;border-radius:18px;padding:14px 16px 8px}
+#card h2{font-size:22px;line-height:1.1;font-weight:650;font-stretch:108%;color:var(--c);padding-right:44px}
+#card p{font-size:15px;margin-top:7px}#card b{font-weight:650}
+#hit{color:var(--soft)}
+#shut{position:absolute;top:4px;right:6px;width:44px;height:44px;font-size:26px;line-height:1}
+#step{display:flex;justify-content:space-between;gap:10px;margin-top:4px}
+#step button{min-height:44px;font-weight:600;font-size:15px}
+#only{color:var(--c)}
+#load{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);font-size:15px;text-align:center;padding:10px 16px;background:#000c;border-radius:12px;max-width:300px;pointer-events:none}
+#credit{position:fixed;right:14px;top:8px;font-size:13px}
+#credit summary{min-height:44px;display:flex;align-items:center;justify-content:flex-end;cursor:pointer;color:var(--soft);list-style:none}
+#credit summary::-webkit-details-marker{display:none}
+#credit div{position:absolute;right:0;top:44px;width:min(320px,86vw);background:#161616;border-radius:14px;padding:14px;z-index:9;line-height:1.45}
+#credit a{color:#fff}#credit p+p{margin-top:8px}
+@media(min-width:900px){
+ header{width:380px;padding:22px 28px;background:none;text-shadow:0 0 10px #000,0 0 4px #000}h1{margin-top:22px}#about{font-size:16px}
+ footer{display:contents}
+ #systems{position:fixed;left:20px;bottom:20px;flex-direction:column;gap:2px;padding:0;max-height:calc(100vh - 290px);overflow:auto}
+ #systems button{background:none;min-height:40px}#systems button:hover{background:#1b1b1b}#systems button[aria-pressed=true]:hover{background:var(--s)}
+ #tools{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);width:520px;background:#000b;border-radius:22px}
+ #peel{position:fixed;bottom:62px;left:50%;transform:translateX(-50%);width:420px;background:#000b;border-radius:22px}
+ #card{left:auto;right:28px;bottom:28px;width:330px;padding:20px}
+ #tags button{font-size:15px;max-width:170px}#credit{right:28px;top:20px}
+}
+@media(max-height:560px) and (max-width:899px){#about{display:none}}
+html.in header nav{display:none}html.in header{padding-top:8px}html.in h1{margin-top:2px}@media(min-width:900px){html.in header{padding-top:16px}}
+</style>
+</head>
+<body><script>if(self!==top&&/embed/.test(location.search+name))document.documentElement.classList.add('in')</script>
+<main id="view" aria-label="3D body. Drag to turn, pinch or scroll to zoom."><svg id="lines" aria-hidden="true"></svg><div id="tags"></div></main>
+<header>
+ <nav aria-label="Site"><a href="#all" aria-current="page">Human body</a></nav>
+ <h1 id="title">Whole body</h1>
+ <p id="about">Every system in its place. Slide the muscle layer across to uncover what is underneath.</p>
+ <div id="sex" hidden><button class="pill" data-x="male">Male</button><button class="pill" data-x="female">Female</button></div>
+</header>
+<details id="credit"><summary>Sources</summary><div>
+ <p>For learning only, not for diagnosis. The body is one adult reference, and real bodies vary.</p>
+ <p>3D models: <a href="https://www.z-anatomy.com/">Z-Anatomy</a> (CC BY-SA 4.0), <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html">BodyParts3D</a>, © The Database Center for Life Science (CC BY-SA 2.1 Japan, CC BY 4.0), Cranial Nerves and Foramina, University of Dundee CAHID (CC BY 4.0).</p>
+ <p>Female model: <a href="https://github.com/MervinR07/open-anatomy-3d">open-anatomy-3d</a> (CC BY 4.0), with organs from the Human Reference Atlas, HuBMAP (CC BY 4.0) and body from MakeHuman (CC0).</p>
+ <p>Regrouped, aligned and simplified for this page. The combined models are shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+</div></details>
+<section id="card" aria-live="polite" hidden>
+ <button id="shut" aria-label="Close">×</button>
+ <h2 id="cname"></h2><p id="hit"></p><p><b>Where:</b> <span id="cwhere"></span></p><p><b>What it does:</b> <span id="cwhat"></span></p>
+ <div id="step"><button id="prev">Previous</button><button id="only"></button><button id="next">Next</button></div>
+</section>
+<footer>
+ <label id="peel">Muscle layer <input id="peelr" type="range" min="0" max="100" value="50"></label>
+ <div id="tools" role="group" aria-label="View">
+  <button data-v="0">Front</button><button data-v="180">Back</button><button data-v="90">Left</button><button data-v="-90">Right</button>
+  <button id="spin" aria-pressed="false">Spin</button><button id="names" aria-pressed="true">Names</button><button id="outline" aria-pressed="true">Outline</button>
+ </div>
+ <div id="systems" role="group" aria-label="Body systems"></div>
+</footer>
+<div id="load" role="status">Loading the body</div>
+
+<script src="organs.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script>addEventListener('error',e=>{if(!window.ready3d)document.getElementById('load').textContent='The 3D viewer could not start. Check your connection and reload.'},true)</script>
+<script type="module">
+import * as T from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
+
+const $=id=>document.getElementById(id),SYS=window.SYSTEMS,ORG=window.ORGANS,view=$('view');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// In "All", these files are stacked. Organs that repeat in two systems, and the finest vessels, are left out there.
+const ALL=['skeleton','respiratory','digestive','urinary','circulatory','nervous','endocrine','male','lymphatic','muscles'];
+const SKIP=new Set(['respiratory/diaphragm','digestive/pharynx','digestive/teeth','endocrine/pancreas','endocrine/testes','endocrine/hypothalamus','male/urethra','lymphatic/thymus','lymphatic/necknodes','lymphatic/axnodes','lymphatic/chestnodes','lymphatic/abdnodes','lymphatic/groinnodes','lymphatic/limbnodes','circulatory/coronary','circulatory/headV','circulatory/armV','circulatory/legV','circulatory/trunkV','nervous/deepbrain']);
+const ALLNAMES=['brain','thyroid','trachea','heart','rlung','llung','liver','stomach','spleen','pancreas','kidneys','colon','smallint','bladder','cord','aorta','sciatic','femur'];
+const GLASS={rlung:.42,llung:.42,fpelvis:.35,fbladder:.6,brain:1};
+
+const renderer=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setClearColor(0,1);renderer.localClippingEnabled=true;
+renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;
+view.prepend(renderer.domElement);
+const scene=new T.Scene(),cam=new T.PerspectiveCamera(28,1,.02,20);
+const rig=new T.Group();scene.add(rig);rig.add(cam);
+scene.add(new T.HemisphereLight(0xffffff,0x39302c,1.5));
+const key=new T.DirectionalLight(0xfff4e8,2.6),rim=new T.DirectionalLight(0xbcd4ff,2.2);key.position.set(-.7,.9,1.2);rim.position.set(1.2,.5,-.9);cam.add(key,rim,key.target,rim.target);key.target.position.z=rim.target.position.z=-1;
+const ctl=new OrbitControls(cam,renderer.domElement);
+ctl.enableDamping=true;ctl.dampingFactor=.09;ctl.minDistance=.12;ctl.maxDistance=7;ctl.autoRotateSpeed=2.4;
+const clip=new T.Plane(new T.Vector3(-1,0,0),0);
+
+let cur=null,sex='male',groups=[],sel=null,names=true,outline=true,dirty=true,fly=null,token=0;
+const files={},loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+
+function ghostMat(){return new T.ShaderMaterial({transparent:true,depthWrite:false,side:T.FrontSide,blending:T.AdditiveBlending,uniforms:{k:{value:.5}},
+ vertexShader:'varying float f;void main(){vec4 p=modelViewMatrix*vec4(position,1.);f=1.-abs(dot(normalize(normalMatrix*normal),normalize(-p.xyz)));gl_Position=projectionMatrix*p;}',
+ fragmentShader:'uniform float k;varying float f;void main(){gl_FragColor=vec4(vec3(.5,.62,.75)*(pow(f,2.6)*k+.012),1.);}'})}
+
+function file(id){return files[id]??=fetch('models/'+id+'.json').then(r=>{if(!r.ok)throw Error(id+' '+r.status);return r.json()}).then(j=>loader.parseAsync(Uint8Array.from(atob(j.data),c=>c.charCodeAt(0)).buffer,'')).then(g=>{
+  const root=new T.Group(),list=[];g.scene.updateMatrixWorld(true);
+  g.scene.traverse(o=>{if(!o.isMesh)return;
+   const u=o.userData.parts?o.userData:o.parent.userData,k=(o.userData.parts?o:o.parent).name,geo=o.geometry;geo.computeVertexNormals();
+   const m=new T.Mesh(geo,id==='skin'||id==='fskin'?ghostMat():new T.MeshStandardMaterial({color:(ORG[k]||[])[2]||'#ccc',roughness:.56,metalness:0,side:id==='muscles'||k==='diaphragm'||id==='respiratory'?T.DoubleSide:T.FrontSide}));
+   m.matrixAutoUpdate=false;m.matrix.copy(o.matrixWorld);m.matrixWorldNeedsUpdate=true;
+   const base=GLASS[k]??1,it={id:id+'/'+k,key:k,sys:id,label:u.label,anchors:u.anchors.map(a=>new T.Vector3(...a)),parts:u.parts,mesh:m,base,op:base,to:base};
+   geo.computeBoundingBox();it.box=geo.boundingBox.clone().applyMatrix4(m.matrix);list.push(it);root.add(m)});
+  root.visible=false;rig.add(root);return{id,root,list}}).catch(e=>{delete files[id];throw e})}
+
+const ORDER=s=>s==='all'?ALL:s==='reproductive'?[sex]:[s];
+async function show(id,keepCam){
+ const s=SYS.find(x=>x.id===id)||SYS[0],t=++token;cur=s.id;select(null);
+ document.documentElement.style.setProperty('--c',s.color);$('title').textContent=s.title;$('about').textContent=s.text;
+ $('sex').hidden=cur!=='reproductive';$('peel').hidden=cur!=='all';
+ document.querySelectorAll('#sex button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.x===sex));
+ document.querySelectorAll('#systems button').forEach(b=>{const on=b.dataset.s===cur;b.setAttribute('aria-pressed',on);if(on){const p=$('systems');p.scrollTo({left:b.offsetLeft-p.clientWidth/2+b.offsetWidth/2,behavior:calm?'auto':'smooth'})}});
+ const want=ORDER(cur),shell=cur==='reproductive'&&sex==='female'?'fskin':'skin';groups=[];drawTags();
+ for(const k in files)files[k].then(f=>{if(t===token&&!want.includes(f.id)&&f.id!==shell)f.root.visible=false},()=>{});
+ $('load').hidden=false;$('load').textContent='Loading '+s.title.toLowerCase();
+ if(!keepCam)frame(view0(cur),0);
+ let done=0;const all=[...new Set([shell,...want])];
+ const add=async id=>{const f=await file(id);if(t!==token)return;done++;if(all.length>2)$('load').textContent='Loading '+done+' of '+all.length;
+  const isShell=id===shell&&cur!=='skin';
+  for(const g of f.list){const off=cur==='all'&&SKIP.has(g.id);g.mesh.visible=!off;
+   if(cur==='skin'){g.solid??=new T.MeshStandardMaterial({color:ORG.skin[2],roughness:.62});g.ghost??=g.mesh.material;g.mesh.material=g.solid}else if(g.ghost)g.mesh.material=g.ghost;
+   if(id==='muscles')g.mesh.material.clippingPlanes=cur==='all'?[clip]:null,g.mesh.material.needsUpdate=true;
+   if(!isShell&&!off){g.op=g.to=g.base;paint(g);groups.push(g)}}
+  f.root.visible=isShell?outline:true;
+  if(done===all.length||all.length===2){drawTags()}dirty=true};
+ try{await Promise.all(all.map(add));if(t===token){$('load').hidden=true;drawTags();window.ready3d=1}}
+ catch(e){console.error(e);if(t===token)$('load').textContent='This part did not load. Check your connection and tap the system again.'}
+}
+function paint(g){const m=g.mesh.material;if(!m.isMeshStandardMaterial)return;const tr=g.op<.995;if(m.transparent!==tr){m.transparent=tr;m.needsUpdate=true}m.opacity=g.op;m.depthWrite=g.op>.9;g.mesh.renderOrder=g.op<.995?2:0;g.mesh.visible=g.op>.01;dirty=true}
+
+// ---------- camera
+const V=(...a)=>new T.Vector3(...a),B=(a,b)=>new T.Box3(V(...a),V(...b)),FULL=B([-.3,0,-.15],[.3,1.72,.15]);
+const ZOOM={respiratory:B([-.2,1.08,-.1],[.2,1.72,.1]),digestive:B([-.2,.78,-.1],[.2,1.72,.1]),urinary:B([-.2,.72,-.1],[.2,1.32,.1]),senses:B([-.1,1.46,-.1],[.1,1.73,.1]),endocrine:B([-.2,.74,-.1],[.2,1.72,.1]),reproductive:B([-.13,.68,-.1],[.13,.98,.1]),female:B([-.18,.74,-.1],[.18,1.36,.1])};
+const view0=id=>id==='reproductive'&&sex==='female'?ZOOM.female:ZOOM[id]||FULL;
+function pad(){const w=view.clientWidth,h=view.clientHeight,wide=w>=900;if(wide)return{l:360,r:$('card').hidden?120:370,t:30,b:110};
+ return{l:0,r:0,t:document.querySelector('header').offsetHeight-6,b:h-($('card').hidden?document.querySelector('footer').getBoundingClientRect().top+14:$('card').getBoundingClientRect().top-10)}}
+function offset(){const w=view.clientWidth,h=view.clientHeight,p=pad();return[(p.r-p.l)/2,(p.b-p.t)/2,w,h,p]}
+let ox=0,oy=0;
+function frame(box,ang,tight){
+ const[x,y,w,h,p]=offset(),c=box.getCenter(V()),s=box.getSize(V()),aw=Math.max(120,w-p.l-p.r),ah=Math.max(120,h-p.t-p.b),tan=Math.tan(cam.fov*Math.PI/360);
+ const side=w<900?(tight?.8:.66):.7,d=Math.min(6.8,Math.max(s.y*h/ah,Math.max(s.x,s.z)*h/(aw*side))/(2*tan)*1.05+s.z/2);
+ const dir=ang==null?cam.position.clone().sub(ctl.target).normalize():V(Math.sin(ang*Math.PI/180),.03,Math.cos(ang*Math.PI/180)).normalize();
+ fly={t:calm?1:0,a:ctl.target.clone(),b:c,s0:new T.Spherical().setFromVector3(cam.position.clone().sub(ctl.target)),s1:new T.Spherical().setFromVector3(dir.multiplyScalar(d)),ox0:ox,oy0:oy,ox1:x,oy1:y};
+ if(!isFinite(fly.s0.radius)||fly.s0.radius<.01)fly.t=1;
+ let dt=(fly.s1.theta-fly.s0.theta)%(2*Math.PI);if(dt>Math.PI)dt-=2*Math.PI;if(dt<-Math.PI)dt+=2*Math.PI;fly.dt=dt;dirty=true}
+function setOff(){const w=view.clientWidth,h=view.clientHeight;cam.setViewOffset(w,h,ox,oy,w,h)}
+function step(dt){if(!fly)return;fly.t=Math.min(1,fly.t+dt/.75);const e=1-Math.pow(1-fly.t,3),f=fly;
+ ctl.target.lerpVectors(f.a,f.b,e);const s=new T.Spherical(f.s0.radius+(f.s1.radius-f.s0.radius)*e||f.s1.radius,f.s0.phi+(f.s1.phi-f.s0.phi)*e||f.s1.phi,f.s0.theta+f.dt*e||0);
+ if(f.t===1)s.copy(f.s1);cam.position.setFromSpherical(s).add(ctl.target);ox=f.ox0+(f.ox1-f.ox0)*e;oy=f.oy0+(f.oy1-f.oy0)*e;setOff();if(f.t===1)fly=null;dirty=true}
+
+// ---------- choosing an organ
+function select(g,part,move=true){
+ sel=g;$('card').hidden=!g;$('peel').hidden=cur!=='all'||!!g;
+ for(const x of groups)x.to=!g?x.base:x===g?1:x.sys==='muscles'&&cur==='all'?0:cur==='all'?.05:.12;
+ document.querySelectorAll('#tags button').forEach(b=>b.classList.toggle('on',!!g&&b.dataset.id===g.id));
+ if(g){const o=ORG[g.key]||['',''];$('cname').textContent=g.label;$('cwhere').textContent=o[0];$('cwhat').textContent=o[1];
+  $('hit').textContent=part&&part.toLowerCase()!==g.label.toLowerCase()?'You tapped: '+part:'';$('hit').hidden=!$('hit').textContent;
+  const home=SYS.find(s=>s.id===g.sys)||SYS.find(s=>s.id==='reproductive');$('only').hidden=cur!=='all';$('only').textContent='See this system';$('only').dataset.s=home.id;
+  if(move){const b=g.box.clone(),c=b.getCenter(V()),s=b.getSize(V()),m=Math.max(cur==='senses'?.2:.42,s.x*2.2,s.y*2);frame(new T.Box3().setFromCenterAndSize(c,V(Math.max(s.x*1.2,m*.5),Math.min(m,1.75),.1)),null,1)}}
+ dirty=true}
+function listed(){return cur==='all'?ALLNAMES.map(k=>groups.find(g=>g.key===k)).filter(Boolean):groups}
+function hop(d){const l=listed(),i=l.indexOf(sel);select(l[(i+d+l.length)%l.length])}
+$('next').onclick=()=>hop(1);$('prev').onclick=()=>hop(-1);
+$('shut').onclick=()=>{select(null);frame(view0(cur),null)};
+$('only').onclick=e=>go(e.currentTarget.dataset.s);
+let down=null;const ray=new T.Raycaster();
+renderer.domElement.addEventListener('pointerdown',e=>{down=down?{x:1e9}:{x:e.clientX,y:e.clientY,t:Date.now()};fly=null});
+addEventListener('pointercancel',()=>down=null);
+renderer.domElement.addEventListener('pointerup',e=>{const d=down;down=null;if(!d||Math.hypot(e.clientX-d.x,e.clientY-d.y)>8||Date.now()-d.t>500)return;
+ const r=view.getBoundingClientRect();ray.setFromCamera(new T.Vector2((e.clientX-r.left)/r.width*2-1,1-(e.clientY-r.top)/r.height*2),cam);
+ const peel=cur==='all',h=ray.intersectObjects(groups.filter(g=>g.mesh.visible&&g.op>.3).map(g=>g.mesh),false).filter(h=>{const g=groups.find(g=>g.mesh===h.object);return!(peel&&g.sys==='muscles'&&clip.distanceToPoint(h.point)<0)});
+ if(!h.length){if(sel)select(null);return}
+ const hits=h.map(x=>groups.find(g=>g.mesh===x.object)),i=Math.max(0,hits.findIndex(g=>g.base===1&&h[0].distance+.03>h[hits.indexOf(g)].distance)),g=hits[i],p=g.parts.find(p=>h[i].faceIndex<p[1]);
+ select(g,p&&p[0],g!==sel)});
+
+// ---------- names with lines
+let tags=[];
+function drawTags(){const box=$('tags');box.textContent='';$('lines').textContent='';tags=[];
+ for(const g of (names?listed():[])){if(g.sys==='skin')continue;const b=document.createElement('button');b.textContent=g.label;b.dataset.id=g.id;b.onclick=()=>select(g);box.append(b);const rg=document.createRange();rg.selectNodeContents(b);b.style.width=Math.ceil(rg.getBoundingClientRect().width)+6+'px';b.style.maxWidth='none';
+  const NS='http://www.w3.org/2000/svg',p=document.createElementNS(NS,'path'),c=document.createElementNS(NS,'circle');c.setAttribute('r',2);$('lines').append(p,c);tags.push({g,b,p,c,i:0,h:b.offsetHeight,w:b.offsetWidth})}
+ for(const[t,x]of[['Right',-.24],['Left',.24]]){const s=document.createElement('span');s.className='lr';s.textContent=t;box.append(s);tags.push({lr:V(x,.02,0),b:s})}
+ dirty=true}
+const tmp=V();
+// Names of muscles and bones that face away from the viewer are hidden until you turn the body.
+const BACK=new Set(['trapezius','lats','rhomboid','erector','triceps','glutes','hams','calf','cuff','scapula','pelvicn','sciatic']),FRONT=new Set(['face','pecs','abs','quads','biceps','shin','hipflex','sartorius','adductors','sternum','patella','jaw','hyoid','diaphragm','femoraln']);
+function place(){if(!tags.length)return;const w=view.clientWidth,h=view.clientHeight,p=pad(),top=p.t+4,bot=h-p.b-4,L=[],R=[];
+ const px=v=>{tmp.copy(v).project(cam);return[(tmp.x+1)*w/2,(1-tmp.y)*h/2,tmp.z]};
+ for(const t of tags){const away=cam.position.z-ctl.target.z,far=cam.position.distanceTo(ctl.target)*.3;if(t.lr){const q=px(t.lr),ok=!sel&&q[1]<bot+30&&q[1]>top;t.b.style.visibility=ok?'':'hidden';t.b.style.transform=`translate(${q[0]}px,${q[1]}px) translate(-50%,-50%)`;continue}
+  const q=t.g.anchors.map(px);if(q[t.i]===undefined)t.i=0;q.forEach((a,i)=>{if(a[2]<q[t.i][2]-.0006)t.i=i});const a=q[t.i];t.x=a[0];t.y=a[1];
+  t.show=(!sel||sel===t.g)&&(sel||cur==='all'||!(away>far&&BACK.has(t.g.key)||away<-far&&FRONT.has(t.g.key)))&&a[1]>top-4&&a[1]<bot+4&&a[0]>p.l&&a[0]<w-p.r;if(!t.show)continue;(a[0]<(p.l+w-p.r)/2?L:R).push(t)}
+ // keep the two columns balanced
+ for(const[a,b]of[[L,R],[R,L]]){a.sort((m,n)=>Math.abs(n.x-w/2)-Math.abs(m.x-w/2));while(a.length>b.length+2)b.push(a.pop())}
+ for(const[col,right]of[[L,0],[R,1]]){col.sort((a,b)=>a.y-b.y);
+  let space=bot-top,need=col.reduce((s,t)=>s+t.h,0);while(need>space&&col.length){let k=0;for(let i=1;i<col.length;i++)if(listRank(col[i])>listRank(col[k]))k=i;need-=col[k].h;col[k].show=false;col.splice(k,1)}
+  let y=top;for(const t of col){t.ty=Math.max(y,t.y-t.h/2);y=t.ty+t.h}
+  y=bot;for(let i=col.length-1;i>=0;i--){const t=col[i];t.ty=Math.min(t.ty,y-t.h);y=t.ty}
+  for(const t of col){const edge=w<900?10:p.l+(w-p.l-p.r)*.06,tx=right?w-(w<900?10:p.r+(w-p.l-p.r)*.06)-t.w:edge,ix=right?tx-5:tx+t.w+5,my=t.ty+t.h/2;
+   t.b.className=(right?'l':'r')+(sel===t.g?' on':'');t.b.style.transform=`translate(${tx}px,${t.ty}px)`;
+   t.p.setAttribute('d',`M${ix} ${my}L${ix+(right?-8:8)} ${my}L${t.x} ${t.y}`);t.c.setAttribute('cx',t.x);t.c.setAttribute('cy',t.y)}}
+ for(const t of tags)if(!t.lr){const v=t.show?'':'hidden';t.b.style.visibility=v;t.p.style.visibility=v;t.c.style.visibility=v}}
+const SMALL=new Set(['hyoid','deepbrain','parathyroid','limbnodes','eyemuscles','rhomboid','tfl','sartorius','armn','lumbarn','pelvicn','renalv','trunkV','trunkA','headV','legA','armA','saph','intercostal','pelvicfloor','hipflex','scm','cuff','femvein']);
+const listRank=t=>(SMALL.has(t.g.key)?100:0)+groups.indexOf(t.g);
+
+// ---------- controls
+$('systems').innerHTML=SYS.map(s=>`<button data-s="${s.id}" style="--s:${s.color}" aria-pressed="false"><i></i>${s.name}</button>`).join('');
+$('systems').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.s)};
+function go(id){if(location.hash.slice(1)===id)show(id);else location.hash=id}
+addEventListener('hashchange',()=>show(location.hash.slice(1)||'all'));
+$('tools').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;if(ctl.autoRotate)$('spin').click();frame(sel?new T.Box3().copy(sel.box).expandByScalar(.05):view0(cur),+b.dataset.v)};
+const toggle=(id,fn)=>$(id).onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);fn(on);dirty=true};
+toggle('spin',on=>ctl.autoRotate=on);toggle('names',on=>{names=on;drawTags()});
+toggle('outline',on=>{outline=on;const k=cur==='reproductive'&&sex==='female'?'fskin':'skin';if(cur!=='skin')files[k]?.then(f=>{f.root.visible=on;dirty=true})});
+$('sex').onclick=e=>{const b=e.target.closest('button');if(b&&b.dataset.x!==sex){sex=b.dataset.x;show('reproductive')}};
+const peel=()=>{clip.constant=-.36+$('peelr').value/100*.72;dirty=true};$('peelr').oninput=peel;peel();
+addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='Escape'&&sel)$('shut').click();const a={ArrowLeft:-.2,ArrowRight:.2}[e.key];if(a&&!e.target.closest('#systems')){const s=cam.position.clone().sub(ctl.target).applyAxisAngle(V(0,1,0),a);fly=null;cam.position.copy(ctl.target).add(s);dirty=true}});
+
+function size(){renderer.setSize(view.clientWidth,view.clientHeight,false);cam.aspect=view.clientWidth/view.clientHeight;cam.updateProjectionMatrix();tags.forEach(t=>{if(!t.lr){t.h=t.b.offsetHeight;t.w=t.b.offsetWidth}});frame(sel?sel.box.clone().expandByScalar(.05):view0(cur||'all'),null);dirty=true}
+const ro=new ResizeObserver(()=>size());
+ctl.addEventListener('change',()=>dirty=true);
+cam.position.set(0,.9,4.2);ctl.target.set(0,.86,0);ctl.update();
+show(location.hash.slice(1)||'all');ro.observe(view);document.fonts?.ready.then(()=>drawTags());
+let last=performance.now();
+function tick(n){const dt=Math.min(.05,(n-last)/1000);last=n;step(dt);ctl.update(dt);
+ for(const g of groups)if(g.op!==g.to){const d=g.to-g.op;g.op=calm||Math.abs(d)<.02?g.to:g.op+d*Math.min(1,dt*9);paint(g)}
+ if(dirty){dirty=false;renderer.render(scene,cam);place()}}
+window.atlas={tick,show,select,groups:()=>groups,cam,ctl};
+if(!window.STOP)renderer.setAnimationLoop(tick);
+</script>
+</body>
+</html>

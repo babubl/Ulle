@@ -1,0 +1,30 @@
+# scimeth | How science works | 9
+> Science is a way of finding out when you are wrong.
+- Observe and ask: A good question can be tested. "Does this plant grow faster in red light?" can. "Is red nicer?" cannot.
+- Hypothesis: A clear guess that could turn out false.
+- Fair test: Change one thing, measure one thing, keep everything else the same.
+- Control: A comparison left untouched, so you know what would have happened anyway.
+- Model, law, theory: A model is a simplified picture. A law describes what happens. A theory explains why, and has survived many attempts to break it.
+= change: independent variable.  Measure: dependent variable
+@ You want to know if salt makes water boil at a higher temperature. What do you keep the same? :: The amount of water, the pan, the flame and the thermometer. Change only the salt.
+! "It is only a theory" misuses the word. In science a theory is a well-tested explanation.
+? In a fair test you change | one variable | two variables | every variable | nothing :: Otherwise you cannot tell what caused the result.
+? A control is used to | give a comparison | speed up the test | increase error | prove you are right :: It shows what happens without the change.
+? A hypothesis must be | testable | true | popular | complicated :: It has to be possible to show it is false.
+? Repeating measurements and averaging mainly reduces | random error | every kind of error | the units | the variables :: A faulty instrument stays faulty.
+
+# earth | Earth as a system | 9 | food
+> Air, water, rock and life are one machine, driven by the Sun. Push one part and the others move.
+- Four spheres: Atmosphere is air, hydrosphere is water, geosphere is rock and soil, biosphere is life.
+- Energy: Sunlight warms the equator more than the poles. That difference drives winds, ocean currents and rain.
+- Cycles: Carbon, nitrogen, oxygen and water are used again and again.
+- Nitrogen: 78% of air, yet most life cannot use it until bacteria or lightning fix it.
+- Greenhouse effect: Some gases let sunlight in and slow heat going out. Without any, the Earth would be frozen. Too much warms the planet.
+= air: about 78% nitrogen, 21% oxygen, 0.04% carbon dioxide
+= natural greenhouse effect: keeps the Earth about 33 °C warmer
+@ How can cutting down a forest reduce rainfall far away? :: Trees return water to the air. Fewer trees, less moisture carried by the wind.
+! The ozone hole and global warming are different problems with mostly different causes.
+? Most abundant gas in air | nitrogen | oxygen | carbon dioxide | argon :: About 78%.
+? Bacteria that turn nitrates back into nitrogen gas carry out | denitrification | nitrogen fixation | nitrification | respiration of light :: It completes the cycle.
+? Winds are driven mainly by | uneven heating by the Sun | the Moon | tides | earthquakes :: Warm air rises and cooler air moves in.
+? Which is a greenhouse gas? | Methane | Nitrogen | Oxygen | Argon :: Along with CO₂ and water vapour.
