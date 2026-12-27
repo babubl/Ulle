@@ -39,7 +39,7 @@ function home(){badges();$('facts').textContent=`${TOPICS.length} topics in plai
 const PAGES={learn:'Learn',practice:'Practise',test:'Timed test',formulas:'Formulas',plan:'Your plan'};let clean=null;
 async function route(){let h=location.hash.slice(1)||'home';if(h==='chapters')h='learn';const les=h in L.lessons,bod=/^(body|heart|space|earth|cell|engine|rocket)(-|$)/.test(h),co=/^company(-|$)/.test(h),top=h.startsWith('t-'),pg=top||co||h in PAGES,hm=!les&&!bod&&!pg,my=++token;
  clean?.();clean=null;close();$('home').hidden=!hm;$('lesson').hidden=!les;$('explore').hidden=!bod;$('page').hidden=!pg;document.body.className=bod?'full':les?'les nofoot':'';$('crumb').hidden=!les;
- document.querySelectorAll('#tabs a,#bar nav a').forEach(a=>{const k=a.hash.slice(1);a.toggleAttribute('aria-current',k===(top?'learn':hm||les||co?'home':bod?h.split('-')[0]:h))});
+ document.querySelectorAll('#tabs a,#bar nav a').forEach(a=>{const k=a.hash.slice(1);a.toggleAttribute('aria-current',k===(top?'learn':co?(document.body.clientWidth>759?'company':'home'):hm||les?'home':bod?h.split('-')[0]:h))});
  if(!bod)$('explore').querySelector('iframe')?.remove();document.title=les?L.lessons[h].name+' | Ulle':bod?({body:'Human body',heart:'Beating heart',space:'Solar system',earth:'Inside the Earth',cell:'Living cell',engine:'Car engine',rocket:'Reusable rocket'})[h.split('-')[0]]+' in 3D | Ulle':co?'How to run a space company | Ulle':h in PAGES?PAGES[h]+' | Ulle':'Ulle';
  scrollTo(0,0);if(les)return open(h);
  if(bod){$('explore').querySelector('iframe')?.remove();const f=el('iframe',{title:'3D model',name:'embed',src:h.startsWith('body')?'body.html#'+(h.slice(5)||'all'):'world.html#'+h});f.allow='fullscreen';return $('explore').append(f)}

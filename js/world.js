@@ -6,7 +6,7 @@ const fail=e=>{console.error(e);$('load').hidden=false;$('load').textContent='Th
 const W=(await import(`./worlds/${/^[a-z]+$/.test(wid)?wid:'space'}.js`).catch(e=>(fail(e),{}))).default;
 if(W)start().catch(fail);
 async function start(){
- $('wn').textContent=document.title=W.name;$('src').innerHTML=W.sources;$('pause').hidden=!W.moves;
+ $('wn').textContent=document.title=W.name;$('src').innerHTML=W.sources;$('pause').hidden=!W.moves;if(W.link){const a=document.createElement('a');a.id='more';a.href=W.link[0];a.target='_parent';a.textContent=W.link[1];$('about').after(a)}
  const r=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'});r.setPixelRatio(Math.min(devicePixelRatio,2));r.setClearColor(0);r.localClippingEnabled=true;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.1;view.prepend(r.domElement);
  const scene=new T.Scene(),cam=new T.PerspectiveCamera(28,1,.02,900),ctl=new OrbitControls(cam,r.domElement);scene.add(cam);ctl.enableDamping=true;ctl.dampingFactor=.09;ctl.autoRotateSpeed=2;
  const hemi=new T.HemisphereLight(0xffffff,0x39302c,1.3),key=new T.DirectionalLight(0xfff4e8,2.6),rim=new T.DirectionalLight(0xbcd4ff,1.9);key.position.set(-.7,.9,1.2);rim.position.set(1.2,.5,-.9);key.target.position.z=rim.target.position.z=-1;cam.add(key,rim,key.target,rim.target);scene.add(hemi);

@@ -1,7 +1,7 @@
 // A two-stage reusable rocket. The booster lands on a ship, the upper stage carries a satellite. Not a copy of any one real rocket.
 const R=.6,HALF=Math.PI/2,TAU=Math.PI*2,F={c:[0,5,0],s:[3.4,11.9,0]},BOOST=['skin','frame','engines','fuel','lox','helium','inter','fins','jets','legs','brain'];
 const by4=(r,y)=>[0,1,2,3].map(i=>{const a=i*HALF+HALF/2;return[Math.cos(a)*r,y,Math.sin(a)*r]});
-export default{name:'Reusable rocket',moves:1,env:.8,dim:.1,freeze:1,
+export default{name:'Reusable rocket',moves:1,link:['index.html#company-systems','See the 21 departments behind it'],env:.8,dim:.1,freeze:1,
 sources:'<p>Modelled for this page in code. It is a simplified two-stage rocket with a booster that lands itself, not a copy of any one real rocket. Sizes are close to scale, but pipes, wiring and many small parts are left out.</p><p>Which team builds each part is on the <a href="index.html#company" target="_parent">Space company</a> page.</p>',
 groups:[
 {id:'all',name:'All',title:'Reusable rocket',color:'#ffffff',text:'Two rockets, one on top of the other. The big lower one does the heavy lifting, then flies home and lands.',show:['fairing','s2','inter','fins','skin','legs','engines'],ghost:{},frame:F,ang:28,el:4},
