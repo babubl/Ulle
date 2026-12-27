@@ -6,7 +6,8 @@ Interactive 3D models for anyone curious:
 
 - **Human body**: twelve systems, one at a time
 - **Beating heart**: cut it open and follow the blood
-- **Solar system**, **Inside the Earth**, **Living cell**, **Car engine**
+- **Solar system**, **Inside the Earth**, **Living cell**, **Car engine**, **Reusable rocket**
+- **How to run a space company**: one flight, 21 departments, their jobs and what to study
 
 There are also 100 short topics in maths, physics, chemistry and biology, with practice questions.
 
@@ -30,6 +31,7 @@ Then go to http://localhost:8000. Opening `index.html` directly from disk will n
 | `js/worlds/` | One file for each model |
 | `models/` | 3D anatomy, as compressed glTF inside JSON |
 | `content/` | Topics and questions |
+| `js/company.js`, `content/en/company.js` | Space company page and its words. Rules and dates in it need checking now and then |
 
 To add a model, add a file to `js/worlds/`, then its name to the two lists in `js/app.js` and its link to `index.html`.
 

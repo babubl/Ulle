@@ -35,15 +35,16 @@ function badges(){document.querySelectorAll('#tiles a').forEach(a=>{const n=(pro
 function home(){badges();$('facts').textContent=`${TOPICS.length} topics in plain words, from numbers to DNA, many with something to move.`;
  $('subs').replaceChildren(...[...'MPCB'].map(s=>{const t=TOPICS.filter(x=>x.s===s),d=t.filter(x=>me.learnt[x.id]).length;return tint(el('button',{className:'choice col',onclick(){store.set('sub',s);store.set('mode','topic');pages.pickSub(s);location.hash='learn'}},el('b',{textContent:NAME[s]}),el('span',{textContent:`${t.length} topics${d?`, ${d} learnt`:''}`})),s)}))}
 
-// ---------- routes: #home #learn #t-quad #practice #test #formulas #plan, lessons such as #circle, and #body
+// ---------- routes: #home #learn #t-quad #practice #test #formulas #plan, lessons such as #circle, #body and #company
 const PAGES={learn:'Learn',practice:'Practise',test:'Timed test',formulas:'Formulas',plan:'Your plan'};let clean=null;
-async function route(){let h=location.hash.slice(1)||'home';if(h==='chapters')h='learn';const les=h in L.lessons,bod=/^(body|heart|space|earth|cell|engine)(-|$)/.test(h),top=h.startsWith('t-'),pg=top||h in PAGES,hm=!les&&!bod&&!pg,my=++token;
+async function route(){let h=location.hash.slice(1)||'home';if(h==='chapters')h='learn';const les=h in L.lessons,bod=/^(body|heart|space|earth|cell|engine|rocket)(-|$)/.test(h),co=/^company(-|$)/.test(h),top=h.startsWith('t-'),pg=top||co||h in PAGES,hm=!les&&!bod&&!pg,my=++token;
  clean?.();clean=null;close();$('home').hidden=!hm;$('lesson').hidden=!les;$('explore').hidden=!bod;$('page').hidden=!pg;document.body.className=bod?'full':les?'les nofoot':'';$('crumb').hidden=!les;
- document.querySelectorAll('#tabs a,#bar nav a').forEach(a=>{const k=a.hash.slice(1);a.toggleAttribute('aria-current',k===(top?'learn':hm||les?'home':bod?h.split('-')[0]:h))});
- if(!bod)$('explore').querySelector('iframe')?.remove();document.title=les?L.lessons[h].name+' | Ulle':bod?({body:'Human body',heart:'Beating heart',space:'Solar system',earth:'Inside the Earth',cell:'Living cell',engine:'Car engine'})[h.split('-')[0]]+' in 3D | Ulle':h in PAGES?PAGES[h]+' | Ulle':'Ulle';
+ document.querySelectorAll('#tabs a,#bar nav a').forEach(a=>{const k=a.hash.slice(1);a.toggleAttribute('aria-current',k===(top?'learn':hm||les||co?'home':bod?h.split('-')[0]:h))});
+ if(!bod)$('explore').querySelector('iframe')?.remove();document.title=les?L.lessons[h].name+' | Ulle':bod?({body:'Human body',heart:'Beating heart',space:'Solar system',earth:'Inside the Earth',cell:'Living cell',engine:'Car engine',rocket:'Reusable rocket'})[h.split('-')[0]]+' in 3D | Ulle':co?'How to run a space company | Ulle':h in PAGES?PAGES[h]+' | Ulle':'Ulle';
  scrollTo(0,0);if(les)return open(h);
  if(bod){$('explore').querySelector('iframe')?.remove();const f=el('iframe',{title:'3D model',name:'embed',src:h.startsWith('body')?'body.html#'+(h.slice(5)||'all'):'world.html#'+h});f.allow='fullscreen';return $('explore').append(f)}
  if(hm)requestAnimationFrame(tiles);
+ if(co){try{const m=await import('./company.js');if(my!==token)return;clean=m.company($('page'),h.slice(8));window.pageReady=h}catch(e){console.error(e);if(my===token)$('page').replaceChildren(el('p',{className:'wrap pg',textContent:'This page did not load. Check your connection and reload.'}))}return}
  try{if(pg&&!TOPICS.length)$('page').replaceChildren(el('p',{className:'wrap pg',textContent:'Loading'}));await load();if(my!==token)return;if(hm)home();else{const c=top?pages.topic(h.slice(2)):pages[h]();clean=typeof c==='function'?c:null;if(top)document.title=($('page').querySelector('h1')?.textContent||'Topic')+' | Ulle'}window.pageReady=h}
  catch(e){console.error(e);if(my===token&&pg)$('page').replaceChildren(el('p',{className:'wrap pg',textContent:'This page did not load. Check your connection and reload.'}))}}
 addEventListener('hashchange',route);route();
